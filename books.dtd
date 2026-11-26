@@ -1,0 +1,11 @@
+<!ELEMENT bookshop (book+)>
+<!ELEMENT book (title, author, genre, description, price)>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT author (#PCDATA)>
+<!ELEMENT genre (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+
+<!ATTLIST book
+    type (fiction | non-fiction) #REQUIRED
+    new (yes | no) "no">
