@@ -4,7 +4,8 @@
 <html>
     <head>
         <title>Bookshop</title>
-        <link rel="stylesheet" href="style.css"/>
+        <link rel="stylesheet" href="styles.css"/>
+        <link rel="stylesheet" href="books.css"/>
     </head>
     <body>
         <header>
@@ -16,23 +17,16 @@
         </header>
         <h1>Discover our books</h1>
         <table>
-            <tr>
-                <th>Cover</th>
-                <th>Title</th>
-                <th>Author</th>
-                <th>Genre</th>
-                <th>Description</th>
-                <th>Price</th>
-            </tr>
-
-            <xsl:for-each select="bookshop/book">
+            <xsl:for-each select="bookshop/book[position() mod 4 = 1]">
                 <tr>
-                    <td><img src="{image}" width="60"/></td>
-                    <td><xsl:value-of select="title"/></td>
-                    <td><xsl:value-of select="author"/></td>
-                    <td><xsl:value-of select="genre"/></td>
-                    <td><xsl:value-of select="description"/></td>
-                    <td><xsl:value-of select="price"/></td>
+                    <xsl:for-each select=". | following-sibling::book[position() &lt; 4]">
+                        <td>
+                        <img src="{image}" width="120"/><br/>
+                        <xsl:value-of select="title"/><br/>
+                        <xsl:value-of select="author"/><br/>
+                        <xsl:value-of select="price"/><br/>
+                        </td>
+                    </xsl:for-each>
                 </tr>
             </xsl:for-each>
         </table>

@@ -112,7 +112,7 @@
         <genre>Thriller</genre>
         <description>A housemaid with a dark past uncovers her employer's secret.</description>
         <price>$15</price>
-        <image>images/the_housemaid's_secret.jpg</image>
+        <image>images/the_housemaids_secret.jpg</image>
     </book>
     <book type="fiction" new="yes">
         <title>The Guest List</title>
