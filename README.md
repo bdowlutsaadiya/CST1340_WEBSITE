@@ -3,7 +3,7 @@
 A 2-page website developed for our group coursework case study. It features a main informational page built with HTML and CSS, linked to a structured catalog/program page built with XML, validated with a DTD schema, and transformed into an HTML table using XSL.
 
 ## Team Members & Responsibilities
-- **Dowlut Saadiya** (`@bdowlutsaadiya`) – Main HTML Page + CSS
+- **Dowlut Saadiya** (`@bdowlutsaadiya`) and **Dabeea Gounnishi** (`@AnshiDabeea20`) – Main HTML Page + CSS
 - **Foogooa Tahnee Ila** (`@github-username-2`) – XML and XSL
 - **[Teammate 3]** (`@github-username-3`) – [e.g., XSL stylesheet & navigation links]
 - **[Teammate 4]** (`@github-username-4`) – [e.g., Testing, validation & Group Report]
