@@ -1,0 +1,99 @@
+Fiction:
+
+Fantasy: 
+1. Title: Reap & Sow 
+Author: Charlotte B. Plumb
+
+Description: A young woman bargains with a demon to save her brothers
+Price: $14
+
+2.Title: Under the Iron Sky
+Author: A.T. Emerald
+Description: A captured war commander falls for the enemy soldier holding her.
+Price: $15
+
+3.Title: The Lost Guardian
+Author: Natalia Hernandez
+Description: A museum researcher races through Peru to break an ancient Incan curse.
+Price: $12
+
+4.Title: The Memory of Borrowed Books
+Author: Meg Anderson
+Description: A librarian finds a magical hidden room that could save her library.
+Price: $8
+
+5.Title: The Stolen Crown
+Author: L.J. Andrews
+Description: Two shipwrecked rivals must work together to find their way home.
+Price: $10
+
+Science Fiction:
+
+1.Title: Strange Lights
+Author: Mira González
+Description: A paranormal investigator protects her adopted Chupacabra toddler from a secret agency.
+Price: $13
+
+2. Title: The Book of the Dead
+Author: Jonathan Strahan
+Description: Short stories exploring death and what might come after.
+Price: $23
+
+3.Title: Sea of Tranquility
+Author: Emily St. John Mandel
+Description: A detective investigates a strange event that links lives across 500 years.
+Price: $13
+
+4. Title: As We Fall Through Time
+Author: Claire North
+Description: Time travelers try to save loved ones as history breaks apart.
+Price: $10
+
+5. Title: Life Out of Order
+Author: Audrey Niffenegger
+Description: A young woman slips through time and sees a future she can't change.
+Price:$22
+
+Thriller:
+
+1. Title: Finalist
+Author: Faith Gladwin
+Description:Seven ballerinas compete in a cursed mansion where only one survives.
+Price: $13
+
+2. Title: My Violent Muse
+Author: Rosie Sycamore
+Description: A struggling artist is pulled into a yearly ritual of revenge killings.
+Price: $15
+
+4.Title:Angels & Demons
+Author: Dan Brown
+Description: A symbologist races to stop a bomb hidden in Vatican City.
+Price: $24
+
+5. Title: The Guest List
+Author: Lucy Foley
+Description: A glamorous island wedding turns deadly when a guest is found dead.
+Price: $14
+
+Romance:
+Title: Broken Rival
+Author: Tessa Bailey
+Description: A girl stranded from the future is torn between two brothers.
+Price: $12
+
+2.Title: Love You to Death
+Author: Jenna Levine
+Description: After dying, a woman gets a second chance at life and finds love with her grim reaper.
+Price: $16
+
+3.Title: A Court of Splintered Harmony
+Author: Sarah J. Maas
+Description: The Night Court must reunite to fight an ancient threat. 
+Price: $18
+
+5.Title: Reminders of Him
+Author: Colleen Hoover
+Description: A mother leaving prison fights to reconnect with her daughters.
+Price: $20
+

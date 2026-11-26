@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bookshop SYSTEM "books.dtd">
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+<bookshop>
+    <book type="fiction" new="yes">
+        <title>Reap &amp; Sow</title>
+        <author>Charlotte B. Plumb</author>
+        <genre>Fantasy</genre>
+        <description>A young woman bargains with a demon to save her brothers.</description>
+        <price>$14</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>Under the Iron Sky</title>
+        <author>A.T. Emerald</author>
+        <genre>Fantasy</genre>
+        <description>A captured war commander falls for the enemy soldier holding her.</description>
+        <price>$15</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>The Lost Guardian</title>
+        <author>Natalia Hernandez</author>
+        <genre>Fantasy</genre>
+        <description>A museum researcher races through Peru to break an ancient Incan curse.</description>
+        <price>$12</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>The Memory of Borrowed Books</title>
+        <author>Meg Anderson</author>
+        <genre>Fantasy</genre>
+        <description>A librarian finds a magical hidden room that could save her library.</description>
+        <price>$8</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>The Stolen Crown</title>
+        <author>L.J. Andrews</author>
+        <genre>Fantasy</genre>
+        <description>Two shipwrecked rivals must work together to find their way home.</description>
+        <price>$10</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>Strange Lights</title>
+        <author>Mira González</author>
+        <genre>Science Fiction</genre>
+        <description>A paranormal investigator protects her adopted Chupacabra toddler from a secret agency.</description>
+        <price>$13</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>The Book of the Dead</title>
+        <author>Jonathan Strahan</author>
+        <genre>Science Fiction</genre>
+        <description>Short stories exploring death and what might come after.</description>
+        <price>$23</price>
+    </book>
+    <book type="fiction" new="yes">
+        <title>Sea of Tranquility</title>
+        <author>Emily St. John Mandel</author>
+        <genre>Science Fiction</genre>
+        <description>A detective investigates a strange event that links lives across 500 years.</description>
+        <price>$13</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>As We Fall Through Time</title>
+        <author>Claire North</author>
+        <genre>Science Fiction</genre>
+        <description>Time travelers try to save loved ones as history breaks apart.</description>
+        <price>$10</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>Life Out of Order</title>
+        <author>Audrey Niffenegger</author>
+        <genre>Science Fiction</genre>
+        <description>A young woman slips through time and sees a future she can't change.</description>
+        <price>$22</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>Finalist</title>
+        <author>Faith Gladwin</author>
+        <genre>Thriller</genre>
+        <description>Seven ballerinas compete in a cursed mansion where only one survives.</description>
+        <price>$13</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>My Violent Muse</title>
+        <author>Rosie Sycamore</author>
+        <genre>Thriller</genre>
+        <description>A struggling artist is pulled into a yearly ritual of revenge killings.</description>
+        <price>$15</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>Angels &amp; Demons</title>
+        <author>Dan Brown</author>
+        <genre>Thriller</genre>
+        <description>A symbologist races to stop a bomb hidden in Vatican City.</description>
+        <price>$24</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>The Housemaid's Secret</title>
+        <author>Freida McFadden</author>
+        <genre>Thriller</genre>
+        <description>A housemaid with a dark past uncovers her employer's secret.</description>
+        <price>$15</price>
+    </book>
+    <book type="fiction" new="yes">
+        <title>The Guest List</title>
+        <author>Lucy Foley</author>
+        <genre>Thriller</genre>
+        <description>A glamorous island wedding turns deadly when a guest is found dead.</description>
+        <price>$14</price>
+    </book>
+    <book type="fiction" new="yes">
+        <title>Broken Rival</title>
+        <author>Tessa Bailey</author>
+        <genre>Romance</genre>
+        <description>A girl stranded from the future is torn between two brothers.</description>
+        <price>$12</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>Love You to Death</title>
+        <author>Jenna Levine</author>
+        <genre>Romance</genre>
+        <description>After dying, a woman gets a second chance at life and finds love with her grim reaper.</description>
+        <price>$16</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>A Court of Splintered Harmony</title>
+        <author>Sarah J. Maas</author>
+        <genre>Romance</genre>
+        <description>The Night Court must reunite to fight an ancient threat.</description>
+        <price>$18</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>Reminders of Him</title>
+        <author>Colleen Hoover</author>
+        <genre>Romance</genre>
+        <description>A mother leaving prison fights to reconnect with her daughter.</description>
+        <price>$20</price>
+    </book>
+    <book type="fiction" new="no">
+        <title>The Night We Met</title>
+        <author>Abby Jimenez</author>
+        <genre>Romance</genre>
+        <description>A woman slowly falls for her boyfriend's best friend, who hides his feelings to protect their friendship.</description>
+        <price>$15</price>
+    </book>
+</bookshop>
