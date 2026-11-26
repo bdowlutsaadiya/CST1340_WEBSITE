@@ -1,5 +1,5 @@
 <!ELEMENT bookshop (book+)>
-<!ELEMENT book (title, author, genre, description, price)>
+<!ELEMENT book (title, author, genre, description, price,image)>
 <!ELEMENT title (#PCDATA)>
 <!ELEMENT author (#PCDATA)>
 <!ELEMENT genre (#PCDATA)>
