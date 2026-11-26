@@ -1,0 +1,43 @@
+/* Keep the html and body elements at full height  */
+body, html {
+height: 100%;
+margin: 0;
+}
+
+/* Keep the background images fixed and cover the entire viewport  */
+.background1, .background2, .background3 {
+position: relative;
+background-attachment: fixed;
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+.background1 {
+background-image: 
+url("https://i.pinimg.com/736x/6a/2a/c5/6a2ac5bfac6d4c5d420fdac7c1d7d644.jpg");
+min-height: 50%;
+}
+
+.background2 {
+background-image: 
+url("https://i.pinimg.com/1200x/1a/5e/20/1a5e207db374f4ccbb892d2dd53217f7.jpg");
+min-height: 400px;
+}
+
+.background3 {
+background-image: 
+url("https://i.pinimg.com/736x/35/8f/d8/358fd84c8f06e34ff9617e0b97d9ab2a.jpg");
+min-height: 500px;
+}
+
+/* Glass effect for the caption text */
+.caption {
+    text-align: center;
+    margin: 0 auto;
+    color: white;
+    background: rgba(90, 50, 50, 0.15);
+    backdrop-filter: blur(6px);
+    padding: 20px 30px;
+    border-radius: 10px;
+}
