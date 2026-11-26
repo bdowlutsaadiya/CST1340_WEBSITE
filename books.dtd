@@ -5,6 +5,7 @@
 <!ELEMENT genre (#PCDATA)>
 <!ELEMENT description (#PCDATA)>
 <!ELEMENT price (#PCDATA)>
+<!ELEMENT image (#PCDATA)>
 
 <!ATTLIST book
     type (fiction | non-fiction) #REQUIRED

@@ -4,7 +4,7 @@ A 2-page website developed for our group coursework case study. It features a ma
 
 ## Team Members & Responsibilities
 - **Dowlut Saadiya** (`@bdowlutsaadiya`) and **Dabeea Gounnishi** (`@AnshiDabeea20`) – Main HTML Page + CSS
-- **Foogooa Tahnee Ila** (`@github-username-2`) and **Bissonauth Divyanshi** (`@ledisha03-stack`) – XML, DTD and XSL
+- **Foogooa Tahnee Ila** (`@ifoogooa-coder`) and **Bissonauth Divyanshi** (`@ledisha03-stack`) – XML, DTD and XSL
 - **[ Teammates ]** (`@github-username-4`) – [e.g., Testing, validation & Group Report]
 
 ## Project Structure
