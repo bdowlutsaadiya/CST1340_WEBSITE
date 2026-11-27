@@ -19,121 +19,128 @@
         <title>DASI BOOKSHOP</title>
     </head>
 
+    
     <body>
-        <!-- MAIN BANNER -->
-        <!-- Parallax scrolling starts here -->
-        <!-- at the start of each section, we have a div with a background image and caption. -->
-        <div class="background1"> <!-- Container styled via the "background1" CSS class (a background image) -->
-            <div class="caption"> <!-- Inner container for positioning or styling caption text. -->
-                <table width="100%">
-                    <tr>
-                        <td>
-                            <h1>DASI - Your Favourite Bookshop</h1>
-                        </td>
+        <header class="header">
 
-                        <!-- ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
+            <table width="100%">
+                <tr>
+                    <td align="left">
+                        <h1>DASI BOOKSHOP</h1>
+                        <p>Your next chapter starts here.</p>
+                    </td>
 
-                        <td align="right">
-                            <a href="about.html">About</a>
-                            &nbsp;&nbsp;&nbsp; <!-- adding space between links -->
-                            <a href="cart.html">Cart</a>
-                        </td>
-                    </tr>
-                </table>
+                    <!-- ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
+
+                    <td align="right">
+                        <a href="about.html">About Us</a>
+                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
+                        <a href="cart.html">Cart</a>
+                    </td>
+                </tr>
+            </table>
+        </header>
+
+
+        <!-- NAVIGATION BAR TO BE MADE PRETTY AFTER WITH CSS.. -->
+        <nav class="navigation">
+
+            <table width="100%">
+                <tr>
+                    <td align="center">
+                        <a href="index.html">Home</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="staffpicks.html">Staff Picks</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="books.xml">Books</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="events.html">Events</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="merchandise.html">Merchandise</a>
+                    </td>
+                </tr>
+            </table>
+        </nav>
+
+
+        <!-- MAIN BANNER , just added, wasnt there before -->
+        <div class="background1">
+
+            <div class="caption">
+                <h1>Welcome to DASI!</h1>
+
+                <p>
+                    Discover new stories, revisit old favourites
+                    and find your next great read.
+                </p>
             </div>
         </div>
-
-        <!-- NAVIGATION BAR (not in trial file)  + TO BE MADE PRETTY AFTER WITH CSS... -->
-        <table width="100%">
-            <tr>
-                <td align="center">
-                    <a href="index.html">Home</a>
-                </td>
-
-                <td align="center">
-                    <a href="staffpicks.html">Staff Picks</a>
-                </td>
-
-                <td align="center">
-                    <a href="books.xml">Books</a>
-                </td>
-
-                <td align="center">
-                    <a href="events.html">Events</a>
-                </td>
-
-                <td align="center">
-                    <a href="merchandise.html">Merchandise</a>
-                </td>
-            </tr>
-        </table>
-
-
 
         <!-- ADD SECTION ABT PICTURE OF BOOKSTORE - CODE IN TRIAL -->
 
-        <!-- ABOUT US SECTION, IF HAVE THIS THEN DONT DO SEPARATE HTML FILE FOR ABOUT, JUST LINK ABOUT FROM ABOVE TO THIS PART-->
-        <div style="color: rgb(50, 32, 32); background-color:white; text-align: justify; padding:20px 50px;">
-            <!-- Text block with dark brown text, white background, justified alignment, and 20px top/bottom, 50px left/right padding. -->
-            <h2 style="text-align:center;">Want to know about us?</h2> <!-- Centered subheading asking about the bookshop. -->
-            <p>type something here...
-                maybe a paragraph about the bookshop, its history, and what it offers to customers. You can also include information about special events, promotions, or any unique features that set your bookshop apart from others.
+
+        <!-- ABOUT US SECTION -->
+        <div class="about-section">
+            <h2>A Bookshop for Every Reader</h2>
+
+            <p>
+                Welcome to DASI, a place where stories bring people together.
+                Whether you enjoy romance, mystery, fantasy or non-fiction,
+                we have something for every kind of reader.
             </p>
+
+            <p>
+                Explore our collection, discover recommendations from
+                our team and join us for events celebrating the joy of reading.
+            </p>
+
+            <a href="about.html">Discover More About Us</a>
+
         </div>
 
-        <!-- line break ?????? -->
 
-        <!-- OPENING HOURS -->
-        <div class="background2">
+        <!-- LATEST BOOKS SECTION -->
+        <div class="latest-books">
+            <h2>Discover Something New</h2>
+
+            <p>
+                Looking for your next favourite book?
+                Explore our latest collection and discover exciting new stories.
+            </p>
+
+            <a href="books.xml">Explore Our Books</a>
+        </div>
+
+
+        <!-- BROWSE BOOKS BY GENRE BANNER -->
+        <div class="background3">
+
             <div class="caption">
-                <h2>Come Visit Us!</h2>
+                <h2>Explore Our Collection</h2>
+
+                <p>
+                    From page-turning mysteries to unforgettable adventures,
+                    there is a story waiting for you.
+                </p>
             </div>
-        </div>
-        
-        <!-- SEE WHAT IS THIS COLOUR AND SEE IF CHANGE - was not in align -->
-        <div style="color: rgb(50, 32, 32); background-color:white; text-align:center; padding:20px 50px;">
-
-            <h2>Opening Hours</h2>
-
-            <table width="50%" border="1" align="center"> <!-- see why put align as is not in trial -->
-                <tr> <!-- add table row -->
-                    <th>Day</th>  <!-- add columns for this row -->
-                    <th>Opening Hours</th>
-                </tr>
-
-                <tr> <!-- 2nd table row + column data for row 2 -->
-                    <td>Monday - Friday</td>
-                    <td>9:00 AM - 6:00 PM</td>
-                </tr>
-
-                <tr> <!-- 3rd table row + col data for row 3 -->
-                    <td>Saturday</td>
-                    <td>9:00 AM - 4:00 PM</td>
-                </tr>
-
-                <tr> <!-- 4th table row + col data for row 4 -->
-                    <td>Sunday</td>
-                    <td>Closed</td>
-                </tr>
-            </table>
 
         </div>
 
-        <!-- BROWSE BOOKS BY GENRE -->
-        <div class="background3"> <!-- Third background banner container styled by "background3" in styles.css. -->
-            <div class="caption"> <!-- Caption wrapper inside the third background block. -->
-                <h2>Start Browsing Your Favourite Stories</h2>  <!-- Level-3 heading encouraging further exploration. -->
-            </div>
-        </div>
 
-        <!-- SEE WHAT IS THIS COLOUR AND SEE IF CHANGE - was not in align -->
-        <div style="color: rgb(255, 255, 255); background-color:rgba(28, 18, 18, 0.715); text-align:center; padding:20px 50px;">
-        <!-- Semi-transparent dark brown box with white text and centered alignment (note: the second text-align:center overrides text-align:justify). -->
+        <!-- BOOK GENRES -->
+        <div class="genre-section">
+            <p>Start Browsing Your Favourite Stories</p>
 
-            <p>Click on the links below to explore our collection.</p>
-
-            <table width="100%"><!-- another table to find genres with each genre and link (TO MAKE PRETTY WITH UI AND CSS)-->
-                <tr> <!-- first row in that table -->
+            <table width="100%">
+                <tr>
                     <td align="center">
                         <a href="romance.html">Romance</a>
                     </td>
@@ -187,125 +194,225 @@
                     </td>
                 </tr>
             </table>
-
         </div>
 
-        <!-- LINE BREAK -->
-
-        <!-- NEWSLETTER SECTION --> <!-- not in table form as in trial..see if need it -->
-        <div class="background1">
-            <div class="caption">
-                <h2>Stay in the Loop!</h2>
-            </div>
-        </div>
-
-        <!-- SEE WHAT THIS COLOUR DOES & change if needed -->
-        <div style="color: rgb(50, 32, 32); background-color:white; text-align:center; padding:20px 50px;">
+        <!-- STAFF PICKS SECTION, do it if get time -->
+        <div class="staff-picks">
+            <h2>Chosen by Our Booksellers</h2>
 
             <p>
-                Discover new books, upcoming events and updates
-                from our bookstore.
+                Not sure what to read next?
+                Discover some of our team's favourite books and recommendations.
             </p>
 
-            <a href="newsletter.html">
-                Click here to join our email list! 
-            </a>
+            <a href="staffpicks.html">Explore Staff Picks</a>
+        </div>
+
+
+        <!-- MERCHANDISE AND EVENTS BANNER -->
+        <div class="background2">
+
+            <div class="caption">
+                <h2>More to Discover at DASI</h2>
+
+                <p>
+                    Take a little piece of the bookshop home
+                    or join us for our upcoming events.
+                </p>
+            </div>
 
         </div>
+
 
         <!-- MERCHANDISE AND EVENTS -->
-        <div class="background3">
+        <div class="merch-events">
+            <table width="100%">
+
+                <tr>
+                    <!-- MERCHANDISE -->
+                    <td width="50%" align="center">
+
+                        <h2>Bookshop Merchandise</h2>
+
+                        <img src="merch1.jpg" width="100" height="100">
+                        <img src="merch2.jpg" width="100" height="100">
+                        <br>
+                        <img src="merch3.jpg" width="100" height="100">
+                        <img src="merch4.jpg" width="100" height="100">
+
+                        <p>
+                            Discover our bookshop merchandise
+                            and find something special to take home.
+                        </p>
+
+                        <a href="merchandise.html">View Merchandise</a>
+                    </td>
+
+
+                    <!-- EVENTS -->
+                    <td width="50%" align="center">
+                        <h2>Upcoming Events</h2>
+
+                        <p>
+                            Join us for book clubs, reading sessions
+                            and other activities for book lovers.
+                        </p>
+
+                        <table width="90%" border="1">
+                            <tr>
+                                <th>Discover</th>
+                                <th>Activities</th>
+                            </tr>
+
+                            <tr>
+                                <td>Book Clubs</td>
+                                <td>Meet fellow readers</td>
+                            </tr>
+
+                            <tr>
+                                <td>Author Events</td>
+                                <td>Meet your favourite authors</td>
+                            </tr>
+
+                            <tr>
+                                <td>Reading Sessions</td>
+                                <td>Enjoy stories together</td>
+                            </tr>
+
+                        </table>
+
+                        <p>
+                            <a href="events.html">View All Events</a>
+                        </p>
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+
+        <!-- NEWSLETTER SECTION -->
+        <div class="newsletter">
+            <h2>Stay in the Loop!</h2>
+
+            <p>
+                Be the first to hear about new arrivals,
+                upcoming events and special updates from DASI.
+            </p>
+
+            <a href="newsletter.html">Join Our Mailing List</a>
+
+        </div>
+
+
+        <!-- OPENING HOURS BANNER -->
+        <div class="background1">
+
             <div class="caption">
-                <h2>Dig Deeper!</h2>  <!-- maybe change this writing -->
+                <h2>Come Visit Us!</h2>
+
+                <p>
+                    Stop by, browse our shelves and find your next read.
+                </p>
             </div>
+
         </div>
 
-        <table width="100%"> <!-- see if need border too...as trial -->
-            <tr>
 
-                <!-- MERCHANDISE -->
-                <td width="60%" align="center"> <!-- see if need to add align as not in trial -->
+        <!-- OPENING HOURS -->
+        <div class="opening-hours">
 
-                    <h2>Merchandise</h2> 
-                    <!-- SEE DIMENSIONS...NOT SAME AS TRIAL -->
-                    <img src="merch1.jpg" width="100" height="100">
-                    <img src="merch2.jpg" width="100" height="100">
-                    <img src="merch3.jpg" width="100" height="100">
-                    <img src="merch4.jpg" width="100" height="100">
+            <h2>Opening Hours</h2>
 
-                    <p>
-                        <a href="merchandise.html">
-                            View Merchandise
-                        </a>
-                    </p>
+            <table width="50%" border="1" align="center">
 
-                </td>
+                <tr>
+                    <th>Day</th>
+                    <th>Opening Hours</th>
+                </tr>
 
-                <!-- EVENTS -->
-                <td width="40%" align="center">
+                <tr>
+                    <td>Monday - Friday</td>
+                    <td>9:00 AM - 6:00 PM</td>
+                </tr>
 
-                    <h2>Events</h2>
+                <tr>
+                    <td>Saturday</td>
+                    <td>9:00 AM - 4:00 PM</td>
+                </tr>
 
-                    <p>Upcoming events and activities</p>
+                <tr>
+                    <td>Sunday</td>
+                    <td>Closed</td>
+                </tr>
 
-                    <table width="100%" border="1"> <!-- add 2 cols here...1 for small calender & 1 for actual descr -->
-                        <tr>
-                            <td align="center">
-                                Small Calendar
-                            </td>
-                        </tr>
-                    </table>
+            </table>
 
-                    <p>
-                        <a href="events.html"> <!-- separate html for more events...hence add a pretty button-->
-                            View Events
-                        </a>
-                    </p>
-
-                </td>
-
-            </tr>
-        </table>
-
-        <!-- LATEST BOOKS SECTION - added...not in trial -->
-        <div class="background1"> <!-- Reuses the "background1" class for another banner block. -->
-            <div class="caption"> <!-- Caption wrapper inside the banner. -->
-                <h3>CHECK OUT OUR LATEST BOOKS!</h3> <!-- Uppercase heading highlighting new books. -->
-                <a href="books.xml">Books</a> <!-- Link to books.xml labeled "Books". -->
-            </div>
         </div>
 
-        <!-- TO MAKE THE 3 HEADINGS ALIGN -->
-        <footer style="color:#ddd;background-color:#282E34;text-align:center;padding:50px 80px;text-align: justify;">
-            <!-- Dark slate-gray bottom block with light gray text and 50px top/bottom, 80px left/right padding. -->
-            <p>Want to know more about us?</p>
-            <table width="100%">  <!-- FOOTER THINGIE -->
-            <tr> <!-- row divided into 3 equal parts -->
-                <td width="33%">
-                    <h3>Find Us</h3>
-                    <p>Address</p>
-                    <a href="https://maps.google.com/">  <!-- see if maybe delete as we dont hve a location -->
-                            Map & Directions
-                        </a>
-                </td>
 
-                <td width="33%"> <!-- TO FILL LATER -->
-                    <h3>Contact Us</h3> 
-                    <p>Email</p>
-                    <p>Telephone</p>
-                </td>
+        <!-- FOOTER -->
+        <footer class="footer">
 
-                <td width="33%">
-                    <h3>Social Media</h3>  <!-- HERE ADD SMALL PICS OF INSTA, X, FB LOGO INSTEAD OF LINKS -->
-                    <a href="https://www.instagram.com/">Instagram</a>
-                    <br>
-                    <a href="https://www.facebook.com/">Facebook</a>
-                </td>
-            </tr>
-        </table>
-        <p>&copy; 2026 DASI - Your Favourite Bookshop</p>  <!-- adds the little copyright message -->
+            <p>Thank you for visiting DASI Bookshop!</p>
 
-    </footer>
-    
+            <table width="100%">
+
+                <tr>
+
+                    <!-- FIND US -->
+                    <td width="33%" align="center">
+
+                        <h3>Find Us</h3>
+
+                        <p>[Bookshop Address]</p>
+
+                        <!-- Add a real map link when the location is decided -->
+
+                    </td>
+
+
+                    <!-- CONTACT US -->
+                    <td width="33%" align="center">
+
+                        <h3>Contact Us</h3>
+
+                        <p>[Bookshop Email]</p>
+                        <p>[Bookshop Telephone]</p>
+
+                    </td>
+
+
+                    <!-- SOCIAL MEDIA -->
+                    <td width="33%" align="center">
+
+                        <h3>Follow Us</h3>
+
+                        <a href="https://www.instagram.com/">Instagram</a>
+
+                        <br>
+
+                        <a href="https://www.facebook.com/">Facebook</a>
+
+                        <br>
+
+                        <a href="https://www.tiktok.com/">TikTok</a>
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+            <p align="center">
+                &copy; 2026 DASI - Your Favourite Bookshop
+            </p>
+
+        </footer>
+
     </body>
+
 </html>
