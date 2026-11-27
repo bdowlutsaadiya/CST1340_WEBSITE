@@ -106,7 +106,7 @@
         <price>$24</price>
         <image>images/angels_and_demons.jpg</image>
     </book>
-    <book type="fiction" new="no">
+    <book type="fiction" new="yes">
         <title>The Housemaid's Secret</title>
         <author>Freida McFadden</author>
         <genre>Thriller</genre>
@@ -247,7 +247,7 @@
         <image>images/how_not_to_hate_your_husband_after_kids.jpg</image>
     </book>
 
-    <book type="non-fiction" new="no">
+    <book type="non-fiction" new="yes">
         <title>The 7 Habits of Highly Effective People</title>
         <author>Stephen R. Covey    </author>
         <genre>Business &amp; Money</genre>
@@ -263,7 +263,7 @@
         <price>$12.97</price>
         <image>images/essentialism.jpg</image>
     </book>
-    <book type="non-fiction" new="no">
+    <book type="non-fiction" new="yes">
         <title>Mindset: The New Psychology of Success</title>
         <author>Carol S. Dweck</author>
         <genre>Business &amp; Money</genre>
@@ -271,7 +271,7 @@
         <price>$18.40</price>
         <image>images/mindset.jpg</image>
     </book>
-    <book type="non-fiction" new="no">
+    <book type="non-fiction" new="yes">
         <title>The Lean Startup</title>
         <author>Eric Ries</author>
         <genre>Business &amp; Money</genre>
