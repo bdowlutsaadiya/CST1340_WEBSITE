@@ -162,4 +162,170 @@
         <price>$15</price>
         <image>images/the_night_we_met.jpg</image>
     </book>
+
+
+    <book type="non-fiction" new="no">
+        <title>The Angels Among Us</title>
+        <author>Dr. Marc Siegel</author>
+        <genre>Religion and Spirituality</genre>
+        <description>God’s messengers are walking among us.</description>
+        <price>$27.45</price>
+        <image>images/the_angels_among_us.jpg</image>
+    </book>
+
+    <book type="non-fiction" new="no">
+        <title>Return to the Shack</title>
+        <author>Wm. Paul Young</author>
+        <genre>Religion and Spirituality</genre>
+        <description>How does life go on in the face of irreconcilable loss and how can the irredeemable find redemption?</description>
+        <price>$16.76</price>
+        <image>images/return_to_the_shack.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>Dust to Dust: Aging Wisely in an Anti-Aging World</title>
+        <author>Jen Wilkin</author>
+        <genre>Religion and Spirituality</genre>
+        <description>A Hopeful Perspective on Aging and the Aged</description>
+        <price>$10.91</price>
+        <image>images/dust_to_dust.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>Tao Te Ching</title>
+        <author>Lao-Tzu</author>
+        <genre>Religion and Spirituality</genre>
+        <description>A classic Daoist text offering short, philosophical insights on harmony and natural flow.</description>
+        <price>$20</price>
+        <image>images/tao_te_ching.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>The Dhammapada</title>
+        <author>Gautama Buddha</author>
+        <genre>Religion and Spirituality</genre>
+        <description>A collection of sayings attributed to the Buddha, emphasizing ethical and philosophical principles.</description>
+        <price>$15</price>
+        <image>images/the_dhammapada.jpg</image>
+    </book>
+
+    <book type="non-fiction" new="no">
+        <title>In the Shadow of Eight</title>
+        <author>Collin Gosselin</author>
+        <genre>Parenting and Relationships</genre>
+        <description>Collin Gosselin breaks his silence to share the shocking story hidden behind the facade of a picture-perfect family.</description>
+        <price>$16.99</price>
+        <image>images/in_the_shadow_of_eight.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>Giving The Love That Heals</title>
+        <author>Harville Hendrix, Helen Hunt</author>
+        <genre>Parenting and Relationships</genre>
+        <description>A parenting and relationship guide about healing your own childhood wounds to build a healthier bond with your children.</description>
+        <price>$14.99</price>
+        <image>images/giving_the_love_that_heals.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>Good Inside</title>
+        <author>Becky Kennedy</author>
+        <genre>Parenting and Relationships</genre>
+        <description>A guide to compassionate, boundary-setting parenting that builds emotional resilience.</description>
+        <price>$13.99</price>
+        <image>images/good_inside.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>Hold Me Tight</title>
+        <author>Dr. Sue Johnson</author>
+        <genre>Parenting and Relationships</genre>
+        <description>A guide to strengthening emotional bonds and resolving conflicts in relationships.</description>
+        <price>$15.99</price>
+        <image>images/hold_me_tight.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>How Not to Hate Your Husband After Kids</title>
+        <author>Jancee Dunn</author>
+        <genre>Parenting and Relationships</genre>
+        <description>Discover a hilariously candid story of one woman's journey to bring her post-baby marriage back from the brink.</description>
+        <price>$14.99</price>
+        <image>images/how_not_to_hate_your_husband_after_kids.jpg</image>
+    </book>
+
+    <book type="non-fiction" new="no">
+        <title>The 7 Habits of Highly Effective People</title>
+        <author>Stephen R. Covey    </author>
+        <genre>Business &amp; Money</genre>
+        <description>A principle-centered framework for personal and interpersonal growth.</description>
+        <price>$14.99</price>
+        <image>images/habits_of_highly_effective_people.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>The Essentialism Planner</title>
+        <author>Greg Mckeown</author>
+        <genre>Business &amp; Money</genre>
+        <description>A 90-Day guide to accomplishing more by doing less.</description>
+        <price>$12.97</price>
+        <image>images/essentialism.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>Mindset: The New Psychology of Success</title>
+        <author>Carol S. Dweck</author>
+        <genre>Business &amp; Money</genre>
+        <description>Discover how people's beliefs about their abilities shape their motivation, resilience, and achievements.</description>
+        <price>$18.40</price>
+        <image>images/mindset.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>The Lean Startup</title>
+        <author>Eric Ries</author>
+        <genre>Business &amp; Money</genre>
+        <description>Learn as teams how to test assumptions quickly and have high adaptability based on real customer behavior</description>
+        <price>$8.55</price>
+        <image>images/the_lean_startup.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>How to Make Money in Stocks</title>
+        <author>William J. O'Neil</author>
+        <genre>Business &amp; Money</genre>
+        <description>Learn to wisely invest with this bestselling investment system.</description>
+        <price>$57.89</price>
+        <image>images/how_to_make_money_in_stocks.jpg</image>
+    </book>
+
+    <book type="non-fiction" new="no">
+        <title>Sapiens: The Birth of Humankind</title>
+        <author>Yuval Noah Harari</author>
+        <genre>History</genre>
+        <description>Explore the ways in which biology and history have defined us and enhanced our understanding of being human'.</description>
+        <price>$10.19</price>
+        <image>images/sapiens.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>Killers of the Flower Moon</title>
+        <author>David Grann</author>
+        <genre>History</genre>
+        <description>The 1920s murders of wealthy Osage Nation members in Oklahoma and the early federal investigation that shaped the FBI.</description>
+        <price>$13.99</price>
+        <image>images/killers_of_the_flower_moon.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>Guns, Germs, and Steel</title>
+        <author>Jared Diamond</author>
+        <genre>History</genre>
+        <description>Discover why Eurasian civilizations came to dominate other parts of the world due to environmental and geographic advantages rather than biological differences.</description>
+        <price>$26.80</price>
+        <image>images/guns_germs_and_steel.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>The Wager: A Tale of Shipwreck, Mutiny and Murder</title>
+        <author>David Grann</author>
+        <genre>History</genre>
+        <description>Dive into the nerve-wrecking truth behindthe 1741 wreck of the British warship HMS Wager off Patagonia.</description>
+        <price>$14.99</price>
+        <image>images/the_wager.jpg</image>
+    </book>
+    <book type="non-fiction" new="no">
+        <title>The Warmth of Other Suns</title>
+        <author>Isabel Wilkerson</author>
+        <genre>History</genre>
+        <description>Discover thedecades-long movement of nearly six million Black Americans from the Jim Crow South to the North and West between roughly 1915 and 1970.</description>
+        <price>$20.87</price>
+        <image>images/the_warmth_of_other_suns.jpg</image>
+    </book>
 </bookshop>

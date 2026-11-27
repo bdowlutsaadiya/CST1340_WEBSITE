@@ -6,6 +6,14 @@
         <title>Bookshop</title>
         <link rel="stylesheet" href="styles.css"/>
         <link rel="stylesheet" href="books.css?v=2"/>
+
+        <style>
+            .link{
+                color: white;
+                font-size: 15px;
+                font-weight: bold;
+            }
+        </style>
     </head>
             
     <body style="margin: 0; background-color: #f5f0ef;">
@@ -29,23 +37,28 @@
             <div class="caption">
                 <h1>Discover our books</h1>
             </div>
-                
-            <table>
-                <xsl:for-each select="bookshop/book[position() mod 4 = 1]">
-                    <tr>
-                        <xsl:for-each select=". | following-sibling::book[position() &lt; 4]">
-                            <td>
-                                <a href="#{generate-id()}">
-                                    <img src="{image}"/><br/>
-                                    <xsl:value-of select="title"/><br/>
-                                </a><br/>
+            
+            <div style="text-align: center;margin: 180px;" class="caption">
+                <table>
+                    <xsl:for-each select="bookshop/book[position() mod 4 = 1]">
+                        <tr>
+                            <xsl:for-each select=". | following-sibling::book[position() &lt; 4]">
+                                <td>
+                                    <a href="#{generate-id()}" class="link">
+                                        <img src="{image}"/><br/>
+                                        <xsl:value-of select="title"/>
+                                        <br/>
+                                    </a>
+                                    <br/>
                                     <xsl:value-of select="author"/><br/>
-                                    <xsl:value-of select="price"/><br/>
-                            </td>
-                        </xsl:for-each>
-                    </tr>
-                </xsl:for-each>
-            </table>
+                                    <xsl:value-of select="price"/><br/><br/>
+                                </td>
+                            </xsl:for-each>
+                        </tr>
+                    </xsl:for-each>
+                </table>
+            </div>
+            
         </div>
             <xsl:for-each select="bookshop/book">
                 <div class="popup" id="{generate-id()}">
