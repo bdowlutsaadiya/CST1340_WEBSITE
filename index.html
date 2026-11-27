@@ -16,17 +16,63 @@
         <meta name="google" content="notranslate">
         <!--prevents google from translating the page-->
         <link rel="stylesheet" type="text/css" href="styles.css">
-        <title>NotYetDecided</title>
+        <title>DASI BOOKSHOP</title>
     </head>
 
+    <body>
+        <!-- MAIN BANNER -->
         <!-- Parallax scrolling starts here -->
-         <!-- at the start of each section, we have a div with a background image and caption. -->
+        <!-- at the start of each section, we have a div with a background image and caption. -->
         <div class="background1"> <!-- Container styled via the "background1" CSS class (a background image) -->
             <div class="caption"> <!-- Inner container for positioning or styling caption text. -->
-                <h1 style="font-family: Arial, sans-serif;">DASI - Your Favourite Bookshop</h1> <!-- Heading using inline CSS to set the font family to Arial or a fallback sans-serif font. -->
+                <table width="100%">
+                    <tr>
+                        <td>
+                            <h1>DASI - Your Favourite Bookshop</h1>
+                        </td>
+
+                        <!-- ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
+
+                        <td align="right">
+                            <a href="about.html">About</a>
+                            &nbsp;&nbsp;&nbsp; <!-- adding space between links -->
+                            <a href="cart.html">Cart</a>
+                        </td>
+                    </tr>
+                </table>
             </div>
         </div>
 
+        <!-- NAVIGATION BAR (not in trial file)  + TO BE MADE PRETTY AFTER WITH CSS... -->
+        <table width="100%">
+            <tr>
+                <td align="center">
+                    <a href="index.html">Home</a>
+                </td>
+
+                <td align="center">
+                    <a href="staffpicks.html">Staff Picks</a>
+                </td>
+
+                <td align="center">
+                    <a href="books.xml">Books</a>
+                </td>
+
+                <td align="center">
+                    <a href="events.html">Events</a>
+                </td>
+
+                <td align="center">
+                    <a href="merchandise.html">Merchandise</a>
+                </td>
+            </tr>
+        </table>
+
+
+
+        <!-- ADD SECTION ABT PICTURE OF BOOKSTORE - CODE IN TRIAL -->
+
+        <!-- ABOUT US SECTION, IF HAVE THIS THEN DONT DO SEPARATE HTML FILE FOR ABOUT, JUST LINK ABOUT FROM ABOVE TO THIS PART-->
         <div style="color: rgb(50, 32, 32); background-color:white; text-align: justify; padding:20px 50px;">
             <!-- Text block with dark brown text, white background, justified alignment, and 20px top/bottom, 50px left/right padding. -->
             <h2 style="text-align:center;">Want to know about us?</h2> <!-- Centered subheading asking about the bookshop. -->
@@ -35,29 +81,193 @@
             </p>
         </div>
 
+        <!-- line break ?????? -->
 
-
-        <div class="background2"> <!-- Second background banner container styled by "background2" in styles.css. -->
-            <div class="caption"> <!-- Caption wrapper inside the second background block. -->
-                <h3>Start Browsing your favourite stories</h3>
+        <!-- OPENING HOURS -->
+        <div class="background2">
+            <div class="caption">
+                <h2>Come Visit Us!</h2>
             </div>
-        </div>
-
-    
-        <div style="color: rgb(255, 255, 255); background-color:rgba(28, 18, 18, 0.715); text-align: justify; padding:20px 50px;text-align:center;">
-            <!-- Semi-transparent dark brown box with white text and centered alignment (note: the second text-align:center overrides text-align:justify). -->
-            <p >Click on the links below to explore our collection.</p>
         </div>
         
+        <!-- SEE WHAT IS THIS COLOUR AND SEE IF CHANGE - was not in align -->
+        <div style="color: rgb(50, 32, 32); background-color:white; text-align:center; padding:20px 50px;">
 
+            <h2>Opening Hours</h2>
 
+            <table width="50%" border="1" align="center"> <!-- see why put align as is not in trial -->
+                <tr> <!-- add table row -->
+                    <th>Day</th>  <!-- add columns for this row -->
+                    <th>Opening Hours</th>
+                </tr>
+
+                <tr> <!-- 2nd table row + column data for row 2 -->
+                    <td>Monday - Friday</td>
+                    <td>9:00 AM - 6:00 PM</td>
+                </tr>
+
+                <tr> <!-- 3rd table row + col data for row 3 -->
+                    <td>Saturday</td>
+                    <td>9:00 AM - 4:00 PM</td>
+                </tr>
+
+                <tr> <!-- 4th table row + col data for row 4 -->
+                    <td>Sunday</td>
+                    <td>Closed</td>
+                </tr>
+            </table>
+
+        </div>
+
+        <!-- BROWSE BOOKS BY GENRE -->
         <div class="background3"> <!-- Third background banner container styled by "background3" in styles.css. -->
             <div class="caption"> <!-- Caption wrapper inside the third background block. -->
-                <h3>Dig deeper!</h3> <!-- Level-3 heading encouraging further exploration. -->
+                <h2>Start Browsing Your Favourite Stories</h2>  <!-- Level-3 heading encouraging further exploration. -->
             </div>
         </div>
 
+        <!-- SEE WHAT IS THIS COLOUR AND SEE IF CHANGE - was not in align -->
+        <div style="color: rgb(255, 255, 255); background-color:rgba(28, 18, 18, 0.715); text-align:center; padding:20px 50px;">
+        <!-- Semi-transparent dark brown box with white text and centered alignment (note: the second text-align:center overrides text-align:justify). -->
 
+            <p>Click on the links below to explore our collection.</p>
+
+            <table width="100%"><!-- another table to find genres with each genre and link (TO MAKE PRETTY WITH UI AND CSS)-->
+                <tr> <!-- first row in that table -->
+                    <td align="center">
+                        <a href="romance.html">Romance</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="thrillers.html">Thrillers</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="mystery.html">Mystery</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="fantasy.html">Fantasy</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="center">
+                        <a href="children.html">Children</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="youngadult.html">Young Adult</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="scifi.html">Sci-Fi</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="historical.html">Historical</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="center">
+                        <a href="history.html">History</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="philosophy.html">Philosophy</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="guides.html">Guides</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="other.html">Other Genres</a>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+
+        <!-- LINE BREAK -->
+
+        <!-- NEWSLETTER SECTION --> <!-- not in table form as in trial..see if need it -->
+        <div class="background1">
+            <div class="caption">
+                <h2>Stay in the Loop!</h2>
+            </div>
+        </div>
+
+        <!-- SEE WHAT THIS COLOUR DOES & change if needed -->
+        <div style="color: rgb(50, 32, 32); background-color:white; text-align:center; padding:20px 50px;">
+
+            <p>
+                Discover new books, upcoming events and updates
+                from our bookstore.
+            </p>
+
+            <a href="newsletter.html">
+                Click here to join our email list! 
+            </a>
+
+        </div>
+
+        <!-- MERCHANDISE AND EVENTS -->
+        <div class="background3">
+            <div class="caption">
+                <h2>Dig Deeper!</h2>  <!-- maybe change this writing -->
+            </div>
+        </div>
+
+        <table width="100%"> <!-- see if need border too...as trial -->
+            <tr>
+
+                <!-- MERCHANDISE -->
+                <td width="60%" align="center"> <!-- see if need to add align as not in trial -->
+
+                    <h2>Merchandise</h2> 
+                    <!-- SEE DIMENSIONS...NOT SAME AS TRIAL -->
+                    <img src="merch1.jpg" width="100" height="100">
+                    <img src="merch2.jpg" width="100" height="100">
+                    <img src="merch3.jpg" width="100" height="100">
+                    <img src="merch4.jpg" width="100" height="100">
+
+                    <p>
+                        <a href="merchandise.html">
+                            View Merchandise
+                        </a>
+                    </p>
+
+                </td>
+
+                <!-- EVENTS -->
+                <td width="40%" align="center">
+
+                    <h2>Events</h2>
+
+                    <p>Upcoming events and activities</p>
+
+                    <table width="100%" border="1"> <!-- add 2 cols here...1 for small calender & 1 for actual descr -->
+                        <tr>
+                            <td align="center">
+                                Small Calendar
+                            </td>
+                        </tr>
+                    </table>
+
+                    <p>
+                        <a href="events.html"> <!-- separate html for more events...hence add a pretty button-->
+                            View Events
+                        </a>
+                    </p>
+
+                </td>
+
+            </tr>
+        </table>
+
+        <!-- LATEST BOOKS SECTION - added...not in trial -->
         <div class="background1"> <!-- Reuses the "background1" class for another banner block. -->
             <div class="caption"> <!-- Caption wrapper inside the banner. -->
                 <h3>CHECK OUT OUR LATEST BOOKS!</h3> <!-- Uppercase heading highlighting new books. -->
@@ -65,11 +275,37 @@
             </div>
         </div>
 
-        <!-- TO MAKE THIS AN ACTUAL FOOTER WITH THE TABLE AND COLOURS -->
-        <div style="color:#ddd;background-color:#282E34;text-align:center;padding:50px 80px;text-align: justify;">
+        <!-- TO MAKE THE 3 HEADINGS ALIGN -->
+        <footer style="color:#ddd;background-color:#282E34;text-align:center;padding:50px 80px;text-align: justify;">
             <!-- Dark slate-gray bottom block with light gray text and 50px top/bottom, 80px left/right padding. -->
-            <p>Want to know more about us?</p> 
-        </div>
+            <p>Want to know more about us?</p>
+            <table width="100%">  <!-- FOOTER THINGIE -->
+            <tr> <!-- row divided into 3 equal parts -->
+                <td width="33%">
+                    <h3>Find Us</h3>
+                    <p>Address</p>
+                    <a href="https://maps.google.com/">  <!-- see if maybe delete as we dont hve a location -->
+                            Map & Directions
+                        </a>
+                </td>
+
+                <td width="33%"> <!-- TO FILL LATER -->
+                    <h3>Contact Us</h3> 
+                    <p>Email</p>
+                    <p>Telephone</p>
+                </td>
+
+                <td width="33%">
+                    <h3>Social Media</h3>  <!-- HERE ADD SMALL PICS OF INSTA, X, FB LOGO INSTEAD OF LINKS -->
+                    <a href="https://www.instagram.com/">Instagram</a>
+                    <br>
+                    <a href="https://www.facebook.com/">Facebook</a>
+                </td>
+            </tr>
+        </table>
+        <p>&copy; 2026 DASI - Your Favourite Bookshop</p>  <!-- adds the little copyright message -->
+
+    </footer>
     
     </body>
 </html>
