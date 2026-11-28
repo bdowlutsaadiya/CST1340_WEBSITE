@@ -19,25 +19,32 @@ and the position will be relative to this class*/
 
 /* button rests on the right of the image */
 .link_button {
+    /* initiates position */
     position:absolute;
     bottom:0;
     left:50%;
 
     transform:translateX(-50%,100%);
+
+    /* makes it invisible */
     opacity:0;
 
-    background:#8c8a96;
+    background:beige;
     color:rgb(12, 12, 12);
     padding:8px 30px;
 
     text-decoration:none;
     border-radius:5px;
 
+    /* how fast it transitions */
     transition:0.3s;
 }
 
 /* button slides from the right to the bottom of the image when hovering */
-.book_link:hover .link_button{transform:translate(-50%,50%);opacity:1;}
+.book_link:hover .link_button{
+    transform:translate(-50%,50%);
+    opacity:1;
+}
 
 img{
     width:120px;
@@ -45,18 +52,21 @@ img{
     object-fit:cover;
 }
 
+
+
 .popup{
     display: none;
     position: fixed;
     inset: 0;
     background: rgba(0,0,0,0.6);
 }
-
 .popup:target{
     display:flex;
     justify-content:center;
     align-items:center;
 }
+
+
 
 .card {
     background: white;
@@ -70,14 +80,14 @@ img{
     transition:0.3s;
     border:2px solid transparent;
 }
-
 /* gives the card a purple border and white glow */
 .card:hover{
     border-color:#6c00f8;
     box-shadow:10px 5px 18px 0 rgba(255,255,255,0.877);
 }
 
-/* ensures the x appears inside the car and turns red when hovered on */
+
+/* ensures the x appears inside the card and turns red when hovered on */
 .close{
     position:absolute;
     top:15px;
@@ -87,11 +97,12 @@ img{
     color:black;
     font-weight:bold;
 }
-
 .close:hover{
     color:red;
 }
 
+
+/* Banner for genre types */
 .genre{
     background-color:#292420c1;
     color:white;
@@ -99,38 +110,89 @@ img{
     font-size:25px;
     margin: 1em auto;
     width:50%;
+    font-family: Courier New,Brush Script MT;
+    
 }
 
+.genre_type{
+    margin: 0;
+    padding: 30px;
+    background-color: beige;
+    font-family: Courier New,Brush Script MT;
+    color:rgb(0, 0, 0);
+    text-align:center;
+}
 
+/* Banner of new arrivals */
 .new_arrivals{
-    color:white; 
-    background-color:rgba(123, 62, 62, 0.742);
+    color:rgb(0, 0, 0); 
+    background-color:beige;
     margin:1em auto;
     padding: 30px 30px;
+    border-radius: 5px;
     text-align: center;
     width: 60%;
-
-}
-
-.card:hover {
-  border-color: #6c00f8;
-  -webkit-box-shadow: 10px 5px 18px 0 rgba(255, 255, 255, 0.877);
-  box-shadow: 10px 5px 18px 0 rgba(255, 255, 255, 0.877);
-}
-
-.card:hover .card-button {
-  -webkit-transform: translate(-50%, 50%);
-  -ms-transform: translate(-50%, 50%);
-  transform: translate(-50%, 50%);
-  opacity: 1;
+    font-family: Courier New,Brush Script MT;
 }
 
 
 
+/* NAVIGATION STYLING */
+/*<!-- removes all styling of an unordered list --> */
+.navigation {
+    display: flex;               /* replaces float: left */
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #333333;
+    font-family: Courier New
+}
+
+/* styles the navigation bar and content of list */
+.navigation a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
 
 
 
+.navigation li:hover > a {
+    background-color: #111111;
+}
 
 
 
+/* DROPDOWN STYLING */
+.dropdown {
+    position: relative;
+}
 
+.dropdown_content {
+    display: none;
+    position: absolute;
+    top: 100%;                   /* directly under "Genres" */
+    left: 0;
+    min-width: 200px;
+
+    /* removing the list style */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: #333333;
+
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+}
+
+.dropdown_content a {
+    text-align: left;
+    padding: 12px 16px;
+    text-decoration: none;
+}
+
+.dropdown:hover .dropdown_content {
+    display: block;
+}
