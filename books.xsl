@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 <xsl:template match="/">
+
 <html>
     <head>
         <title>Bookshop</title>
@@ -20,6 +21,66 @@
                 color:white;
                 padding:5px 10px;
                 border-radius:20px;
+            }
+
+            /*--adding to cart button*/
+            .buy-row {
+                display:flex;
+                align-items:center;
+                gap:15px;
+            }
+
+            .add-btn{
+                background:#7A2E2E;
+                color:white;
+                border:none;
+                padding: 5px 10px;
+                border-radius:20px;
+                font:inherit;
+                font-weight:bold;
+                cursor:pointer;
+            }
+            .add-btn:hover{
+                background:#5E2222
+            }
+
+            .cart {
+                margin-left:auto;
+                position:relative;
+            }
+
+            .cart-summary {
+                display: none;
+                position: absolute;
+                right: 0;
+                top: 100 %;
+                background: #7A2E2E;
+                color:white;
+                padding: 10px;
+                border-radius: 10px;
+                white-space: nowrap;
+            }
+
+            .cart:hover .cart-summary {
+                display: block;
+            }
+
+            .bill-card {
+                min-width:500px;
+            }
+            .bill-card > div {
+                flex: 1;
+            }
+
+            .bill-table {
+                width:100px;
+                table-layout: auto;
+            }
+
+            .bill-table th,
+            .bill-table td {
+                padding: 8px;
+                text-align: left;
             }
 
             .caption table tr td{
@@ -64,10 +125,11 @@
                 <li><a href="#news">News</a></li>
                 <li><a href="#contact">Contact</a></li>
                 <li><a href="#about">About this page</a></li>
-                <li><a>
-
-
-                </a></li>
+                <li class="cart"><a href="#bill">Cart 🛒</a>
+                    <div class="cart-summary">
+                        <span id="cart-count">0</span> books . $<span id="cart-total">0</span>
+                    </div>
+                </li>
             </ul>
 
             <!-- book list displayed in table format -->
@@ -400,11 +462,39 @@
                         <p><b>Author: </b><xsl:value-of select="author"/></p>
                         <p><b>Genre: </b><xsl:value-of select="genre"/></p>
                         <p><b>Description: </b><xsl:value-of select="description"/></p>
-                        <span class="price"><b>Price: </b><xsl:value-of select="price"/></span>
+                        <!-- adding to cart button next to price-->
+                        <div class="buy-row">
+                            <span class="price"><b>Price: </b><xsl:value-of select="price"/></span>
+                            <button class="add-btn" 
+                                data-title="{title}" 
+                                data-price="{substring-after(price, '$')}">
+                                add to cart
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
         </xsl:for-each>           
+        <div class="popup" id="bill">
+            <div class="card bill-card">
+                <a href="#" class="close">✕</a>
+                <div>
+                    <h2>Your bill</h2>
+                    <table class="bill-table">
+                        <thread>
+                            <tr>
+                                <th>Book</th><th>QTY</th><th>Price</th><th></th>
+                            </tr>
+                        </thread>
+                        <tbody id="bill-list">
+                            <tr><td colspan="4">Your cart is empty</td></tr>
+                        </tbody>
+                    </table>
+                    <p><b>Total: </b>$<span id="bill-total">0</span></p>
+                </div>
+            </div>
+        </div>
+        <script src="cart.js"> </script>
     </body>
 </html>
 </xsl:template>
