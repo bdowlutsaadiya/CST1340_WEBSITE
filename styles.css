@@ -41,3 +41,128 @@ min-height: 500px;
     padding: 20px 30px;
     border-radius: 10px;
 }
+
+/* Join the cell-borders to avoid gap*/
+.opening-hours table{
+    border-collapse:collapse;
+    width:100%;
+    border:none;
+  
+}
+
+/* Centre the subtitle with a brown serif font*/
+.opening-hours h2{
+    text-align: center; 
+    color: brown; 
+    font-family: "Palatino Linotype",serif;
+    font-size:32px;
+    letter-spacing:2px;
+}    
+
+/*Add ornaments to the subtitle*/
+.opening-hours h2::before{
+    content:'⚜';
+    color:#A67C32;
+    margin-right:12px;
+}
+
+.opening-hours h2::after{
+     content:'⚜';
+    color:#A67C32;
+    margin-left:12px;
+}
+
+/*Add space inside the table cell*/
+.opening-hours th,.opening-hours td{
+    padding:12px;
+    border:none;
+    border-bottom: 1px solid #a67c32;
+    text-align:left;
+    color:brown;
+}
+
+.opening-hours{
+    background-color:rgba(253,246,227,1);
+    padding:24px;
+    border-width:6px;
+    border-style:double;
+    border-color:#A67C32;
+    width:50%;
+    margin:30px auto;
+    box-shadow:0 5px 13px rgba(0,0,0,0.17);
+
+}
+/*Set a warm beige background color to match the theme*/
+body{
+    background-color:#E8DCC8;
+}
+
+/*Set the background color and text color for footer*/
+.footer{
+    background-color:#4A1925;
+    color:#FDF6E3; /*warm cream color*/
+    padding:24px;
+    text-align:center;
+    font-size:16px;
+    border-top:4px;
+    border-style:double;
+    border-color:#E6C78B; /*champagne gold color*/
+}
+
+/*Style the footer part*/
+.footer h3{
+    font-family:"Palatino Linotype",serif;
+    font-size:23px;
+    font-weight:bold;
+    letter-spacing:2px;
+    color:#E6C78B;
+
+}
+/*Style the thank you message using class from the html*/
+.Thank-you {
+    font-style:italic;
+    font-size:20px;
+    letter-spacing:1px;
+    color:#E6C78B;
+}
+/*Add design to the thank you message*/
+.Thank-you::before{
+    content:"꧁";
+    color:#E6C78B;
+    margin-right:26px;
+    vertical-align:middle;
+}
+
+.Thank-you::after{
+    content:"꧂";
+    color:#E6C78B;
+    margin-left:26px;
+    vertical-align:middle;
+
+}
+/* Align the columns to the same level using a new selector*/
+.footer td{
+    vertical-align:top;
+}
+
+/*Style the footer links*/
+.footer a{
+    font-size:15px;
+    line-height:1.7;
+    color:beige;
+}
+
+/* Making it more interactive by using hover pseudo-class to chnage th color of the links when 
+when the pointer is over them */
+.footer a:hover{
+    color:#a67c32;
+}
+
+/*Adding a divider to the bottom footer*/
+.footer-divider{
+    font-size:13px;
+    padding-top:12px;
+    margin-top:22px;
+    border-top:1px solid #B08A91;
+
+}
