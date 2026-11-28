@@ -16,6 +16,16 @@
                 font-weight: bold;
             }
 
+            /* to align the books eventho the titles take up 2 lines */
+            .link{
+                display : block;
+                min-height: calc(180px + 2.6em);
+            }
+            
+            td{
+                vertical-align: top;
+            }
+
             .price{
                 background:#d4af37;
                 color:white;
