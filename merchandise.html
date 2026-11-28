@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <title>DASI - Merchandise</title>
+        <link rel="stylesheet" type="text/css" href="styles.css">
+    </head>
+
+    <body>
+        <header class="header"> <!-- using "header" CSS class -->
+            <!-- header tag used here to hold the identity and top-level bar of bookshop-->
+
+            <table width="100%"> <!-- takes whole page -->
+                <tr> <!-- first & only row in header table -->
+                    <td align="left">
+                        <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
+                        <p>Your next chapter starts here.</p> <!-- tagline -->
+                    </td>
+
+                    <td align="right">
+                        <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
+                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
+                        <a href="cart.html">Cart</a> <!-- link to cart.html -->
+                    </td>
+                </tr>
+            </table>
+        </header>
+
+
+        <!-- NAVIGATION BAR TO BE MADE PRETTY AFTER WITH CSS.. -->
+        <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
+        <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
+
+            <table width="100%">
+                <tr> <!-- 1 row with all navigations -->
+                    <td align="center">
+                        <a href="index.html">Home</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="staffpicks.html">Staff Picks</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="books.xml">Books</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="events.html">Events</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="merchandise.html">Merchandise</a>
+                    </td>
+                </tr>
+            </table>
+        </nav>
+
+        <div class="background2">
+            <div class="caption">
+                <h1>DASI Merchandise</h1>
+
+                <p>
+                    Take a little piece of DASI home with you.
+                    Explore our bookshop merchandise.
+                </p>
+            </div>
+        </div>
+
+        <!-- TO PUT THIS IN STYLES.CSS LATER AS THIS IS CSS STYLING-->
+        <style>                 /* opens internal CSS block to style your HTML elements */
+            .merch-table {             /* targets the main <table> element */
+                width: 100%;    /* makes the table stretch across 100% of its container's width */
+                background-color: #b2a2a2;
+            }
+
+            .merch-table, .merch-table th, .merch-table td {             /* targets table, table headers and table data cells together */
+            border-collapse: collapse;  /* merges adjacent cell borders into a single line (only affects <table>) */
+            padding: 8px;               /* adds 8 pixels of inner space around content inside cells (doesn't apply to <table> itself) */
+            text-align: left;           /* aligns all text inside headers and cells to the left */
+            }
+
+            .merch-table tr {                   /* targets every table row */
+            border-bottom: 2px solid #ddd;    /* adds a 2-pixel thick, solid, light-gray horizontal line under each row */
+            }
+        </style>
+
+
+        <table class="merch-table">
+            <tr>
+                <td>
+                    <img src="images/hoodie1.jpeg" width="180" height="180">
+                </td>
+
+                <td>
+                    <p>Classic white crewneck hoodie with pink lettering. 100 % cotton and machine-washable.  </p>
+                    <p>$34.99</p>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="images/hoodie2.jpeg" width="180" height="180">
+                </td>
+
+                <td>
+                    <p>Classic green crewneck hoodie with white lettering and flower designs. 100 % cotton and machine-washable. </p>
+                    <p>$29.99</p>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <img src="images/t_shirt.jpeg" width="180" height="180">
+                </td>
+
+                <td>
+                    <p>Simple off-white tee for our book lovers. 100 % cotton and machine-washable. </p>
+                    <p>$19.99</p>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="images/beanie.jpeg" width="180" height="180">
+                </td>
+
+                <td>
+                    <p>Comfy beanies for cold and cozy weather. Available in 3 different models</p>
+                    <p>$14.99</p>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="images/book_keychain.jpeg" width="180" height="180">
+                </td>
+
+                <td>
+                    <p>Cute book keychains to accessorise your bags. Stainless steel rings</p>
+                    <p>$9.99</p>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="images/bookmarks.jpeg" width="180" height="180">
+                </td>
+
+                <td>
+                    <p>Aesthetic bookmarks for your books. Available in 3 different designs</p>
+                    <p>$5.99</p>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="images/mug.jpeg" width="180" height="180">
+                </td>
+
+                <td>
+                    <p>Cute mug to romanticise your coffee and book time. Can hold boiling water.</p>
+                    <p>$7.99</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="images/tote.jpeg" width="180" height="180">
+                </td>
+
+                <td>
+                    <p>Pretty tote bag for your books and essentials.</p>
+                    <p>$12.99</p>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="merch9.jpg" width="180" height="180">
+                </td>
+
+                <td>
+                    <p>[Item description]</p>
+                    <p>[Price]</p>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="merch10.jpg" width="180" height="180">
+                </td>
+
+                <td>
+                    <p>[Item description]</p>
+                    <p>[Price]</p>
+                </td>
+            </tr>
+        </table>
+
+        <p align="center">
+            <a href="index.html">Return to Home</a>
+        </p>
+
+        <!-- FOOTER -->
+        <footer class="footer"> <!-- footer element styled with the "footer" class -->
+
+            <table width="100%">
+
+                <tr>
+                    <!-- FIND US -->
+                    <td width="33%" align="center">
+
+                        <h3>Find Us</h3>
+
+                        <p>[Bookshop Address]</p>
+
+                    </td>
+
+
+                    <!-- CONTACT US -->
+                    <td width="33%" align="center">
+
+                        <h3>Contact Us</h3>
+                        <p>[Bookshop Email]</p>
+                        <p>[Bookshop Telephone]</p>
+
+                    </td>
+
+
+                    <!-- SOCIAL MEDIA -->
+                    <td width="33%" align="center">
+
+                        <h3>Follow Us</h3>
+                        <a href="https://www.instagram.com/">Instagram</a>
+                        <br>
+                        <a href="https://www.facebook.com/">Facebook</a>
+                        <br>
+                        <a href="https://www.tiktok.com/">TikTok</a>
+
+                    </td>
+
+                </tr>
+            </table>
+
+            <p align="center">
+                &copy; 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
+            </p>
+        </footer>
+
+    </body>
+</html>
