@@ -1,167 +1,161 @@
 <!doctype html>
 <html lang="en">
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">    
-    <link rel="stylesheet" type="text/css" href="styles.css">
-    <script src="cart.js" defer></script>
-    <title>DASI - Cart</title>
-</head>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">    
+        <link rel="stylesheet" type="text/css" href="styles.css">
+        <script src="cart.js" defer></script>
+        <title>DASI - Cart</title>
+    </head>
 
 
 
-<body>
-    <!-- HEADER, same as main + TO MAKE PRETTY WITH CSS -->
-    <header class="header"> <!-- using "header" CSS class -->
-        <!-- header tag used here to hold the identity and top-level bar of bookshop-->
+    <body>
+        <!-- HEADER, same as main + TO MAKE PRETTY WITH CSS -->
+        <header class="header"> <!-- using "header" CSS class -->
+            <!-- header tag used here to hold the identity and top-level bar of bookshop-->
 
-            <table width="100%"> <!-- takes whole page -->
-                <tr> <!-- first & only row in header table -->
-                    <td align="left">
-                        <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
-                        <p>Your next chapter starts here.</p> <!-- tagline -->
-                    </td>
+                <table width="100%">                              <!-- takes whole page -->
+                    <tr>                                          <!-- first & only row in header table -->
+                        <td align="left">
+                            <h1>DASI BOOKSHOP</h1>                <!-- main heading with  bookshop name -->
+                            <p>Your next chapter starts here.</p> <!-- tagline -->
+                        </td>
 
-                    <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
+                        <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
 
-                    <td align="right">
-                        <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
-                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
-                        <a href="cart.html">Cart</a> <!-- link to cart.html -->
-                    </td>
-                </tr>
-            </table>
-        </header>
+                        <td align="right">
+                            <a href="#about">About Us</a>   <!-- anchor link that jumps directly to the element with id="about" -->
+                            &nbsp;&nbsp;&nbsp;              <!-- adding space between links -->
+                            <a href="cart.html">Cart</a>    <!-- link to cart.html -->
+                        </td>
+                    </tr>
+                </table>
+            </header>
 
-     <!-- NAVIGATION BAR TO BE MADE PRETTY AFTER WITH CSS.. -->
-    <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
-    <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
+        <!-- NAVIGATION BAR -->
+        <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
+        <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
 
-        <table width="100%">
-            <tr> <!-- 1 row with all navigations -->
-                <td align="center">
-                    <a href="index.html">Home</a>
-                </td>
-
-                <td align="center">
-                    <a href="staffpicks.html">Staff Picks</a>
-                </td>
-
-                <td align="center">
-                    <a href="books.xml">Books</a>
-                </td>
-
-                <td align="center">
-                    <a href="index.html#newsletter">Newsletter</a>
-                </td>
-
-                <td align="center">
-                    <a href="events.html">Events</a>
-                </td>
-
-                <td align="center">
-                    <a href="merchandise.html">Merchandise</a>
-                </td>
-            </tr>
-        </table>
-    </nav>
-
-
-    <!-- CART BACKGROUND + change its style in css -->
-    <div class="cart-background">
-        <div class="caption">
-            <h1>Your Shopping Cart</h1>
-        </div>
-    </div>
-
-
-    <!-- SHOPPING CART -->
-    <div class="cart-section">
-
-        <!-- CART ITEMS -->
-        <table width="100%">
-
-            <tr>
-                <th align="left">Book</th>
-                <th align="center" >Quantity</th>
-                <th align="center">Total</th>
-                <th align="center">Remove</th>
-            </tr>
-
-            <tbody id="bill-list">
-                <!-- Books added to cart will appear here -->
-            </tbody>
-
-        </table>
-
-        <br>
-
-        <!-- ORDER SUMMARY -->
-        <div class="order-summary">
-
-            <h2>Order Summary</h2>
-
-            <p>
-                Total: <span id="bill-total">0</span>
-            </p>
-
-            <p>
-                <a href="books.xml">Continue Shopping</a>
-            </p>
-
-        </div>
-
-    </div>
-
-
-    <!-- FOOTER , same as in main page-->
-    <footer class="footer"> <!-- footer element styled with the "footer" class -->
             <table width="100%">
-
-                <tr>
-                    <!-- FIND US -->
-                    <td width="33%" align="center">
-
-                        <h3>Find Us</h3>
-
-                        <p>[Bookshop Address]</p>
-
-                        <!-- MAYBE ADD MAP LINK ???? -->
-
+                <tr>                        <!-- only 1 row with all navigations -->
+                    <td align="center">
+                        <a href="index.html">Home</a>
                     </td>
 
-
-                    <!-- CONTACT US -->
-                    <td width="33%" align="center">
-
-                        <h3>Contact Us</h3>
-                        <p>[Bookshop Email]</p>
-                        <p>[Bookshop Telephone]</p>
-
+                    <td align="center">
+                        <a href="staffpicks.html">Staff Picks</a>
                     </td>
 
-
-                    <!-- SOCIAL MEDIA -->
-                    <td width="33%" align="center">
-
-                        <h3>Follow Us</h3>
-                        <a href="https://www.instagram.com/">Instagram</a>
-                        <br>
-                        <a href="https://www.facebook.com/">Facebook</a>
-                        <br>
-                        <a href="https://www.tiktok.com/">TikTok</a>
-
+                    <td align="center">
+                        <a href="books.xml">Books</a>
                     </td>
 
+                    <td align="center">
+                        <a href="index.html#newsletter">Newsletter</a> <!-- creates a hyperlink displaying the text "Newsletter"
+                        tells browser to open the index.html page & jump directly to the specific element on index.html that has id="newsletter"-->
+                    </td>
+
+                    <td align="center">
+                        <a href="events.html">Events</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="merchandise.html">Merchandise</a>
+                    </td>
                 </tr>
             </table>
+        </nav>
 
-            <p align="center">
-                &copy; 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
-            </p>
-        </footer>
 
-</body>
+        <!-- CART BACKGROUND -->
+        <div class="cart-background">
+            <div class="caption">
+                <h1>Your Shopping Cart</h1>
+            </div>
+        </div>
+
+
+        <!-- SHOPPING CART -->
+        <div class="cart-section">                  <!-- main container box for cart, styled with "cart-section" class  -->
+
+            <!-- CART ITEMS -->
+            <table width="100%">                    <!-- table takes whole page width -->
+                <tr>                                <!-- only 1 row to write headings for cart-->
+                    <th align="left">Book</th>
+                    <th align="center">Quantity</th>
+                    <th align="center">Total</th>
+                    <th align="center">Remove</th>
+                </tr>
+
+                <!-- tbody: lets you apply CSS styles/manipulate data rows with javascript (such as table.tBodies) independently of headers and footers -->
+                <!-- tbody: was used to separate the dynamic data rows from the static header row (<tr> with <th> elements) inside cart table -->
+                <!-- ie: gives javascript dedicated spot to insert rows without accidentally altering header row -->
+                <tbody id="bill-list"></tbody>      <!-- table body with id="bill-list" where javascript can dynamically insert or update cart rows -->
+                                                    <!-- Books added to cart will appear here -->
+            </table>
+
+            <br>
+
+            <!-- ORDER SUMMARY -->
+            <div class="order-summary">                   <!-- container for order summary, styled using "order-summary" class -->
+                <h2>Order Summary</h2>
+
+                <p> <!-- span: an inline container used to wrap a small piece of text/inline content inside a larger element (e.g <p>/ heading/ table cell) without starting a new line or adding block-level spacing-->
+                    Total: <span id="bill-total">0</span> <!-- displays "Total: " followed by a span (id="bill-total") starting at 0 so scripts can update the sum -->
+                                                        <!-- span acts as a small target box around 0 so script can update just that number without replacing "Total: " or creating a line break-->
+                </p>
+
+                <p>
+                    <a href="books.xml">Continue Shopping</a> <!-- link back to books.xml so user can continue browsing -->
+                </p>
+            </div>
+        </div>
+
+
+        <!-- FOOTER , same as in main page-->
+        <footer class="footer"> <!-- footer element styled with the "footer" class -->
+                <table width="100%">
+
+                    <tr>
+                        <!-- FIND US -->
+                        <td width="33%" align="center">
+                            <h3>Find Us</h3>
+                            <p>DASI Book Company</p>
+                            <p>7 Avenue des Lilies</p>
+                            <p>Oceana, USA</p>
+                        </td>
+
+
+                        <!-- CONTACT US -->
+                        <td width="33%" align="center">
+                            <h3>Contact Us</h3>
+                            <p>777-345-8971</p>
+                            <p>orders@dasibookstore.com</p>
+                        </td>
+
+
+                        <!-- SOCIAL MEDIA -->
+                        <td width="33%" align="center">
+
+                            <h3>Follow Us</h3>
+                            <a href="https://www.instagram.com/">Instagram</a>
+                            <br>
+                            <a href="https://www.facebook.com/">Facebook</a>
+                            <br>
+                            <a href="https://www.tiktok.com/">TikTok</a>
+
+                        </td>
+
+                    </tr>
+                </table>
+
+                <p align="center">
+                    &copy; 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
+                </p>
+            </footer>
+
+    </body>
 
 </html>

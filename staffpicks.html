@@ -1,181 +1,167 @@
-#MAYBE ADD STAFF NAMES AND THEIR PERSONALITIES....
-# TO USE CSS TO ADD MAYBE A CUTE COLOURED BACKGROUND AND ADD FONT STYLES AND SEPARATIONS BW SECTIONS ...
-# inspo from elliot bay books staff picks page
-#KEEP SAME NAVIGATION BAR FOR ALL PAGES 
-
 <!doctype html>
 <html lang="en">
 
-<head>
-    <meta charset="utf-8">
-    <title>DASI - Staff Picks</title>
-    <link rel="stylesheet" type="text/css" href="styles.css">
-</head>
+    <head>
+        <meta charset="utf-8">
+        <title>DASI - Staff Picks</title>
+        <link rel="stylesheet" type="text/css" href="styles.css">
+    </head>
 
-<body>
+    <body>
 
-    <header class="header"> <!-- using "header" CSS class -->
-        <!-- header tag used here to hold the identity and top-level bar of bookshop-->
+        <header class="header"> <!-- using "header" CSS class -->
+            <!-- header tag used here to hold the identity and top-level bar of bookshop-->
 
-            <table width="100%"> <!-- takes whole page -->
-                <tr> <!-- first & only row in header table -->
-                    <td align="left">
-                        <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
-                        <p>Your next chapter starts here.</p> <!-- tagline -->
+                <table width="100%"> <!-- takes whole page -->
+                    <tr> <!-- first & only row in header table -->
+                        <td align="left">
+                            <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
+                            <p>Your next chapter starts here.</p> <!-- tagline -->
+                        </td>
+
+                        <td align="right">
+                            <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
+                            &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
+                            <a href="cart.html">Cart</a> <!-- link to cart.html -->
+                        </td>
+                    </tr>
+                </table>
+            </header>
+
+
+        <!-- SAME NAVIGATION BAR AS ALL OTHER PAGES -->
+        <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
+        <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
+            
+            <table width="100%">
+                <tr> <!-- 1 row with all navigations -->
+                    <td align="center">
+                        <a href="index.html">Home</a>
                     </td>
 
-                    <td align="right">
-                        <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
-                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
-                        <a href="cart.html">Cart</a> <!-- link to cart.html -->
+                    <td align="center">
+                        <a href="staffpicks.html">Staff Picks</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="books.xml">Books</a>
+                    </td>
+
+                    <td align="center">
+                            <a href="index.html#newsletter">Newsletter</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="events.html">Events</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="merchandise.html">Merchandise</a>
                     </td>
                 </tr>
             </table>
-        </header>
+        </nav>
 
 
-    <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
-        <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
-        <!-- SAME NAVIGATION BAR AS ALL OTHER PAGES -->
+        <h1 style="text-align: center;">Staff Picks</h1>
+        <p style="text-align: center;">Discover some of our booksellers' favourite reads.</p>
+        <p style="text-align: center;">STAFF NAME 1 | STAFF NAME 2 | STAFF NAME 3 ...</p>
 
-        <table width="100%">
-            <tr> <!-- 1 row with all navigations -->
-                <td align="center">
-                    <a href="index.html">Home</a>
+
+        <br>
+
+        
+        <!-- Only targets tables with class="spaced-table"  TO MOVE THIS TO CSS FILE AND USE HREF TO REFER TO IT-->
+        <style> 
+            .spaced-table {                 /* class is called spaced-table */            
+                border-collapse: separate;  /* keeps table cell borders separate instead of merging them (required for spacing to work) */
+                border-spacing: 0 15px;     /* no horizontal gap b/w columns and 15px vertical gap between rows */
+            }
+        </style>
+
+
+        <table width="100%" class="spaced-table">
+            <tr align="center">
+
+                <td width="33%">
+                    <h2>STAFF NAME 1</h2>
+                    <p> [name] is a passionate reader who loves fantasy and science fiction</p>
+                    <img src="images/a_court_of_splintered_harmony.jpg" width="150" height="200">
+                    <p>A Court of Splintered Harmony</p>
+                    <p>The Night Court must reunite to fight an ancient threat.</p>
                 </td>
 
-                <td align="center">
-                    <a href="staffpicks.html">Staff Picks</a>
+                <td width="33%">
+                    <h2>STAFF NAME 2</h2>
+                    <p> [name] is a... </p>
+                    <img src="images/the_book_of_the_dead.jpg" width="150" height="200">
+                    <p>The Book of the Dead</p>
+                    <p>A thrilling adventure through the realms of the undead.</p>
                 </td>
 
-                <td align="center">
-                    <a href="books.xml">Books</a>
+                <td width="33%">
+                    <h2>STAFF NAME 3</h2>
+                    <p> [name] is a... </p>
+                    <img src="images/sapiens.jpg" width="150" height="200">
+                    <p>Sapiens</p>
+                    <p>A brief history of humankind.</p>
                 </td>
 
-                <td align="center">
-                        <a href="index.html#newsletter">Newsletter</a>
-                </td>
-
-                <td align="center">
-                    <a href="events.html">Events</a>
-                </td>
-
-                <td align="center">
-                    <a href="merchandise.html">Merchandise</a>
-                </td>
             </tr>
-        </table>
-    </nav>
 
-
-    <h1 style="text-align: center;">Staff Picks</h1>
-    <p style="text-align: center;">Discover some of our booksellers' favourite reads.</p>
-    <p style="text-align: center;">STAFF NAME 1 | STAFF NAME 2 | STAFF NAME 3 ...</p>
-
-
-    <br>
-
-    
-    <!-- Only targets tables with class="spaced-table"  TO MOVE THIS TO CSS FILE AND USE HREF TO REFER TO IT-->
-    <style> 
-        .spaced-table {                 /* class is called spaced-table */            
-            border-collapse: separate;  /* keeps table cell borders separate instead of merging them (required for spacing to work) */
-            border-spacing: 0 15px;     /* no horizontal gap b/w columns and 15px vertical gap between rows */
-        }
-
-        /* Only targets cells inside .spaced-table */
-        .spaced-table td,                   /* targets all standard data cells (<td>) located inside .spaced-table */
-        .spaced-table th {                  /* targets all header cells (<th>) located inside .spaced-table */
-
-            background-color: #d29797;
-            padding: 10px;                  /* adds 10px of inner space b/w cell's text and its edges */
-        }
-    </style>
-
-
-    <table width="100%" class="spaced-table">
-        <tr align="center">
-
-            <td width="33%">
-                <h2>STAFF NAME 1</h2>
-                <p> [name] is a passionate reader who loves fantasy and science fiction</p>
-                <img src="images/a_court_of_splintered_harmony.jpg" width="150" height="200">
-                <p>A Court of Splintered Harmony</p>
-                <p>The Night Court must reunite to fight an ancient threat.</p>
-            </td>
-
-            <td width="33%">
-                <h2>STAFF NAME 2</h2>
-                <p> [name] is a... </p>
-                <img src="images/the_book_of_the_dead.jpg" width="150" height="200">
-                <p>The Book of the Dead</p>
-                <p>A thrilling adventure through the realms of the undead.</p>
-            </td>
-
-            <td width="33%">
-                <h2>STAFF NAME 3</h2>
-                <p> [name] is a... </p>
-                <img src="images/sapiens.jpg" width="150" height="200">
-                <p>Sapiens</p>
-                <p>A brief history of humankind.</p>
-            </td>
-
-        </tr>
-
-        <tr align="center">
-            <td width="33%">
-                <h2>STAFF NAME 4</h2>
-                <p> [name] is a... </p>
-                <img src="images/as_we_fall_through_time.jpg" width="150" height="200">
-                <p>As We Fall Through Time</p>
-                <p>A captivating journey through the ages.</p>
-            </td>
-
-        </tr>
-    </table>
-
-
-    <footer class="footer"> <!-- SAME FOOTER AS ALL OTHER PAGES -->
-
-        <table width="100%">
-
-            <tr>
-                <!-- FIND US -->
-                <td width="33%" align="center">
-                    <h3>Find Us</h3>
-                    <p>[Bookshop Address]</p>
-                </td>
-
-
-                <!-- CONTACT US -->
-                <td width="33%" align="center">
-
-                    <h3>Contact Us</h3>
-                    <p>[Bookshop Email]</p>
-                    <p>[Bookshop Telephone]</p>
-
-                </td>
-
-
-                <!-- SOCIAL MEDIA -->
-                <td width="33%" align="center">
-
-                    <h3>Follow Us</h3>
-                    <a href="https://www.instagram.com/">Instagram</a>
-                    <br>
-                    <a href="https://www.facebook.com/">Facebook</a>
-                    <br>
-                    <a href="https://www.tiktok.com/">TikTok</a>
-
+            <tr align="center">
+                <td width="33%">
+                    <h2>STAFF NAME 4</h2>
+                    <p> [name] is a... </p>
+                    <img src="images/as_we_fall_through_time.jpg" width="150" height="200">
+                    <p>As We Fall Through Time</p>
+                    <p>A captivating journey through the ages.</p>
                 </td>
 
             </tr>
         </table>
 
-        <p align="center">
-            &copy; 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
-        </p>
-    </footer>
 
-</body>
+        <footer class="footer"> <!-- SAME FOOTER AS ALL OTHER PAGES -->
+            <table width="100%">
+
+                <tr>
+                    <!-- FIND US -->
+                    <td width="33%" align="center">
+                        <h3>Find Us</h3>
+                        <p>DASI Book Company</p>
+                        <p>7 Avenue des Lilies</p>
+                        <p>Oceana, USA</p>
+                    </td>
+
+
+                    <!-- CONTACT US -->
+                    <td width="33%" align="center">
+                        <h3>Contact Us</h3>
+                        <p>777-345-8971</p>
+                        <p>orders@dasibookstore.com</p>
+                    </td>
+
+
+                    <!-- SOCIAL MEDIA -->
+                    <td width="33%" align="center">
+
+                        <h3>Follow Us</h3>
+                        <a href="https://www.instagram.com/">Instagram</a>
+                        <br>
+                        <a href="https://www.facebook.com/">Facebook</a>
+                        <br>
+                        <a href="https://www.tiktok.com/">TikTok</a>
+
+                    </td>
+
+                </tr>
+            </table>
+
+            <p align="center">
+                &copy; 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
+            </p>
+        </footer>
+
+    </body>
 </html>
