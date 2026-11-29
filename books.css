@@ -1,10 +1,10 @@
-table {
+.books_display {
     table-layout:fixed;
     width:90%;
     margin:auto;
 }
 
-td{
+.books_display td{
     vertical-align:top;
     text-align:center;
     padding: 15px;
@@ -29,7 +29,7 @@ and the position will be relative to this class*/
     /* makes it invisible */
     opacity:0;
 
-    background:beige;
+    background:#E8DCC8;
     color:rgb(12, 12, 12);
     padding:8px 30px;
 
@@ -102,7 +102,7 @@ img{
 }
 
 
-/* Banner for genre types */
+/* Banner for genre */
 .genre{
     background-color:#292420c1;
     color:white;
@@ -114,10 +114,11 @@ img{
     
 }
 
+/* Banner for the genre types */
 .genre_type{
     margin: 0;
     padding: 30px;
-    background-color: beige;
+    background-color:#E8DCC8;
     font-family: Courier New,Brush Script MT;
     color:rgb(0, 0, 0);
     text-align:center;
@@ -126,41 +127,13 @@ img{
 /* Banner of new arrivals */
 .new_arrivals{
     color:rgb(0, 0, 0); 
-    background-color:beige;
+    background-color:#E8DCC8;
     margin:1em auto;
     padding: 30px 30px;
     border-radius: 5px;
     text-align: center;
     width: 60%;
     font-family: Courier New,Brush Script MT;
-}
-
-
-
-/* NAVIGATION STYLING */
-/*<!-- removes all styling of an unordered list --> */
-.navigation {
-    display: flex;               /* replaces float: left */
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    background-color: #333333;
-    font-family: Courier New
-}
-
-/* styles the navigation bar and content of list */
-.navigation a {
-    display: block;
-    color: white;
-    text-align: center;
-    padding: 14px 16px;
-    text-decoration: none;
-}
-
-
-
-.navigation li:hover > a {
-    background-color: #111111;
 }
 
 
@@ -181,7 +154,7 @@ img{
     list-style: none;
     margin: 0;
     padding: 0;
-    background-color: #333333;
+    background-color: #7A2E2E;
 
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
     z-index: 1000;
