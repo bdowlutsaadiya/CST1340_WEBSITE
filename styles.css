@@ -6,31 +6,31 @@ margin: 0;
 
 /* NAVIGATION STYLING */
 /*<!-- removes all styling of an unordered list --> */
-.navigation {
-    display: flex;               /* replaces float: left */
+/* .navigation {
+    display: flex;              
     list-style-type: none;
     margin: 0;
     padding: 0;
     background-color: #4A1925;
     font-family: Courier New
-}
+} */
 
 /* styles the navigation bar and content of list */
-.navigation a {
+/* .navigation a {
     display: block;
     color: white;
     text-align: center;
     padding: 14px 16px;
     text-decoration: none;
 }
-
-.navigation li:hover > a {
+ */
+/* .navigation li:hover > a {
     background-color: #111111;
 }
 .navigation td:hover > a {
     background-color: #111111;
 }
-
+ */
 
 /* Keep the background images fixed and cover the entire viewport  */
 .background1, .background2, .background3 {
@@ -68,6 +68,112 @@ min-height: 500px;
     backdrop-filter: blur(6px);
     padding: 20px 30px;
     border-radius: 10px;
+}
+
+.header{
+    background-color:#4A1925;
+    padding:20px 30px; 
+    border-bottom:2px solid #A67C32;
+}
+/* Styling the title*/
+.header h1{
+    text-align:center;
+    color:#FFE4A8;
+    font-size:38px;
+    font-style:italic;
+    letter-spacing:3px;
+    font-weight:normal;
+   
+}
+/*Adding a design to the title*/
+.header h1::before{
+    content:"✧✦";
+    color:#A67C32;
+    margin-right:21px;
+    font-size:40px;
+}
+
+.header h1::after{
+    content:"✧✦";
+    color:#A67C32;
+    margin-left:21px;
+    font-size:40px;
+
+}
+
+.header p{
+    text-align:center;
+    border:1px solid #F5E6CC;
+    color:F5E6CC;
+    padding: 7px 19px; /* Create space between the text and border*/
+    display:inline-block; /*The rectangle shape will fit around the text*/
+    font-style:italic;
+    font-size:15px;
+    margin-top:0px; /* Reduce extra spaces above the rectangle*/
+    color:#F5E6CC;
+    border-radius:20px /* It will make the rectangle with round corners*/
+}
+/* a will target the links inside the header*/
+.header a{
+    text-decoration:none; /*Remove the default line*/
+    color:#FFE4A8;
+    font-size:15px;
+    border: 1px solid #a67c32; /*Adding a golden border*/
+    border-radius: 4px; /* It will make the corner round*/
+    padding:7px 12px; /*It will create space inside*/
+    display: inline-block /*It will act like a button for the links*/
+
+}
+
+/*Styling the background for the navigation section*/
+.navigation{
+    padding:18px 0; /*It makes more space in the navigation bar*/
+    border-bottom:2px solid #A67C32; /*Create a continuous golden line*/
+}
+/*Styling the navigation links*/
+.navigation a {
+    color:#4A1925;
+    text-decoration:none; /* It removes the default underline*/
+    font-weight:bold;
+    font-size:17px; 
+    letter-spacing:2px; /*It makes the lettering more elegant*/
+    font-family:"Palatino Linotype",serif;
+}
+.caption h1{
+    color:#FFE4A8;
+    display:inline-block; /*The rectangle will fit around the heading*/
+    padding:12px 30px; /*Make space inside the rectangle*/
+    border: 2px double #A67C32;
+    font-size:35px;
+    font-family:"Palatino Linotype",serif;
+    letter-spacing:2px;
+    background-color:#4A1925;
+    margin-bottom:10px; /* It reduces the gap between the rectangle and the description*/
+}
+
+.caption h1::before{
+    content:"~";
+    color:#FFE4A8;
+    margin-right:21px;
+    font-style:italic;
+
+}
+
+.caption h1::after{
+    content:"~";
+    color:#FFE4A8;
+    margin-left:21px;
+    font-style:italic;
+}
+
+/*Style the small paragraph*/
+.caption p{
+    color:#4A1925;
+    font-style:italic;
+    font-size:16px;
+    text-shadow:1px 1px 3px black; /* It helps to read the text behind the background*/
+    letter-spacing:2px;
+    margin-top:10px;
 }
 
 /* Join the cell-borders to avoid gap*/
