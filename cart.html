@@ -1,55 +1,109 @@
 <!doctype html>
 <html lang="en">
-# TO ADD A CUTE BACKGROUND IMAGE USING CSS
-# TO ADD A STATEMENT SAYING CART EMPTY OR SMTH IF EMPTY and a link back to home
-
-# TO ADD A WAY WHERE TOTALS ARE DONE (need java script)
-# TO ADD A CHECKOUT BUTTON SO WHEN PRESSED, MESSAGE GIVEN "ORDER PLACED. THANK YOU..." OR SMTH (need java script)
-
-# INSPO FROM BOOKS AND COMPANY WEBSITE
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>DASI - Cart</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">    
     <link rel="stylesheet" type="text/css" href="styles.css">
+    <script src="cart.js" defer></script>
+    <title>DASI - Cart</title>
 </head>
 
 
 
 <body>
     <!-- HEADER, same as main + TO MAKE PRETTY WITH CSS -->
-    <div class="cart-header">
-        <h1>DASI BOOKSHOP</h1>
-        <p>`
-            <a href="index.html">Home</a>
-            &nbsp;&nbsp;&nbsp;
-            <a href="books.xml">Books</a>
-        </p>
-    </div>
+    <header class="header"> <!-- using "header" CSS class -->
+        <!-- header tag used here to hold the identity and top-level bar of bookshop-->
+
+            <table width="100%"> <!-- takes whole page -->
+                <tr> <!-- first & only row in header table -->
+                    <td align="left">
+                        <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
+                        <p>Your next chapter starts here.</p> <!-- tagline -->
+                    </td>
+
+                    <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
+
+                    <td align="right">
+                        <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
+                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
+                        <a href="cart.html">Cart</a> <!-- link to cart.html -->
+                    </td>
+                </tr>
+            </table>
+        </header>
+
+     <!-- NAVIGATION BAR TO BE MADE PRETTY AFTER WITH CSS.. -->
+    <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
+    <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
+
+        <table width="100%">
+            <tr> <!-- 1 row with all navigations -->
+                <td align="center">
+                    <a href="index.html">Home</a>
+                </td>
+
+                <td align="center">
+                    <a href="staffpicks.html">Staff Picks</a>
+                </td>
+
+                <td align="center">
+                    <a href="books.xml">Books</a>
+                </td>
+
+                <td align="center">
+                    <a href="index.html#newsletter">Newsletter</a>
+                </td>
+
+                <td align="center">
+                    <a href="events.html">Events</a>
+                </td>
+
+                <td align="center">
+                    <a href="merchandise.html">Merchandise</a>
+                </td>
+            </tr>
+        </table>
+    </nav>
 
 
     <!-- CART BACKGROUND + change its style in css -->
     <div class="cart-background">
         <div class="caption">
             <h1>Your Shopping Cart</h1>
-            <p>TO THINK OF SMTH OR DELETE IT</p>
         </div>
     </div>
 
 
     <!-- SHOPPING CART -->
     <div class="cart-section">
-        <!-- EMPTY CART -->
-        <div class="empty-cart">
-            <h3>Your cart is empty!</h3>
+
+        <!-- CART ITEMS -->
+        <table width="100%">
+
+            <tr>
+                <th align="left">Book</th>
+                <th align="center" >Quantity</th>
+                <th align="center">Total</th>
+                <th align="center">Remove</th>
+            </tr>
+
+            <tbody id="bill-list">
+                <!-- Books added to cart will appear here -->
+            </tbody>
+
+        </table>
+
+        <br>
+
+        <!-- ORDER SUMMARY -->
+        <div class="order-summary">
+
+            <h2>Order Summary</h2>
 
             <p>
-                Looks like you haven't found your next read yet.
-            </p>
-
-            <p>
-                Browse our collection and find a book you'll love.
+                Total: <span id="bill-total">0</span>
             </p>
 
             <p>
@@ -57,6 +111,8 @@
             </p>
 
         </div>
+
+    </div>
 
 
     <!-- FOOTER , same as in main page-->

@@ -7,6 +7,7 @@
         <title>Bookshop</title>
         <link rel="stylesheet" href="styles.css"/>
         <link rel="stylesheet" href="books.css?v=2"/>
+        <script src="cart.js" defer="defer"></script>
 
         
         <style>
@@ -491,11 +492,11 @@
                 <div>
                     <h2>Your bill</h2>
                     <table class="bill-table">
-                        <thread>
+                        <thead>
                             <tr>
                                 <th>Book</th><th>QTY</th><th>Price</th><th></th>
                             </tr>
-                        </thread>
+                        </thead>
                         <tbody id="bill-list">
                             <tr><td colspan="4">Your cart is empty</td></tr>
                         </tbody>
@@ -504,7 +505,7 @@
                 </div>
             </div>
         </div>
-        <script src="cart.js"> </script>
+        
     </body>
 </html>
 </xsl:template>
