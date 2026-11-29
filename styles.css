@@ -4,6 +4,34 @@ height: 100%;
 margin: 0;
 }
 
+/* NAVIGATION STYLING */
+/*<!-- removes all styling of an unordered list --> */
+.navigation {
+    display: flex;               /* replaces float: left */
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #4A1925;
+    font-family: Courier New
+}
+
+/* styles the navigation bar and content of list */
+.navigation a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.navigation li:hover > a {
+    background-color: #111111;
+}
+.navigation td:hover > a {
+    background-color: #111111;
+}
+
+
 /* Keep the background images fixed and cover the entire viewport  */
 .background1, .background2, .background3 {
 position: relative;
