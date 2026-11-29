@@ -27,9 +27,7 @@
                 min-height: calc(180px + 2.6em);
             }
              
-            .navigation li{
-                background-color: #35121a;
-            }
+            
 
             .navigation td {
                 border: none;                /* removes the separating lines */
