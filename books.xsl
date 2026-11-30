@@ -21,7 +21,7 @@
             }
 
             
-            <!-- to align the books eventho the titles take up 2 lines -->
+            /*to align the books eventho the titles take up 2 lines */
             .link{
                 display : block;
                 min-height: calc(180px + 2.6em);
@@ -490,23 +490,25 @@
                 <table width="100%">
 
                     <tr>
+                        <!--Find us-->
                         <td width="33%" align="center">
                             <h3>Find Us</h3>
-                            <p>[Bookshop Address]</p>
+                            <p>DASI Book Company</p>
+                            <p>7 Avenue des Lilies</p>
+                            <p>Oceana, USA</p>
                         </td>
 
-
+                        <!--Contact us-->
                         <td width="33%" align="center">
 
                             <h3>Contact Us</h3>
-                            <p>[Bookshop Email]</p>
-                            <p>[Bookshop Telephone]</p>
-
+                            <p>777-345-8971</p>
+                            <p>orders@dasibookstore.com</p>
                         </td>
 
 
                         <td width="33%" align="center">
-
+                            <!--Follow us-->
                             <h3>Follow Us</h3>
                             <a href="https://www.instagram.com/">Instagram</a>
                             <br/>
