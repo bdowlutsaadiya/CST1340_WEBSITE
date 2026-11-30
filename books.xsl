@@ -46,7 +46,7 @@
                 border-radius:20px;
             }
 
-            <!-- adding to cart button -->
+            /* adding to cart button */
             .buy-row {
                 display:flex;
                 align-items:center;
@@ -65,46 +65,6 @@
             }
             .add-btn:hover{
                 background:#5E2222
-            }
-
-            .cart {
-                margin-left:auto;
-                position:relative;
-            }
-
-            .cart-summary {
-                display: none;
-                position: absolute;
-                right: 0;
-                top: 100%;
-                background: #7A2E2E;
-                color:white;
-                padding: 10px;
-                border-radius: 10px;
-                white-space: nowrap;
-                z-index: 1000;
-            }
-
-            .cart:hover .cart-summary {
-                display: block;
-            }
-
-            .bill-card {
-                min-width:500px;
-            }
-            .bill-card > div {
-                flex: 1;
-            }
-
-            .bill-table {
-                width:100px;
-                table-layout: auto;
-            }
-
-            .bill-table th,
-            .bill-table td {
-                padding: 8px;
-                text-align: left;
             }
 
             .caption table tr td{
@@ -186,14 +146,6 @@
                                 <li><a href="#history">History</a></li>
                                 <li><a href="#religion">Religion and Spirituality</a></li>
                             </ul>
-                        </li>
-                    </td>
-
-                    <td>
-                        <li class="cart"><a href="#bill">Cart 🛒</a>
-                            <div class="cart-summary">
-                                <span id="cart-count">0</span> books . $<span id="cart-total">0</span>
-                            </div>
                         </li>
                     </td>
                 </tr>
@@ -553,25 +505,6 @@
             </div>
         </xsl:for-each>    
 
-        <div class="popup" id="bill">
-            <div class="card bill-card">
-                <a href="#" class="close">✕</a>
-                <div>
-                    <h2>Your bill</h2>
-                    <table class="bill-table">
-                        <thead>
-                            <tr>
-                                <th>Book</th><th>QTY</th><th>Price</th><th></th>
-                            </tr>
-                        </thead>
-                        <tbody id="bill-list">
-                            <tr><td colspan="4">Your cart is empty</td></tr>
-                        </tbody>
-                    </table>
-                    <p><b>Total: </b>$<span id="bill-total">0</span></p>
-                </div>
-            </div>
-        </div>
         
     </body>
 </html>
