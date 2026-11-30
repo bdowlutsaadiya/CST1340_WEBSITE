@@ -16,7 +16,9 @@
                 text-decoration:none;
             }
 
-            
+            .genre-section a:hover{
+                box-shadow:10px 5px 18px 0 rgba(255,255,255,0.877);
+            }
             <!-- to align the books eventho the titles take up 2 lines -->
             .link{
                 display : block;
@@ -89,7 +91,7 @@
         </nav>
 
         <div class="background2">
-            <div class="caption">
+            <div class="caption" style="font-size:25px">
                 <h2>Coming Soon!</h2>
                 <h5>~Check out our fresh stories arriving at DASI~</h5>
             </div>
