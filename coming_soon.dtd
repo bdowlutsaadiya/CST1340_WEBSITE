@@ -1,0 +1,12 @@
+<!ELEMENT comingsoon (upcoming_book+)>
+<!ELEMENT upcoming_book (title, author, genre, description, releaseDate, image)>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT author (#PCDATA)>
+<!ELEMENT genre (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT releaseDate (#PCDATA)>
+<!ELEMENT image (#PCDATA)>
+
+<!ATTLIST upcoming_book 
+    type (fiction | non-fiction) #REQUIRED
+    section (new | not_new) #REQUIRED>
