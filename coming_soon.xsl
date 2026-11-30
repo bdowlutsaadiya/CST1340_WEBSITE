@@ -239,18 +239,20 @@
             <table width="100%">
 
                 <tr>
+                    <!-- FIND US -->
                     <td width="33%" align="center">
                         <h3>Find Us</h3>
-                        <p>[Bookshop Address]</p>
+                        <p>DASI Book Company</p>
+                        <p>7 Avenue des Lilies</p>
+                        <p>Oceana, USA</p>
                     </td>
 
 
+                    <!-- CONTACT US -->
                     <td width="33%" align="center">
-
                         <h3>Contact Us</h3>
-                        <p>[Bookshop Email]</p>
-                        <p>[Bookshop Telephone]</p>
-
+                        <p>777-345-8971</p>
+                        <p>orders@dasibookstore.com</p>
                     </td>
 
 
