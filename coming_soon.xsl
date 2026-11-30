@@ -98,7 +98,7 @@
             
         </div>
 
-        <div style="background-color: #4A1925; height:100px;max-height:250px;"><br/>
+        <div style="background-color: #4A1925; height:200px;max-height:250px;"><br/>
             <div class="genre-section">
                 <table width="100%" >
                     <tr>
@@ -124,7 +124,7 @@
         <div class="background3">
             
 
-            <div  style="text-align: center;margin: 0px 60px;" class="caption">
+            <div  style="text-align: center;margin: 0px 180px;" class="caption">
 
                 <h2 class="new_arrivals" id="fantasy">Fantasy</h2>
                 <table class="books_display">
@@ -199,14 +199,14 @@
                     </xsl:for-each>
                 </table>
             </div>
-            
-        </div>
-
-        <div class="background2">
             <div >
                 <h1 style="background-color: #4A1925; color:white;" id="newsection" class="genre_type">New Section Unlocked: Manga!</h1>
             </div>
-            <div  style="text-align: center;margin: 0px 60px;" class="caption">
+        </div>
+
+        <div class="background2">
+            
+            <div  style="text-align: center;margin: 0px 180px;" class="caption">
                 <h2 class="new_arrivals" >Action</h2>
                 <table class="books_display">
                     <xsl:for-each select="comingsoon/upcoming_book[genre='Action'][position() mod 4 = 1]">
@@ -231,6 +231,7 @@
                     </xsl:for-each>
                 </table>
             </div>
+            
         </div>
         <footer class="footer"> <!-- footer element styled with the "footer" class -->
             <p class="Thank-you">Thank you for visiting DASI Bookshop!</p>
