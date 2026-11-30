@@ -9,17 +9,17 @@
 
     <body>
         <header class="header"> <!-- using "header" CSS class -->
-            <!-- header tag used here to hold the identity and top-level bar of bookshop-->
+        <!-- header tag used here to hold the identity and top-level bar of bookshop-->
 
             <table width="100%"> <!-- takes whole page -->
-                <tr> <!-- first & only row in header table -->
+                <tr>             <!-- first & only row in header table -->
                     <td align="left">
-                        <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
+                        <h1>DASI BOOKSHOP</h1>                <!-- main heading with  bookshop name -->
                         <p>Your next chapter starts here.</p> <!-- tagline -->
                     </td>
 
                     <td align="right">
-                        <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
+                        <a href="about_us.html">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
                         &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
                         <a href="cart.html">Cart</a> <!-- link to cart.html -->
                     </td>
@@ -28,7 +28,7 @@
         </header>
 
 
-        <!-- NAVIGATION BAR TO BE MADE PRETTY AFTER WITH CSS.. -->
+        <!-- NAVIGATION BAR -->
         <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
         <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
 
@@ -61,8 +61,8 @@
             </table>
         </nav>
 
-        <div class="background2">
-            <div class="caption">
+        <div class="background2">  <!-- banner container styled with "background2" class -->
+            <div class="caption">  <!-- inner wrapper positioning text over the banner background -->
                 <h1>DASI Merchandise</h1>
 
                 <p>
@@ -76,7 +76,7 @@
         <style>                 /* opens internal CSS block to style your HTML elements */
             .merch-table {             /* targets the main <table> element */
                 width: 100%;    /* makes the table stretch across 100% of its container's width */
-                background-color: #b2a2a2;
+                background-color: #e0c6ae;
             }
 
             .merch-table, .merch-table th, .merch-table td {             /* targets table, table headers and table data cells together */
@@ -178,28 +178,6 @@
                     <p>$12.99</p>
                 </td>
             </tr>
-
-            <tr>
-                <td>
-                    <img src="merch9.jpg" width="180" height="180">
-                </td>
-
-                <td>
-                    <p>[Item description]</p>
-                    <p>[Price]</p>
-                </td>
-            </tr>
-
-            <tr>
-                <td>
-                    <img src="merch10.jpg" width="180" height="180">
-                </td>
-
-                <td>
-                    <p>[Item description]</p>
-                    <p>[Price]</p>
-                </td>
-            </tr>
         </table>
 
         <p align="center">
@@ -208,27 +186,23 @@
 
         <!-- FOOTER -->
         <footer class="footer"> <!-- footer element styled with the "footer" class -->
-
             <table width="100%">
 
                 <tr>
                     <!-- FIND US -->
                     <td width="33%" align="center">
-
                         <h3>Find Us</h3>
-
-                        <p>[Bookshop Address]</p>
-
+                        <p>DASI Book Company</p>
+                        <p>7 Avenue des Lilies</p>
+                        <p>Oceana, USA</p>
                     </td>
 
 
                     <!-- CONTACT US -->
                     <td width="33%" align="center">
-
                         <h3>Contact Us</h3>
-                        <p>[Bookshop Email]</p>
-                        <p>[Bookshop Telephone]</p>
-
+                        <p>777-345-8971</p>
+                        <p>orders@dasibookstore.com</p>
                     </td>
 
 

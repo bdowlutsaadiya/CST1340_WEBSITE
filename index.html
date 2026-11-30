@@ -102,7 +102,7 @@
         </div>
 
 
-         <table width="100%" border="2">
+         <table width="100%" class="bookstore-image">
             <tr>
                 <td align="center">
                     <img src="images/bookstore.jpeg" width=100% height=600>
@@ -243,10 +243,10 @@
 
 
         <div class="merch-events"> <!-- container holding a two columns for merchandise and events -->
-            <table width="100%" border="2">
+            <table class="merch-events-table" width="100%">
 
                 <tr>
-                    <td width="50%" align="center">
+                    <td class="merchandise" width="50%" align="center">
                         <h2>Bookshop Merchandise</h2>
 
                         <img src="images/hoodie1.jpeg" width="100" height="100">    <!-- 1st merchandise image -->
@@ -264,7 +264,7 @@
                     </td>
 
 
-                    <td width="50%" align="center"> <!-- right column, centered for upcoming events -->
+                    <td class="upcoming-events" width="50%" align="center"> <!-- right column, centered for upcoming events -->
                         <h2>Upcoming Events</h2>
 
                         <p>
@@ -272,7 +272,7 @@
                             and other activities for book lovers.
                         </p>
 
-                        <table width="90%" border="1"> <!-- nested table listing event types -->
+                        <table class="upcoming-events-table" width="90%"> <!-- nested table listing event types -->
                             <tr>
                                 <th>Discover</th>
                                 <th>Activities</th>
@@ -327,17 +327,17 @@
                     <p> <!-- creates an email input field -->
                         <!-- type="email" allows browser to perform basic email-format validation when user submits the form -->
                         <!-- placeholder displays example guidance inside the empty field -->
-                        <input type="email" id="email" name="email" placeholder="Enter your email"> </p>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" class="email-box"> </p>
 
                     <p>
-                        <input type="submit" value="Subscribe"> <!-- creates the subscribe button -->
+                        <input type="submit" value="Subscribe" class="subscribe-button"> <!-- creates the subscribe button -->
                     </p>
                 </form>
             </div>
         </div>
 
 
-        <div class="background1"> <!-- reuses background1 class for opening hours banner -->
+        <div class="background1 visit-us"> <!-- reuses background1 class for opening hours banner -->
             <div class="caption">
                 <h2>Come Visit Us!</h2>
                 <p>Stop by, browse our shelves and find your next read.</p>

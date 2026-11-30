@@ -21,12 +21,16 @@
             }
 
             
-            <!-- to align the books eventho the titles take up 2 lines -->
+            /*to align the books eventho the titles take up 2 lines */
             .link{
                 display : block;
                 min-height: calc(180px + 2.6em);
             }
              
+            .navigation {
+                /* to remove the dots on the nav bar */
+                list-style: none
+            }
             
 
             .navigation td {
@@ -46,7 +50,7 @@
                 border-radius:20px;
             }
 
-            <!-- adding to cart button -->
+            /* adding to cart button */
             .buy-row {
                 display:flex;
                 align-items:center;
@@ -65,46 +69,6 @@
             }
             .add-btn:hover{
                 background:#5E2222
-            }
-
-            .cart {
-                margin-left:auto;
-                position:relative;
-            }
-
-            .cart-summary {
-                display: none;
-                position: absolute;
-                right: 0;
-                top: 100%;
-                background: #7A2E2E;
-                color:white;
-                padding: 10px;
-                border-radius: 10px;
-                white-space: nowrap;
-                z-index: 1000;
-            }
-
-            .cart:hover .cart-summary {
-                display: block;
-            }
-
-            .bill-card {
-                min-width:500px;
-            }
-            .bill-card > div {
-                flex: 1;
-            }
-
-            .bill-table {
-                width:100px;
-                table-layout: auto;
-            }
-
-            .bill-table th,
-            .bill-table td {
-                padding: 8px;
-                text-align: left;
             }
 
             .caption table tr td{
@@ -157,24 +121,8 @@
                     </td>
 
                     <td align="center">
-                        <a href="books.xml">Books</a>
-                    </td>
-
-                    <td align="center">
-                        <a href="#newsletter">Newsletter</a>
-                    </td>
-
-                    <td align="center">
-                        <a href="events.html">Events</a>
-                    </td>
-
-                    <td align="center">
-                        <a href="merchandise.html">Merchandise</a>
-                    </td>
-
-                    <td align="center">
                         <li class="dropdown">
-                            <a href="books.xml">Genres ▾</a>
+                            <a href="books.xml">Books ▾</a>
                             <ul class="dropdown_content">
                                 <li><a href="#books">All books</a></li>
                                 <li><a href="#fantasy">Fantasy</a></li>
@@ -189,12 +137,16 @@
                         </li>
                     </td>
 
-                    <td>
-                        <li class="cart"><a href="#bill">Cart 🛒</a>
-                            <div class="cart-summary">
-                                <span id="cart-count">0</span> books . $<span id="cart-total">0</span>
-                            </div>
-                        </li>
+                    <td align="center">
+                        <a href="index.html#newsletter">Newsletter</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="events.html">Events</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="merchandise.html">Merchandise</a>
                     </td>
                 </tr>
             </table>
@@ -490,23 +442,25 @@
                 <table width="100%">
 
                     <tr>
+                        <!--Find us-->
                         <td width="33%" align="center">
                             <h3>Find Us</h3>
-                            <p>[Bookshop Address]</p>
+                            <p>DASI Book Company</p>
+                            <p>7 Avenue des Lilies</p>
+                            <p>Oceana, USA</p>
                         </td>
 
-
+                        <!--Contact us-->
                         <td width="33%" align="center">
 
                             <h3>Contact Us</h3>
-                            <p>[Bookshop Email]</p>
-                            <p>[Bookshop Telephone]</p>
-
+                            <p>777-345-8971</p>
+                            <p>orders@dasibookstore.com</p>
                         </td>
 
 
                         <td width="33%" align="center">
-
+                            <!--Follow us-->
                             <h3>Follow Us</h3>
                             <a href="https://www.instagram.com/">Instagram</a>
                             <br/>
@@ -551,25 +505,6 @@
             </div>
         </xsl:for-each>    
 
-        <div class="popup" id="bill">
-            <div class="card bill-card">
-                <a href="#" class="close">✕</a>
-                <div>
-                    <h2>Your bill</h2>
-                    <table class="bill-table">
-                        <thead>
-                            <tr>
-                                <th>Book</th><th>QTY</th><th>Price</th><th></th>
-                            </tr>
-                        </thead>
-                        <tbody id="bill-list">
-                            <tr><td colspan="4">Your cart is empty</td></tr>
-                        </tbody>
-                    </table>
-                    <p><b>Total: </b>$<span id="bill-total">0</span></p>
-                </div>
-            </div>
-        </div>
         
     </body>
 </html>
