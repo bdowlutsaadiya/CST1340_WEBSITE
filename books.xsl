@@ -27,6 +27,10 @@
                 min-height: calc(180px + 2.6em);
             }
              
+            .navigation {
+                /* to remove the dots on the nav bar */
+                list-style: none
+            }
             
 
             .navigation td {
@@ -117,24 +121,8 @@
                     </td>
 
                     <td align="center">
-                        <a href="books.xml">Books</a>
-                    </td>
-
-                    <td align="center">
-                        <a href="#newsletter">Newsletter</a>
-                    </td>
-
-                    <td align="center">
-                        <a href="events.html">Events</a>
-                    </td>
-
-                    <td align="center">
-                        <a href="merchandise.html">Merchandise</a>
-                    </td>
-
-                    <td align="center">
                         <li class="dropdown">
-                            <a href="books.xml">Genres ▾</a>
+                            <a href="books.xml">Books ▾</a>
                             <ul class="dropdown_content">
                                 <li><a href="#books">All books</a></li>
                                 <li><a href="#fantasy">Fantasy</a></li>
@@ -147,6 +135,18 @@
                                 <li><a href="#religion">Religion and Spirituality</a></li>
                             </ul>
                         </li>
+                    </td>
+
+                    <td align="center">
+                        <a href="index.html#newsletter">Newsletter</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="events.html">Events</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="merchandise.html">Merchandise</a>
                     </td>
                 </tr>
             </table>
