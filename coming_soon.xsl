@@ -86,6 +86,10 @@
                     <td align="center">
                         <a href="merchandise.html">Merchandise</a>
                     </td>
+
+                    <td align="center">
+                        <a href="coming_soon.xml">Coming Soon</a>
+                    </td>
                 </tr>
             </table>
         </nav>
