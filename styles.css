@@ -482,8 +482,8 @@ padding-top:40px
 /*Style the image*/
 .merchandise img{
     margin:4px; /*Create space between the images*/
-    width:110; /*It controls the width of the image*/
-    height:110; /*It controls the height of the image*/
+    width:110px; /*It controls the width of the image*/
+    height:110px; /*It controls the height of the image*/
     border-radius:5px; /*It rounds the corner of the images*/
 
 }
