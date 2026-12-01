@@ -1,12 +1,8 @@
 <!doctype html>
-<html lang="en" >
-
-
-    #guys sa ti en trial pu geT if everything works - remove sa ki zot bisin and add comments where you see fit 
-    #mon download an extension live server by ritwick dey (idk why mais claude ti dire i might need it)
-
+<html lang="en" > <!-- starts the root HTML element and sets the document language to English -->
 
     <head>
+        <!-- contains metadata, stylesheet links, and the page title (not shown directly on the page). -->
         <meta charset="utf-8">
         <!--allows display of different characters including emogies-->
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -19,21 +15,402 @@
         <!--the description will appear under the name when searched.-->
         <meta name="google" content="notranslate">
         <!--prevents google from translating the page-->
+        <link rel="stylesheet" type="text/css" href="styles.css">
+        <script src="cart.js" defer></script>
 
-        <title>NotYetDecided</title>
+        <title>DASI BOOKSHOP</title>
     </head>
-    <body>
-        <header>
-            <h1>Probably logo or the site name or smthg</h1>
+
+    
+    <body> <!-- contains the visible page content -->
+        <header class="header"> <!-- using "header" CSS class -->
+        <!-- header tag used here to hold the identity and top-level bar of bookshop-->
+
+            <table width="100%"> <!-- takes whole page -->
+                <tr> <!-- first & only row in header table -->
+                    <td width="25%"></td>
+                    <td align="center" width="50%">
+                        <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
+                        <p>Your next chapter starts here.</p> <!-- tagline -->
+                    </td>
+
+                    <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
+
+                    <td align="right" width="25%">
+                        <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
+                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
+                        <a href="cart.html">Cart</a> <!-- link to cart.html -->
+                    </td>
+                </tr>
+            </table>
         </header>
-        <nav><a href="#">text people click on</a></nav>
-        <main>
-            <section><h2>section1:Horror</h2></section>
-            <section><h2>section2:Children Stories</h2></section>
-            <section><h2>section3:Biography</h2></section>
-        </main>
-        <footer>
-            <p>address or phone number or email</p>
+
+
+        <!-- NAVIGATION BAR TO BE MADE PRETTY AFTER WITH CSS.. -->
+        <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
+        <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
+
+            <table width="100%">
+                <tr> <!-- 1 row with all navigations -->
+                    <td align="center">
+                        <a href="index.html">Home</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="staffpicks.html">Staff Picks</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="books.xml">Books</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="#newsletter">Newsletter</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="events.html">Events</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="merchandise.html">Merchandise</a>
+                    </td>
+                </tr>
+            </table>
+        </nav>
+
+
+        <!-- MAIN BANNER -->
+        <!-- A banner container is an outer HTML element that wraps a prominent, full-width or featured visual strip on a page
+        typically holding a background image, color block, or visual theme—along with inner text like a heading, short message, or call-to-action link.-->
+
+        <!-- <div> stands for division, (is a banner container)
+        used to group elements together so you can style them as a single unit, position them on the page, or attach a class/ID to them
+        lets you draw a boundary around a group of tags (like a heading + paragraph + button) so they act as one block 
+        so when changes are made, they don't affect the whole page -->
+        
+        <div class="background1"> <!-- banner container styled with "background1" class -->
+
+            <div class="caption"> <!-- inner wrapper positioning text over the banner background. -->
+                <h1>Welcome to DASI!</h1>
+
+                <p>
+                    Discover new stories, revisit old favourites
+                    and find your next great read.
+                </p>
+            </div>
+        </div>
+
+
+         <table width="100%" class="bookstore-image">
+            <tr>
+                <td align="center">
+                    <img src="images/bookstore.jpeg" width=100% height=600>
+                </td>
+            </tr>
+        </table> <!-- closing 'table' picture -->
+
+
+        <!-- ABOUT US SECTION , maybe add more like a cute little story -->
+        <div class="about-section" id="about"> <!-- id="about" for #about links // so knows where to jump // id used only once in a page -->
+            <h2>A Bookshop for Every Reader</h2>
+
+            <p>
+                Welcome to DASI, a place where stories bring people together.
+                Whether you enjoy romance, mystery, fantasy or non-fiction,
+                we have something for every kind of reader.
+            </p>
+
+            <p>
+                Explore our collection, discover recommendations from
+                our team and join us for events celebrating the joy of reading.
+            </p>
+        </div>
+
+
+        <div class="latest-books">
+            <h2>Discover Something New</h2>
+
+            <p>
+                Looking for your next favourite book?
+                Explore our latest collection and discover exciting new stories.
+            </p>
+
+            <a href="books.xml">Explore Our Books</a> <!-- link pointing to books.xml to browse books -->
+        </div>
+
+
+        <div class="background3"> <!-- 3rd background banner styled by "background3" -->
+
+            <div class="caption"> <!-- caption container inside genre banner -->
+                <h2>Explore Our Collection</h2>
+
+                <p>
+                    From page-turning mysteries to unforgettable adventures,
+                    there is a story waiting for you.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- BOOK GENRES--- REMOVE LINKS AND USE CSS TO MAKE PRETTY AS THEY ARE -->
+        <div class="genre-section"> <!-- container for genre links -->
+            <p>Start Browsing Your Favourite Stories</p>
+
+            <table width="100%">
+                <tr>
+                    <td align="center">
+                        <a href="romance.html">Romance</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="thrillers.html">Thrillers</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="mystery.html">Mystery</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="fantasy.html">Fantasy</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="center">
+                        <a href="children.html">Children</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="youngadult.html">Young Adult</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="scifi.html">Sci-Fi</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="historical.html">Historical</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="center">
+                        <a href="history.html">History</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="philosophy.html">Philosophy</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="guides.html">Guides</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="other.html">Other Genres</a>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+
+        <div class="staff-picks"> <!-- container displaying staff-recommended books -->
+            <h2>Chosen by Our Booksellers</h2>
+
+            <p>
+                Not sure what to read next?
+                Discover some of our team's favourite books and recommendations.
+            </p>
+
+            <a href="staffpicks.html">Explore Staff Picks</a>
+        </div>
+
+
+        <div class="background2"> <!-- 2nd background banner styled by "background2" -->
+
+            <div class="caption"> <!-- caption wrapper inside background. -->
+                <h2>More to Discover at DASI</h2>
+
+                <p>
+                    Take a little piece of the bookshop home
+                    or join us for our upcoming events.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="merch-events"> <!-- container holding a two columns for merchandise and events -->
+            <table class="merch-events-table" width="100%">
+
+                <tr>
+                    <td class="merchandise" width="50%" align="center">
+                        <h2>Bookshop Merchandise</h2>
+
+                        <img src="images/hoodie1.jpeg" width="100" height="100">    <!-- 1st merchandise image -->
+                        <img src="images/tote.jpeg" width="100" height="100">       <!-- 2nd merchandise image -->
+                        <br>                                                        <!-- line break forcing the next two onto a 2nd row -->
+                        <img src="images/bookmarks.jpeg" width="100" height="100">  <!-- 3rd merchandise image -->
+                        <img src="images/mug.jpeg" width="100" height="100">        <!-- 4th merchandise image -->
+
+                        <p>
+                            Discover our bookshop merchandise
+                            and find something special to take home.
+                        </p>
+
+                        <a href="merchandise.html">View Merchandise</a>
+                    </td>
+
+
+                    <td class="upcoming-events" width="50%" align="center"> <!-- right column, centered for upcoming events -->
+                        <h2>Upcoming Events</h2>
+
+                        <p>
+                            Join us for book clubs, reading sessions
+                            and other activities for book lovers.
+                        </p>
+
+                        <table class="upcoming-events-table" width="90%"> <!-- nested table listing event types -->
+                            <tr>
+                                <th>Discover</th>
+                                <th>Activities</th>
+                            </tr>
+
+                            <tr>
+                                <td>TUESDAY 15 DEC</td>
+                                <td>BOOK CLUB MEETING : THE BOOK OF THE DEAD</td>
+                            </tr>
+
+                            <tr>
+                                <td>MONDAY 21 DEC</td>
+                                <td>BOOK SIGNING : SARAH J MAAS</td>
+                            </tr>
+
+                            <tr>
+                                <td>MONDAY 28 DEC</td>
+                                <td>SPECULATIONS & THEORIES</td>
+                            </tr>
+
+                        </table>
+
+                        <p>
+                            <a href="events.html">View All Events</a>
+                        </p>
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+
+        <!-- NEWSLETTER SECTION -->
+        <div class="newsletter-section" id="newsletter"> <!-- container promoting email subscriptions -->
+
+            <div class="newsletter-form">
+                <h1>Subscribe to our Newsletter</h1>
+                <p>Stay in the loop with everything happening at DASI Bookshop!</p>
+                <p>
+                    Discover new releases, upcoming events, staff favourites
+                    and special offers delivered straight to your inbox.
+                </p>
+
+                <form> <!-- creates the email subscription form -->
+                    <p>
+                        <label for="email">Enter your email address:</label> <!-- tells the visitor what to enter --> 
+                    </p>
+
+                    <p> <!-- creates an email input field -->
+                        <!-- type="email" allows browser to perform basic email-format validation when user submits the form -->
+                        <!-- placeholder displays example guidance inside the empty field -->
+                        <input type="email" id="email" name="email" placeholder="Enter your email" class="email-box"> </p>
+
+                    <p>
+                        <input type="submit" value="Subscribe" class="subscribe-button"> <!-- creates the subscribe button -->
+                    </p>
+                </form>
+            </div>
+        </div>
+
+
+        <div class="background1 visit-us"> <!-- reuses background1 class for opening hours banner -->
+            <div class="caption">
+                <h2>Come Visit Us!</h2>
+                <p>Stop by, browse our shelves and find your next read.</p>
+            </div>
+        </div>
+
+
+        <div class="opening-hours"> <!-- container for hours table -->
+            <h2>Opening Hours</h2>
+
+            <table width="50%" border="1" align="center">
+
+                <tr>
+                    <th>Day</th>
+                    <th>Opening Hours</th>
+                </tr>
+
+                <tr>
+                    <td>Monday - Friday</td>
+                    <td>9:00 AM - 6:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Saturday</td>
+                    <td>9:00 AM - 4:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Sunday</td>
+                    <td>Closed</td>
+                </tr>
+            </table>
+        </div>
+
+
+        <footer class="footer"> <!-- footer element styled with the "footer" class -->
+            <p class="Thank-you">Thank you for visiting DASI Bookshop!</p>
+
+            <table width="100%">
+
+                <tr>
+                    <td width="33%" align="center">
+                        <h3>Find Us</h3>
+                        <p>[Bookshop Address]</p>
+                    </td>
+
+
+                    <td width="33%" align="center">
+
+                        <h3>Contact Us</h3>
+                        <p>[Bookshop Email]</p>
+                        <p>[Bookshop Telephone]</p>
+
+                    </td>
+
+
+                    <td width="33%" align="center">
+
+                        <h3>Follow Us</h3>
+                        <a href="https://www.instagram.com/">Instagram</a>
+                        <br>
+                        <a href="https://www.facebook.com/">Facebook</a>
+                        <br>
+                        <a href="https://www.tiktok.com/">TikTok</a>
+
+                    </td>
+
+                </tr>
+            </table>
+
+            <p class="footer-divider" align="center">
+                &copy; 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
+            </p>
         </footer>
     </body>
 </html>

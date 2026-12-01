@@ -1,0 +1,171 @@
+.books_display {
+    table-layout:fixed;
+    width:90%;
+    margin:auto;
+}
+
+.books_display td{
+    vertical-align:top;
+    text-align:center;
+    padding: 15px;
+}
+
+/* Creates a type of box in the concerned area whereby objects can be placed on top of it 
+and the position will be relative to this class*/
+.book_link{
+    position:relative;
+    display:inline-block;
+}
+
+/* button rests on the right of the image */
+.link_button {
+    /* initiates position */
+    position:absolute;
+    bottom:0;
+    left:50%;
+
+    transform:translateX(-50%,100%);
+
+    /* makes it invisible */
+    opacity:0;
+
+    background:#E8DCC8;
+    color:rgb(12, 12, 12);
+    padding:8px 30px;
+
+    text-decoration:none;
+    border-radius:5px;
+
+    /* how fast it transitions */
+    transition:0.3s;
+}
+
+/* button slides from the right to the bottom of the image when hovering */
+.book_link:hover .link_button{
+    transform:translate(-50%,50%);
+    opacity:1;
+}
+
+img{
+    width:120px;
+    height:180px;
+    object-fit:cover;
+}
+
+
+
+.popup{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+.popup:target{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+
+.card {
+    background: white;
+    display:flex;
+    gap: 20px;
+    padding: 20px;
+    max-width:600px;
+    /* Position relative is necessary so that the close bottom is positioned inside card */
+    position:relative;
+
+    transition:0.3s;
+    border:2px solid transparent;
+}
+/* gives the card a purple border and white glow */
+.card:hover{
+    border-color:#6c00f8;
+    box-shadow:10px 5px 18px 0 rgba(255,255,255,0.877);
+}
+
+
+/* ensures the x appears inside the card and turns red when hovered on */
+.close{
+    position:absolute;
+    top:15px;
+    right:20px;
+    font-size:30px;
+    text-decoration:none; /*removes underline*/
+    color:black;
+    font-weight:bold;
+}
+.close:hover{
+    color:red;
+}
+
+
+/* Banner for genre */
+.genre{
+    background-color:#292420c1;
+    color:white;
+    padding:10px 10px;
+    font-size:25px;
+    margin: 1em auto;
+    width:50%;
+    font-family: Courier New,Brush Script MT;
+    
+}
+
+/* Banner for the genre types */
+.genre_type{
+    margin: 0;
+    padding: 30px;
+    background-color:#E8DCC8;
+    font-family: Courier New,Brush Script MT;
+    color:rgb(0, 0, 0);
+    text-align:center;
+}
+
+/* Banner of new arrivals */
+.new_arrivals{
+    color:rgb(0, 0, 0); 
+    background-color:#E8DCC8;
+    margin:1em auto;
+    padding: 30px 30px;
+    border-radius: 5px;
+    text-align: center;
+    width: 60%;
+    font-family: Courier New,Brush Script MT;
+}
+
+
+
+/* DROPDOWN STYLING */
+.dropdown {
+    position: relative;
+}
+
+.dropdown_content {
+    display: none;
+    position: absolute;
+    top: 100%;                   /* directly under "Genres" */
+    left: 0;
+    min-width: 200px;
+
+    /* removing the list style */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: #7A2E2E;
+
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+}
+
+.dropdown_content a {
+    text-align: left;
+    padding: 12px 16px;
+    text-decoration: none;
+}
+
+.dropdown:hover .dropdown_content {
+    display: block;
+}

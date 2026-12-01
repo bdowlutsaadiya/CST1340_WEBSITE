@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <title>DASI - Events</title>
+        <link rel="stylesheet" type="text/css" href="styles.css">
+        <style>
+            img{
+            width:160px;
+            max-width: 160px;
+            height:auto;}
+        </style>
+    </head>
+
+    <body>
+
+        <header class="header"> <!-- using "header" CSS class --> <!-- SAME HEADER MAINTAINED THROUGHOUT -->
+            
+            <table width="100%"> <!-- takes whole page -->
+                <tr>             <!-- first & only row in header table -->
+                    <td align="left">
+                        <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
+                        <p>Your next chapter starts here.</p> <!-- tagline -->
+                    </td>
+
+                    <td align="right">
+                        <a href="about_us.html">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
+                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
+                        <a href="cart.html">Cart</a> <!-- link to cart.html -->
+                    </td>
+                </tr>
+            </table>
+        </header>
+
+        <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar --> <!-- SAME NAVIGATION BAR AS ALL OTHER PAGES -->
+            <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
+
+            <table width="100%">
+                <tr> <!-- 1 row with all navigations -->
+                    <td align="center">
+                        <a href="index.html">Home</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="staffpicks.html">Staff Picks</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="books.xml">Books</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="index.html#newsletter">Newsletter</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="events.html">Events</a>
+                    </td>
+
+                    <td align="center">
+                        <a href="merchandise.html">Merchandise</a>
+                    </td>
+                </tr>
+            </table>
+        </nav>
+
+        <div class="background1"> <!-- banner container styled with "background1" class -->
+
+            <div class="caption"> <!-- inner wrapper positioning text over the banner background -->
+                <h1>Events at DASI</h1>
+
+                <p>
+                    Join us to celebrate books, authors
+                    and the joy of reading.
+                </p>
+            </div>
+        </div>
+
+    
+        <!-- TO USE TABLE STYLING (using css) maybe consult styles from w3schools + add horizontal separator-->
+        <table width="100%" cellspacing="30"> <!-- TO MAKE TABLE PRETTIER AFTER - add spacing... -->
+
+            <tr>                                    <!-- ROW 1 -->
+                <td width="20%" align="left">
+                    TUESDAY 15 DEC
+                    <br>
+                    7:00 PM - 8:30 PM
+                    <br>
+                    <img src="images/the_book_of_the_dead.jpg" >
+                </td>
+                
+                <td width="30%" align="left">BOOK CLUB MEETING : THE BOOK OF THE DEAD</td>
+
+                <td width="50%" align="left">
+                    Come in numbers to join our monthly meeting!!!
+                    <br>This time we will be discussing the highly anticipated book "The Book of the Dead" by Jonathan Strahan.
+                    All are welcome to join and share their thoughts.
+                    <br>There will be a fun little quiz at the end along with a small prize for our winner.
+                    And maybeeee a surprise guest appearance.
+                    <br>Small refreshments will be served !
+                </td>
+            </tr>
+
+            <tr>                                    <!-- ROW 2 -->
+                <td width="20%" align="left">
+                    MONDAY 21 DEC
+                    <br>
+                    6:00 PM - 7:30 PM
+                    <br>
+                    <img src="images/sarah_j_maas.jpeg" >
+                </td>
+                
+                <td width="30%" align="left">BOOK SIGNING : SARAH J MAAS</td>
+
+                <td width="50%" align="left">
+                    The Legend Herself!!! In our bookstoreeee!!!!
+                    <br>Come meet the author of the captivating Throne of Glass series and the Crescent City series.
+                    <br>She will be signing copies of her books and taking pictures with fans.
+                    <br>There will be a small Q&A session at the end of the signing.
+                    We know you want to know what happens in the next TOG book....
+                    <br>!!!! DO NOT MISS !!!!
+                </td>
+            </tr>
+
+            <tr>                                <!-- ROW 3 -->
+                <td width="20%" align="left">
+                    MONDAY 28 DEC
+                    <br>
+                    6:00 PM - 7:30 PM
+                    <br>
+                    <img src="images/the_housemaids_secret.jpg" >
+                </td>
+                
+                <td width="30%" align="left">SPECULATIONS & THEORIES</td>
+
+                <td width="50%" align="left">
+                    Book : The Housemaid's Secret by Freida McFadden
+                    <br>Join us for a lively discussion on the twists and turns of this gripping thriller.
+                    Share your theories and speculations with fellow readers and see if you can unravel the mystery before the final reveal.
+                    <br>!!! SMALL PRIZE FOR BEST THEORY !!!
+                </td>
+            </tr>
+
+            <tr>                                <!-- ROW 4 -->
+                <td width="20%" align="left">
+                    TUESDAY 5 JAN
+                    <br>
+                    6:00 PM - 7:30 PM
+                    <br>
+                    <img src="images/book_drive.jpeg" >
+                </td>
+                
+                <td width="30%" align="left">CHARITY EVENT : BOOK DRIVE</td>
+
+                <td width="50%" align="left">
+                    We are hosting a charity book drive to collect books for underprivileged children in our community.
+                    <br>We are accepting donations of new or gently used books for children of all ages.
+                    All donations will be distributed to local schools and libraries.
+                    <br>Let's come together to make a difference in the lives of children and promote the love of reading.
+                    <br>Refreshments will be served for all donors and helpers !
+                </td>
+            </tr>
+        </table>
+
+        <br>
+        <br>
+
+
+        <p align="center">
+            <a href="index.html">Return to Home</a>  <!-- MAKE THIS INTO A PRETTY BUTTON USING CSS -->
+        </p>
+
+
+        <br>
+        <br>
+
+
+        <!-- FOOTER, same as main page -->
+        <footer class="footer"> <!-- footer element styled with the "footer" class -->
+            <table width="100%">
+
+                <tr>
+                    <!-- FIND US -->
+                    <td width="33%" align="center">
+                        <h3>Find Us</h3>
+                        <p>DASI Book Company</p>
+                        <p>7 Avenue des Lilies</p>
+                        <p>Oceana, USA</p>
+                    </td>
+
+
+                    <!-- CONTACT US -->
+                    <td width="33%" align="center">
+                        <h3>Contact Us</h3>
+                        <p>777-345-8971</p>
+                        <p>orders@dasibookstore.com</p>
+                    </td>
+
+
+                    <!-- SOCIAL MEDIA -->
+                    <td width="33%" align="center">
+
+                        <h3>Follow Us</h3>
+                        <a href="https://www.instagram.com/">Instagram</a>
+                        <br>
+                        <a href="https://www.facebook.com/">Facebook</a>
+                        <br>
+                        <a href="https://www.tiktok.com/">TikTok</a>
+
+                    </td>
+
+                </tr>
+            </table>
+
+            <p align="center">
+                &copy; 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
+            </p>
+        </footer>
+
+    </body>
+</html>
