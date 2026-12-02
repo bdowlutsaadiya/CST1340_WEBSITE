@@ -24,7 +24,7 @@
             /*to align the books eventho the titles take up 2 lines */
             .link{
                 display : block;
-                min-height: calc(180px + 2.6em);
+                min-height: calc(220px + 2.6em);
             }
              
             .navigation {
@@ -83,16 +83,17 @@
 
             <table width="100%"> <!-- takes whole page -->
                 <tr> <!-- first & only row in header table -->
-                    <td align="left">
+                    <td width="25%"></td>
+                    <td align="center" width="50%">
                         <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
                         <p>Your next chapter starts here.</p> <!-- tagline -->
                     </td>
 
                     <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
 
-                    <td align="right">
-                        <a href="about_us.html">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
-                        &nbsp;&nbsp;&nbsp; <!-- adding space between links -->
+                    <td align="right" width="25%">
+                        <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
+                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
                         <a href="cart.html">Cart</a> <!-- link to cart.html -->
                     </td>
                 </tr>
@@ -163,13 +164,11 @@
                                         <a href="#{generate-id()}" class="link">
                                             <img src="{image}"/><br/>
                                             <xsl:value-of select="title"/>
-                                            <br/>
                                         </a>
 
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                     <xsl:value-of select="price"/><br/>
                                 </td>
@@ -185,7 +184,7 @@
         </div>
                         
         <div class="background2">
-            <div style="text-align: center;margin: 0px 180px;" class="caption">
+            <div style="text-align: center;margin: 0px auto;" class="caption">
                 
                 <!-- ila's og idea -->
                 <table class="books_display">
@@ -197,14 +196,14 @@
                                         <a href="#{generate-id()}" class="link">
                                             <img src="{image}"/><br/>
                                             <xsl:value-of select="title"/>
-                                            <br/>
+                                            
                                         </a>
 
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
-                                    <xsl:value-of select="author"/><br/>
+                                    
+                                    <p><b>By: </b><xsl:value-of select="author"/></p>
                                     <xsl:value-of select="price"/><br/>
                                 </td>
                             </xsl:for-each>
@@ -219,7 +218,7 @@
         </div>
 
         <div class="background3">
-            <div style="text-align: center;margin: 0px 180px;" class="caption">
+            <div style="text-align: center;margin: 0px auto;" class="caption">
                 <!-- Displaying books by genre -->
                 <h2 class="genre" id="fantasy">Fantasy</h2>
                 <table class="books_display">
@@ -231,13 +230,13 @@
                                         <a href="#{generate-id()}" class="link">
                                             <img src="{image}"/><br/>
                                             <xsl:value-of select="title"/>
-                                            <br/>
+                                            
                                         </a>
 
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
+                                    
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                     <xsl:value-of select="price"/><br/>
                                 </td>
@@ -256,13 +255,13 @@
                                         <a href="#{generate-id()}" class="link">
                                             <img src="{image}"/><br/>
                                             <xsl:value-of select="title"/>
-                                            <br/>
+                                            
                                         </a>
 
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
+                                    
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                     <xsl:value-of select="price"/><br/>
                                 </td>
@@ -282,13 +281,13 @@
                                         <a href="#{generate-id()}" class="link">
                                             <img src="{image}"/><br/>
                                             <xsl:value-of select="title"/>
-                                            <br/>
+                                            
                                         </a>
 
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
+                                   
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                     <xsl:value-of select="price"/><br/>
                                 </td>
@@ -308,13 +307,11 @@
                                         <a href="#{generate-id()}" class="link">
                                             <img src="{image}"/><br/>
                                             <xsl:value-of select="title"/>
-                                            <br/>
                                         </a>
 
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                     <xsl:value-of select="price"/><br/>
                                 </td>
@@ -340,13 +337,11 @@
                                         <a href="#{generate-id()}" class="link">
                                             <img src="{image}"/><br/>
                                             <xsl:value-of select="title"/>
-                                            <br/>
                                         </a>
 
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                     <xsl:value-of select="price"/><br/>
                                 </td>
@@ -365,13 +360,11 @@
                                         <a href="#{generate-id()}" class="link">
                                             <img src="{image}"/><br/>
                                             <xsl:value-of select="title"/>
-                                            <br/>
                                         </a>
 
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                     <xsl:value-of select="price"/><br/>
                                 </td>
@@ -391,13 +384,11 @@
                                         <a href="#{generate-id()}" class="link">
                                             <img src="{image}"/><br/>
                                             <xsl:value-of select="title"/>
-                                            <br/>
                                         </a>
 
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                     <xsl:value-of select="price"/><br/>
                                 </td>
@@ -417,13 +408,11 @@
                                         <a href="#{generate-id()}" class="link">
                                             <img src="{image}"/><br/>
                                             <xsl:value-of select="title"/>
-                                            <br/>
                                         </a>
 
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                     <xsl:value-of select="price"/><br/>
                                 </td>
