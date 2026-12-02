@@ -803,7 +803,7 @@ when the pointer is over them */
 .spaced-table img{
     border:3px double #A67C32; /*Adds a golden border around the book cover*/
     border-radius:5px; /*It rounds the corner of the image slightly*/
-    margin:6px 0;  /*adds space above and below each image so that it is seprated from the text*/
+    margin:6px 0;  /*adds space above and below each image so that it is separated from the text*/
     width:110px; /*Reducing the width of the book cover*/
     height:auto; /*It automatically adjusts the height so that it has its normal proportion*/
     box-shadow:0 3px 6px rgba(0,0,0,0.15); /*Adds a shadow to the book cover to give depth*/
@@ -834,3 +834,115 @@ when the pointer is over them */
     padding:5px 10px; /*Adds spacing 5 pixels vertically and 10 pixels horizontally inside the box*/
     margin:7px 0; /*It adds space between the title box and the contents*/                        
 }
+/*Style the events page*/
+.events-table{
+    color:#4A1925;
+    border-collapse:separate; 
+    margin:26px auto;  /*Adds 26 pixels of space above and below and auto centres the table horizontally*/
+    border-spacing: 0 26px;  /*No horizontal space and 25 pixels space of vertical spacing*/
+    width:90%;  /*It takes 90% of the width available*/
+}
+
+/*Style inside the table event*/
+.events-table td{
+    background-color:#FFF8E7;
+    padding:20px; /*Adds 24 pixels of space inside the cell*/
+    vertical-align:middle; /*Makes the position of the content in the middle*/
+
+}
+/*Style the row*/
+.events-table tr{
+    outline:4px double #997a44; /*Adds a double border around each row since tr targets the whole row*/
+    box-shadow:0 4px 10px #C8B89A;
+}
+
+/*Style the images inside the each row*/
+.events-table img{
+    border: 3px double #997A44; /*Adds border around the image*/
+    border-radius:6px; /*It rounds the corner slightly*/
+    margin-top:13px; /*Adds space above the image*/
+    width:110px; 
+    height:auto; /*It controls the height of the image automatically*/
+    box-shadow: 0 3px 8px #997A44; /*Adds a shadow to give depth to the image*/
+}
+/*Style the event dates*/
+.events-date{
+    color:#4A1925;
+    font-size:15px;
+    font-weight:bold;
+    text-align:center;
+    line-height:1.5
+}
+
+/*Style the events title*/
+.events-title{
+    color:#4A1925;
+    font-family:"Palatino Linotype",serif;
+    font-size:20px;
+    font-weight:bold;
+    letter-spacing:1px;
+    text-align:center;
+    font-style:italic;
+    text-transform:capitalize;
+    line-height:1.3;
+
+}
+/*Style the title*/
+.event-header{
+    border:3px double #997a44;
+    background-color:#4A1925;
+    color:#FFE4A8;
+    border-radius:7px;
+    padding:20px 14px;
+    font-size:16px;
+    letter-spacing:1px;
+    line-height:1.3;
+    box-shadow:0 3px 6px #997A44;
+
+}
+/*Adds symbol to the title*/
+.events-title::before{
+    content:"~ᨳଓ~";
+    color:#4A1925;
+    margin-bottom:12px;
+    font-size:20px;
+    display:block;
+}
+/*Style the description*/
+.events-description{
+    color:#4A1925;
+    font-family:"Palatino Linotype",serif;
+    font-size:14px;
+    text-align:left;
+    line-height:1.5;
+    padding-left:22px; /*adds space in between the text and the line*/
+}
+/*Style the return button*/
+.event-button{
+    border:3px double #997A44;
+    border-radius:5px;
+    background-color:#4A1925;
+    color:#FFE4A8;
+    padding:10px 20px;
+    text-decoration:none;
+    font-weight:bold;
+    display:inline-block;
+    letter-spacing:1px;
+
+}
+/*Adds an arrow to the return button*/
+.event-button::before{
+    content:"↩";
+    font-size:16px;
+    margin-right:12px;
+
+}
+/*Adds a hover effect when clicking the button*/
+.event-button:hover{
+    color:#4A1925;
+    background-color:#FFE4A8;
+}
+
+
+
+
