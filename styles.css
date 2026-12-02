@@ -64,15 +64,15 @@ padding-top:40px
 }
 /*Adding a design to the title*/
 .header h1::before{
-    content:"✦︎✦︎";
-    color:#A67C32;
+    content:"۶۟ৎ";
+    color: #FFE4A8;
     margin-right:21px;
     font-size:40px;
 }
 
 .header h1::after{
-    content:"✦︎✦︎";
-    color:#A67C32;
+    content:"۶۟ৎ";
+    color:#FFE4A8;
     margin-left:21px;
     font-size:40px;
 
@@ -80,14 +80,13 @@ padding-top:40px
 
 .header p{
     text-align:center;
-    border:1px solid #F5E6CC;
-    color:F5E6CC;
+    border:1px solid #FFE4A8;
+    color:#FFE4A8;
     padding: 7px 19px; /* Create space between the text and border*/
     display:inline-block; /*The rectangle shape will fit around the text*/
     font-style:italic;
     font-size:15px;
     margin-top:0px; /* Reduce extra spaces above the rectangle*/
-    color:#F5E6CC;
     border-radius:20px /* It will make the rectangle with round corners*/
 }
 /* a will target the links inside the header*/
@@ -740,4 +739,98 @@ when the pointer is over them */
     margin-top:22px;
     border-top:1px solid #B08A91;
 
+}
+/* Style Staff pick*/
+.staff-intro{
+    text-align:center;
+    background-color:#F5E6CC;
+    color:#4A1925;
+    padding:30px 20px;   /*Adding space around the content*/
+    border-bottom:4px double #A67C32; /*Adds a double line below the content*/
+   
+}
+/*Styling the header of staff pick*/
+.staff-intro h1{
+    color:#4A1925;
+    font-family:"Palatino Linotype",serif;
+    font-size:26px;
+    letter-spacing:2px;
+    margin-top:0;  /*It removes extra space above the heading*/
+    margin-bottom:16px;   /*It adds 16pixels of spacing below the title*/
+
+}
+/*Adds a symbol after the title*/
+.staff-intro h1::after{
+    content:"⋆˙✮";
+    color:#4A1925;
+    margin-left:12px;
+}
+/*Styling the staff pick paragraph below the title*/
+.staff-intro p{
+    font-style:italic;
+    font-size:18px;
+    line-height:1.5;
+    color:#4A1925;
+}
+.spaced-table{                 /* class is called spaced-table */            
+    border-collapse: separate;  /* keeps table cell borders separate instead of merging them (required for spacing to work) */
+    border-spacing: 24px;      /*Creates space between each card*/
+    margin: 18px auto;        /*It centers the table horizontally*/
+    width:80%;                /*It avoids the table from touching the edges*/
+
+}
+/*Styling each table cell which contains each member's books recommendation*/
+.spaced-table td{
+    border:3px double #A67C32; /*Adding a gold frame*/
+    border-radius: 6px;          /*Slighly rounding the corner of the border*/
+    background-color:#FFF8E7;
+    color:#4A1925;
+    padding:15px;               /*Adding space inside each card*/
+    box-shadow:0 4px 9px rgba(0,0,0,0.15); /*Adding subtle shadow to show depth*/
+    vertical-align:top; /*Moving the content to the top of each card*/ /*0- no horizontal shadow movement,
+                        the 4px-moves the shadow 4 pixels downwards,9px-makes the shadow a bit 
+                        blurry and soft, rgba(0,0,0,0.15)-it creates a black shadow with a faint black*/
+
+}
+/*Styling the paragraph inside the card*/
+.spaced-table p{
+    color:#4A1925;
+    font-size:15px;
+    line-height:1.3; /*Improvement of vertical spacing between the lines of text*/
+    margin:9px 0;  /*Adds 9px of space at the top and below the paragraph*/
+}
+/*Styling the images inside the card*/
+.spaced-table img{
+    border:3px double #A67C32; /*Adds a golden border around the book cover*/
+    border-radius:5px; /*It rounds the corner of the image slightly*/
+    margin:6px 0;  /*adds space above and below each image so that it is seprated from the text*/
+    width:110px; /*Reducing the width of the book cover*/
+    height:auto; /*It automatically adjusts the height so that it has its normal proportion*/
+    box-shadow:0 3px 6px rgba(0,0,0,0.15); /*Adds a shadow to the book cover to give depth*/
+    padding:2px; /*It creates space between the border and the cover image*/
+    display:block; /*It makes the image on its own line so that the title appears below it*/
+    margin:5px; /*Adds 5pixels pf space above and below and centres it horizontally*/
+}
+/*Styling the name of the members*/
+.spaced-table h2{
+    font-size:20px;
+    letter-spacing:2px;
+    margin-top:0;  /*Removing extra spacing above the names*/
+    margin-bottom:14px; /*Separating the names and the paragraph*/
+    border-bottom:2px solid #A67C32; /*Adding a golden line below the names*/
+    color:#4A1925;
+}
+/*Styling the title of the books*/
+.spaced-table .book-title{
+    border:2px solid #A67C32; /*Adds a decorative golden border around the title*/
+    background-color:#4A1925;
+    color:#FFF8E7;
+    font-style:italic;
+    font-size:15px;
+    display:inline-block; /*It prevents the box to occupy the entire row and to fit around the
+                           title instead*/
+    border-radius:2px; /*It rounds the edges of the box slightly*/
+    font-weight:bold;
+    padding:5px 10px; /*Adds spacing 5 pixels vertically and 10 pixels horizontally inside the box*/
+    margin:7px 0; /*It adds space between the title box and the contents*/                        
 }
