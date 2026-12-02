@@ -31,12 +31,6 @@
                 /* to remove the dots on the nav bar */
                 list-style: none
             }
-            
-
-            .navigation td {
-                border: none;                /* removes the separating lines */
-                padding: 0;
-            }
 
             .navigation table {
                 border-collapse: collapse;   /* removes the gaps between cells */
