@@ -4,33 +4,7 @@ height: 100%;
 margin: 0;
 }
 
-/* NAVIGATION STYLING */
-/*<!-- removes all styling of an unordered list --> */
-/* .navigation {
-    display: flex;              
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    background-color: #4A1925;
-    font-family: Courier New
-} */
 
-/* styles the navigation bar and content of list */
-/* .navigation a {
-    display: block;
-    color: white;
-    text-align: center;
-    padding: 14px 16px;
-    text-decoration: none;
-}
- */
-/* .navigation li:hover > a {
-    background-color: #111111;
-}
-.navigation td:hover > a {
-    background-color: #111111;
-}
- */
 
 /* Keep the background images fixed and cover the entire viewport  */
 .background1, .background2, .background3 {
@@ -128,19 +102,30 @@ padding-top:40px
 
 }
 
+
 /*Styling the background for the navigation section*/
 .navigation{
-    padding:18px 0; /*It makes more space in the navigation bar*/
+    display: flex;              
+    margin: 0;
+    padding: 0;
+
     border-bottom:2px solid #A67C32; /*Create a continuous golden line*/
 }
 /*Styling the navigation links*/
 .navigation a {
     color:#4A1925;
     text-decoration:none; /* It removes the default underline*/
+
+    display: block;
+    padding:18px 0; /*It makes more space in the navigation bar*/
+
     font-weight:bold;
     font-size:17px; 
     letter-spacing:2px; /*It makes the lettering more elegant*/
     font-family:"Palatino Linotype",serif;
+}
+.navigation a:hover{
+    background-color: #997a44;
 }
 .caption h1{
     color:#FFE4A8;
@@ -326,6 +311,18 @@ padding-top:40px
     color:#F5E6CC;
     border: 4px double #A67C32;
     display:block;
+    text-decoration:none; /*Removing the default line*/
+    font-weight:bold;
+    font-size:16px;
+    font-style:italic;
+    padding:24px 10px;
+    box-shadow:0 4px 7px rgba(0,0,0,0.2);
+}
+
+.genre-section td{
+    background-color:#4A1925;
+    color:#F5E6CC;
+    border: 4px double #A67C32;
     text-decoration:none; /*Removing the default line*/
     font-weight:bold;
     font-size:16px;
