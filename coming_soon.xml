@@ -15,32 +15,38 @@
         <title>The Lord of the Rings</title>
         <author>J.R.R. Tolkien</author>
         <genre>Fantasy</genre>
-        <description></description>
-        <releaseDate></releaseDate>
+        <description>This epic sequel to The Hobbit follows Frodo Baggins on a perilous 
+            mission to destroy the One Ring.</description>
+        <releaseDate>10 January 2027</releaseDate>
         <image>images/lord_of_the_rings.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>The Hobbit</title>
         <author>J.R.R. Tolkien</author>
         <genre>Fantasy</genre>
-        <description></description>
-        <releaseDate></releaseDate>
+        <description>A comfort-loving hobbit named Bilbo Baggins 
+            is swept into a dangerous quest by a wizard and a company of dwarves.</description>
+        <releaseDate>1 January 2027</releaseDate>
         <image>images/the_hobbit.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>Harry Potter and the Philosopher's Stone</title>
         <author>J.K. Rowling</author>
         <genre>Fantasy</genre>
-        <description></description>
-        <releaseDate></releaseDate>
+        <description>An orphaned eleven-year-old boy discovers that he is actually a famous wizard. 
+            He leaves his abusive relatives to attend Hogwarts School of Witchcraft and Wizardry, 
+            where he uncovers a dark plot regarding a magical stone.</description>
+        <releaseDate>31 January 2027</releaseDate>
         <image>images/harry_potter.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>The Chronicles of Narnia</title>
         <author>C.S Lewis</author>
         <genre>Fantasy</genre>
-        <description></description>
-        <releaseDate></releaseDate>
+        <description>This series begins when four siblings step through a magical wardrobe 
+            into the frozen land of Narnia. Alongside the noble lion Aslan,
+            they fight to break the eternal winter imposed by the evil White Witch.</description>
+        <releaseDate>1 February 2027</releaseDate>
         <image>images/narnia.jpg</image>
     </upcoming_book>
 
@@ -48,42 +54,53 @@
         <title>The Love Hypothesis</title>
         <author>Ali Hazelwood</author>
         <genre>Romance</genre>
-        <description></description>
-        <releaseDate></releaseDate>
+        <description>A third-year Ph.D. candidate resorts to fake-dating a notoriously moody biology professor 
+            to convince her best friend that she is in a happy relationship.</description>
+        <releaseDate>28 December 2026</releaseDate>
         <image>images/love_hypothesis.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>A Court of thorns and Roses</title>
         <author>Sarah J. Maas</author>
         <genre>Romance</genre>
-        <description></description>
-        <releaseDate></releaseDate>
+        <description>A young human huntress kills a wolf in the woods and is dragged into a dangerous,
+             magical faerie realm as punishment. </description>
+        <releaseDate>1 March 2027</releaseDate>
         <image>images/court_of_thorns_and_roses.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>Things We Never Got Over</title>
         <author>Lucy Score</author>
         <genre>Romance</genre>
-        <description></description>
-        <releaseDate></releaseDate>
+        <description>A runaway bride flees her life and arrives in a 
+            rough-around-the-edges small town to rescue her estranged twin sister.</description>
+        <releaseDate>27 April 2027</releaseDate>
         <image>images/things_we_never_got_over.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>Twisted Love</title>
         <author>Ana Huang</author>
         <genre>Romance</genre>
-        <description></description>
-        <releaseDate></releaseDate>
+        <description>A college student with a traumatic past finds herself under the protection 
+            of her overprotective brother's best friend.</description>
+        <releaseDate>1 January 2027</releaseDate>
         <image>images/twisted_love.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>It Ends with Us</title>
         <author>Colleen Hoover</author>
         <genre>Romance</genre>
-        <description></description>
-        <releaseDate></releaseDate>
+        <description>A hardworking boutique owner builds a life in Boston and falls for a brilliant, ambitious neurosurgeon. 
+            As his hidden abusive tendencies mirror her own painful childhood memories, 
+            her first love re-enters her life and forces her to make a devastating choice.</description>
+        <releaseDate>25 January 2027</releaseDate>
         <image>images/it_ends_with_us.jpg</image>
     </upcoming_book>
+
+
+
+
+
 
 
     <upcoming_book type="fiction" section="not_new">
@@ -91,7 +108,7 @@
         <author>Stieg Larsson</author>
         <genre>Thriller</genre>
         <description>A disgraced journalist and a brilliant hacker investigate a decades-old family disappearance.</description>
-        <releaseDate></releaseDate>
+        <releaseDate>12 January 2027</releaseDate>
         <image>images/dragon_tattoo.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
@@ -99,7 +116,7 @@
         <author>Holly Jackson</author>
         <genre>Thriller</genre>
         <description>A high school senior reopens a closed local murder case for her capstone project.</description>
-        <releaseDate></releaseDate>
+        <releaseDate>1 January 2027</releaseDate>
         <image>images/a_good_girl_guide_to_murder.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
@@ -110,7 +127,7 @@
             sixteen year old Katniss Everdeen volunteers to save her sister and must outsmart a ruthless government
             to survive.
         </description>
-        <releaseDate></releaseDate>
+        <releaseDate>12 January 2027</releaseDate>
         <image>images/the_hunger_games.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
@@ -118,7 +135,7 @@
         <author>Black Crouch</author>
         <genre>Thriller</genre>
         <description>A physicist is abducted and wakes up in an alternate version of his life.</description>
-        <releaseDate></releaseDate>
+        <releaseDate>20 February 2027</releaseDate>
         <image>images/dark_matter.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
@@ -128,7 +145,7 @@
         <description>Four teenagers sign up for a fun Friday night escape room challenge, 
             only to discover the Games Master has locked the doors with no intention of ever letting them out.
         </description>
-        <releaseDate></releaseDate>
+        <releaseDate>15 March 2027</releaseDate>
         <image>images/escape_room.jpg</image>
     </upcoming_book>
 
@@ -138,7 +155,7 @@
         <author>Eiichiro Oda</author>
         <genre>Action</genre>
         <description>Join the Monkey D. Luffy and his crew, the Straw Hat Pirates, in search of the legendary One Piece.</description>
-        <releaseDate></releaseDate>
+        <releaseDate>15 January 2027</releaseDate>
         <image>images/one_piece.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
@@ -146,7 +163,7 @@
         <author>Hiromu Arakawa</author>
         <genre>Action</genre>
         <description>Two alchemist brothers seek the Philosopher's Stone to restore their bodies.</description>
-        <releaseDate></releaseDate>
+        <releaseDate>15 January 2027</releaseDate>
         <image>images/fullmetal.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
@@ -154,7 +171,7 @@
         <author>Hajime Isayama</author>
         <genre>Action</genre>
         <description>Humanity fights for survival behind giant walls against man-eating Titans</description>
-        <releaseDate></releaseDate>
+        <releaseDate>15 January 2027</releaseDate>
         <image>images/attack_on_titan.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
@@ -162,7 +179,7 @@
         <author>Gege Akutami</author>
         <genre>Action</genre>
         <description>Sorcerers battle cursed spirits born from negative human emotions.</description>
-        <releaseDate></releaseDate>
+        <releaseDate>15 January 2027</releaseDate>
         <image>images/jujutsu_kaisen.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
@@ -170,7 +187,7 @@
         <author>Tatsuki Fujimoto</author>
         <genre>Action</genre>
         <description>A down on his luck young man merges with a chainsaw devil and hunts monsters.</description>
-        <releaseDate></releaseDate>
+        <releaseDate>15 January 2027</releaseDate>
         <image>images/chainsaw_man.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
@@ -178,7 +195,7 @@
         <author>Tatsuya Endo</author>
         <genre>Action</genre>
         <description>A spy, an assassin and a telepathic child from a fake family for a secret mission.</description>
-        <releaseDate></releaseDate>
+        <releaseDate>15 January 2027</releaseDate>
         <image>images/spyxfamily.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
@@ -186,7 +203,7 @@
         <author>Koyoharu Gotouge</author>
         <genre>Action</genre>
         <description>Tanjiro Kamado joins the Demon Slayer Corps to find a cure for his sister who turned into a demon</description>
-        <releaseDate></releaseDate>
+        <releaseDate>15 January 2027</releaseDate>
         <image>images/demon_slayer.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
@@ -195,7 +212,7 @@
         <genre>Action</genre>
         <description>Two underground brothers break the surface in a giant drill-powered robot to
              liberate humanity from oppressive beastmen and cosmis threats.</description>
-        <releaseDate></releaseDate>
+        <releaseDate>15 January 2027</releaseDate>
         <image>images/gurren_lagann.jpg</image>
     </upcoming_book>
 </comingsoon>
