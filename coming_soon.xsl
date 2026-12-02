@@ -22,7 +22,7 @@
             <!-- to align the books eventho the titles take up 2 lines -->
             .link{
                 display : block;
-                min-height: calc(180px + 2.6em);
+                min-height: calc(220px + 2.6em);
             }
             .caption table tr td{
                 color:white;
@@ -41,16 +41,17 @@
 
             <table width="100%"> <!-- takes whole page -->
                 <tr> <!-- first & only row in header table -->
-                    <td align="left">
+                    <td width="25%"></td>
+                    <td align="center" width="50%">
                         <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
                         <p>Your next chapter starts here.</p> <!-- tagline -->
                     </td>
 
                     <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
 
-                    <td align="right">
-                        <a href="about_us.html">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
-                         <!-- adding space between links -->
+                    <td align="right" width="25%">
+                        <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
+                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
                         <a href="cart.html">Cart</a> <!-- link to cart.html -->
                     </td>
                 </tr>
@@ -130,7 +131,7 @@
         <div class="background3">
             
 
-            <div  style="text-align: center;margin: 0px 180px;" class="caption">
+            <div  style="text-align: center;margin: 0px auto;" class="caption">
 
                 <h2 class="new_arrivals" id="fantasy">Fantasy</h2>
                 <table class="books_display">
@@ -144,11 +145,10 @@
                                             <xsl:value-of select="title"/>
                                             <br/>
                                         </a>
-
+                                        <p><b>Releasing on: </b><xsl:value-of select="releaseDate"/></p>
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                 </td>
                             </xsl:for-each>
@@ -168,11 +168,10 @@
                                             <xsl:value-of select="title"/>
                                             <br/>
                                         </a>
-
+                                        <p><b>Releasing on: </b><xsl:value-of select="releaseDate"/></p>
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                 </td>
                             </xsl:for-each>
@@ -193,11 +192,10 @@
                                             <xsl:value-of select="title"/>
                                             <br/>
                                         </a>
-
+                                        <p><b>Releasing on: </b><xsl:value-of select="releaseDate"/></p>
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                 </td>
                             </xsl:for-each>
@@ -212,7 +210,7 @@
 
         <div class="background2">
             
-            <div  style="text-align: center;margin: 0px 180px;" class="caption">
+            <div  style="text-align: center;margin: 0px auto;" class="caption">
                 <h2 class="new_arrivals" >Action</h2>
                 <table class="books_display">
                     <xsl:for-each select="comingsoon/upcoming_book[genre='Action'][position() mod 4 = 1]">
@@ -225,11 +223,10 @@
                                             <xsl:value-of select="title"/>
                                             <br/>
                                         </a>
-
+                                        <p><b>Releasing on: </b><xsl:value-of select="releaseDate"/></p>
                                         <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                         <a href="#{generate-id()}" class="link_button">View Details</a>
                                     </div>
-                                    <br/>
                                     <p><b>By: </b><xsl:value-of select="author"/></p>
                                 </td>
                             </xsl:for-each>
@@ -292,7 +289,7 @@
                     <p><b>Author: </b><xsl:value-of select="author"/></p>
                     <p><b>Genre: </b><xsl:value-of select="genre"/></p>
                     <p><b>Description: </b><xsl:value-of select="description"/></p>
-                    
+                    <p><b>Releasing on: </b><xsl:value-of select="releaseDate"/></p>
                 </div>
             </div>
         </div>
