@@ -47,8 +47,8 @@ and the position will be relative to this class*/
 }
 
 img{
-    width:120px;
-    height:180px;
+    width:160px;
+    height:220px;
     object-fit:cover;
 }
 
