@@ -1,499 +1,523 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE xsl:stylesheet [<!ENTITY copy "&#169;"><!ENTITY nbsp "&#160;">]>   <!--DTD declaration of custom entity to get copyright symbol in the footer-->
+<?xml version="1.0" encoding="UTF-8"?> <!--declared that this file is xml and uses the UTF-8 character set-->
+<!DOCTYPE xsl:stylesheet [<!ENTITY copy "&#169;"><!ENTITY nbsp "&#160;">]>   <!--DTD declaration of custom entity to get copyright symbol in the footer (XML knows only a few built-in entites)-->
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 <xsl:output method="html" doctype-system="about:legacy-compat"/>
+
+<!-- A template that matches the root of the xml document.
+ Everything inside it is what gets built when the browser reads books.xml -->
 <xsl:template match="/">
 
-<html>
-    <head>
-        <title>Bookshop</title>
-        <link rel="stylesheet" href="styles.css"/>
-        <link rel="stylesheet" href="books.css?v=2"/>
-        <script src="cart.js" defer="defer"></script>
+    <html>
+        <head>
+            <title>Bookshop</title>
 
-        
-        <style>
-            .books_display .link{
-                color: white;
-                font-size: 20px;
-                font-weight: bold;
-                text-decoration:none;
-            }
+            <!-- Loads the shared stylesheets -->
+            <link rel="stylesheet" href="styles.css"/>
+            <!-- ?v=2 makes the browser treat the stylesheet as a new file so it skips its cached copy -->
+            <link rel="stylesheet" href="books.css?v=2"/>
+
+            <!-- loads cart.js, defer waits until the page has loaded. defer='defer' is included as XML needs every attribute to have a value -->
+            <script src="cart.js" defer="defer"></script>
 
             
-            /*to align the books eventho the titles take up 2 lines */
-            .link{
-                display : block;
-                min-height: calc(220px + 2.6em);
-            }
-             
-            .navigation {
-                /* to remove the dots on the nav bar */
-                list-style: none
-            }
+            <style>
 
-            .navigation table {
-                border-collapse: collapse;   /* removes the gaps between cells */
-                border-spacing: 0;           /* belt and braces for the same thing */
-            }
+                <!-- links with class link inside an element with class books_display becomes white, bold, 20px with no underline -->
+                .books_display .link{
+                    color: white;
+                    font-size: 20px;
+                    font-weight: bold;
+                    text-decoration:none;
+                }
 
-            .price{
-                background:#d4af37;
-                color:white;
-                padding:5px 10px;
-                border-radius:20px;
-            }
-
-            /* adding to cart button */
-            .buy-row {
-                display:flex;
-                align-items:center;
-                gap:15px;
-            }
-
-            .add-btn{
-                background:#7A2E2E;
-                color:white;
-                border:none;
-                padding: 5px 10px;
-                border-radius:20px;
-                font:inherit;
-                font-weight:bold;
-                cursor:pointer;
-            }
-            .add-btn:hover{
-                background:#5E2222
-            }
-
-            .caption table tr td{
-                color:white;
-            }
-            
-            .background3 table {
-                margin-bottom: 0;
-                border-spacing: 0;
-            }
-
-        </style>
-    </head>
-    
-    <body >
-        <header class="header"> <!-- using "header" CSS class -->
-        <!-- header tag used here to hold the identity and top-level bar of bookshop-->
-
-            <table width="100%"> <!-- takes whole page -->
-                <tr> <!-- first & only row in header table -->
-                    <td width="25%"></td>
-                    <td align="center" width="50%">
-                        <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
-                        <p>Your next chapter starts here.</p> <!-- tagline -->
-                    </td>
-
-                    <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
-
-                    <td align="right" width="25%">
-                        <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
-                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
-                        <a href="cart.html">Cart</a> <!-- link to cart.html -->
-                    </td>
-                </tr>
-            </table>
-        </header>
-
-
-        <!-- NAVIGATION BAR TO BE MADE PRETTY AFTER WITH CSS.. -->
-        <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
-        <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
-
-            <table width="100%">
-                <tr> <!-- 1 row with all navigations -->
-                    <td align="center">
-                        <a href="index.html">Home</a>
-                    </td>
-
-                    <td align="center">
-                        <a href="staffpicks.html">Staff Picks</a>
-                    </td>
-
-                    <td align="center">
-                        <li class="dropdown">
-                            <a href="books.xml">Books ▾</a>
-                            <ul class="dropdown_content">
-                                <li><a href="#books">All books</a></li>
-                                <li><a href="#fantasy">Fantasy</a></li>
-                                <li><a href="#scifi">Science Fiction</a></li>
-                                <li><a href="#thriller">Thriller</a></li>
-                                <li><a href="#romance">Romance</a></li>
-                                <li><a href="#parenting">Parenting and Relationships</a></li>
-                                <li><a href="#business">Business &amp; Money</a></li>
-                                <li><a href="#history">History</a></li>
-                                <li><a href="#religion">Religion and Spirituality</a></li>
-                            </ul>
-                        </li>
-                    </td>
-
-                    <td align="center">
-                        <a href="index.html#newsletter">Newsletter</a>
-                    </td>
-
-                    <td align="center">
-                        <a href="events.html">Events</a>
-                    </td>
-
-                    <td align="center">
-                        <a href="merchandise.html">Merchandise</a>
-                    </td>
-
-                    <td align="center">
-                        <a href="coming_soon.xml">Coming Soon</a>
-                    </td>
-                </tr>
-            </table>
-        </nav>       
-        
-        <div class="background1">
-
-            <div style="text-align: center;margin: 0px 180px;" class="caption">
-                <h2 class="new_arrivals">CHECK OUT OUR NEWEST ARRIVAL</h2>
-                <table class="books_display">
-                    <xsl:for-each select="bookshop/book[@new='yes'][position() mod 4 = 1]">
-                        <tr>
-                            <xsl:for-each select=". | following-sibling::book[@new='yes'][position() &lt; 4]">
-                                <td>
-                                    <div class="book_link">
-                                        <a href="#{generate-id()}" class="link">
-                                            <img src="{image}"/><br/>
-                                            <xsl:value-of select="title"/>
-                                        </a>
-
-                                        <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
-                                        <a href="#{generate-id()}" class="link_button">View Details</a>
-                                    </div>
-                                    <p><b>By: </b><xsl:value-of select="author"/></p>
-                                    <xsl:value-of select="price"/><br/>
-                                </td>
-                            </xsl:for-each>
-                        </tr>
-                    </xsl:for-each>
-                </table>
-            </div>
-        </div>
-
-        <div >
-            <h1 id="books" class="genre_type">Discover our books</h1>
-        </div>
-                        
-        <div class="background2">
-            <div style="text-align: center;margin: 0px auto;" class="caption">
                 
-                <!-- ila's og idea -->
-                <table class="books_display">
-                    <xsl:for-each select="bookshop/book[position() mod 4 = 1]">
-                        <tr>
-                            <xsl:for-each select=". | following-sibling::book[position() &lt; 4]">
-                                <td>
-                                    <div class="book_link">
-                                        <a href="#{generate-id()}" class="link">
-                                            <img src="{image}"/><br/>
-                                            <xsl:value-of select="title"/>
-                                            
-                                        </a>
+                <!-- to align the books eventho the titles take up 2 lines -->
+                .link{
+                    display : block;
+                    min-height: calc(220px + 2.6em);
+                }
+                
+                .navigation {
+                    <!-- to remove the bullet points of the unordered list in the nav bar -->
+                    list-style: none
+                }
+                
+                <!--removes the gaps between cells-->
+                .navigation table {
+                    border-collapse: collapse;   
+                    border-spacing: 0;           
+                }
 
-                                        <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
-                                        <a href="#{generate-id()}" class="link_button">View Details</a>
-                                    </div>
-                                    
-                                    <p><b>By: </b><xsl:value-of select="author"/></p>
-                                    <xsl:value-of select="price"/><br/>
-                                </td>
-                            </xsl:for-each>
-                        </tr>
-                    </xsl:for-each>
-                </table>
-            </div>
+                <!-- give the price a golden pill appearance to bring it out to the customer -->
+                .price{
+                    background:#d4af37;
+                    color:white;
+                    padding:5px 10px;
+                    border-radius:20px;
+                }
 
-            <div>
-                <h1 class="genre_type">Fiction</h1>
-            </div>
-        </div>
+                <!-- ensure the price and add to cart button are aligned horizontally in the popup-->
+                .buy-row {
+                    display:flex;
+                    align-items:center;
+                    gap:15px;
+                }
 
-        <div class="background3">
-            <div style="text-align: center;margin: 0px auto;" class="caption">
-                <!-- Displaying books by genre -->
-                <h2 class="genre" id="fantasy">Fantasy</h2>
-                <table class="books_display">
-                    <xsl:for-each select="bookshop/book[genre='Fantasy'][position() mod 4 = 1]">
-                        <tr>
-                            <xsl:for-each select=". | following-sibling::book[genre='Fantasy'][position() &lt; 4]">
-                                <td>
-                                    <div class="book_link">
-                                        <a href="#{generate-id()}" class="link">
-                                            <img src="{image}"/><br/>
-                                            <xsl:value-of select="title"/>
-                                            
-                                        </a>
+                <!-- styles the add to cart button  -->
+                .add-btn{
+                    background:#7A2E2E;
+                    color:white;
+                    border:none;
+                    padding: 5px 10px;
+                    border-radius:20px;
+                    font:inherit;
+                    font-weight:bold;
+                    cursor:pointer;
+                }
+                .add-btn:hover{
+                    background:#5E2222
+                }
+                
+                <!-- makes the text in the table cells under class caption white -->
+                .caption table tr td{
+                    color:white;
+                }
+                
+                <!-- removes extra space under the bottom of the table with class background3 -->
+                .background3 table {
+                    margin-bottom: 0;
+                    border-spacing: 0;
+                }
 
-                                        <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
-                                        <a href="#{generate-id()}" class="link_button">View Details</a>
-                                    </div>
-                                    
-                                    <p><b>By: </b><xsl:value-of select="author"/></p>
-                                    <xsl:value-of select="price"/><br/>
-                                </td>
-                            </xsl:for-each>
-                        </tr>
-                    </xsl:for-each>
-                </table>
-            
-                <h2 class="genre" id="scifi">Science Fiction</h2>
-                <table class="books_display">
-                    <xsl:for-each select="bookshop/book[genre='Science Fiction'][position() mod 4 = 1]">
-                        <tr>
-                            <xsl:for-each select=". | following-sibling::book[genre='Science Fiction'][position() &lt; 4]">
-                                <td>
-                                    <div class="book_link">
-                                        <a href="#{generate-id()}" class="link">
-                                            <img src="{image}"/><br/>
-                                            <xsl:value-of select="title"/>
-                                            
-                                        </a>
+            </style>
+        </head>
+        
+        <body >
+            <header class="header"> <!-- using "header" CSS class -->
+            <!-- header tag used here to hold the identity and top-level bar of bookshop-->
 
-                                        <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
-                                        <a href="#{generate-id()}" class="link_button">View Details</a>
-                                    </div>
-                                    
-                                    <p><b>By: </b><xsl:value-of select="author"/></p>
-                                    <xsl:value-of select="price"/><br/>
-                                </td>
-                            </xsl:for-each>
-                        </tr>
-                    </xsl:for-each>
-                </table>
-
-
-                <h2 class="genre" id="thriller">Thriller</h2>
-                <table class="books_display">
-                    <xsl:for-each select="bookshop/book[genre='Thriller'][position() mod 4 = 1]">
-                        <tr>
-                            <xsl:for-each select=". | following-sibling::book[genre='Thriller'][position() &lt; 4]">
-                                <td>
-                                    <div class="book_link">
-                                        <a href="#{generate-id()}" class="link">
-                                            <img src="{image}"/><br/>
-                                            <xsl:value-of select="title"/>
-                                            
-                                        </a>
-
-                                        <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
-                                        <a href="#{generate-id()}" class="link_button">View Details</a>
-                                    </div>
-                                   
-                                    <p><b>By: </b><xsl:value-of select="author"/></p>
-                                    <xsl:value-of select="price"/><br/>
-                                </td>
-                            </xsl:for-each>
-                        </tr>
-                    </xsl:for-each>
-                </table>
-
-            
-                <h2 class="genre" id="romance">Romance</h2>
-                <table class="books_display">
-                    <xsl:for-each select="bookshop/book[genre='Romance'][position() mod 4 = 1]">
-                        <tr>
-                            <xsl:for-each select=". | following-sibling::book[genre='Romance'][position() &lt; 4]">
-                                <td>
-                                <div class="book_link">
-                                        <a href="#{generate-id()}" class="link">
-                                            <img src="{image}"/><br/>
-                                            <xsl:value-of select="title"/>
-                                        </a>
-
-                                        <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
-                                        <a href="#{generate-id()}" class="link_button">View Details</a>
-                                    </div>
-                                    <p><b>By: </b><xsl:value-of select="author"/></p>
-                                    <xsl:value-of select="price"/><br/>
-                                </td>
-                            </xsl:for-each>
-                        </tr>
-                    </xsl:for-each>
-                </table>
-            </div>
-            <div>
-                <h1 class="genre_type">Non Fiction</h1>
-            </div>
-        </div>
-
-        <div class="background1" >
-            <div style="text-align: center;margin: 0px 180px;" class="caption">
-                <h2 class="genre" id="parenting">Parenting and Relationships</h2>
-                <table class="books_display">
-                    <xsl:for-each select="bookshop/book[genre='Parenting and Relationships'][position() mod 4 = 1]">
-                        <tr>
-                            <xsl:for-each select=". | following-sibling::book[genre='Parenting and Relationships'][position() &lt; 4]">
-                                <td>
-                                    <div class="book_link">
-                                        <a href="#{generate-id()}" class="link">
-                                            <img src="{image}"/><br/>
-                                            <xsl:value-of select="title"/>
-                                        </a>
-
-                                        <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
-                                        <a href="#{generate-id()}" class="link_button">View Details</a>
-                                    </div>
-                                    <p><b>By: </b><xsl:value-of select="author"/></p>
-                                    <xsl:value-of select="price"/><br/>
-                                </td>
-                            </xsl:for-each>
-                        </tr>
-                    </xsl:for-each>
-                </table>
-               
-                <h2 class="genre" id="business">Business &amp; Money</h2>
-                <table class="books_display">
-                    <xsl:for-each select="bookshop/book[genre='Business &amp; Money'][position() mod 4 = 1]">
-                        <tr>
-                            <xsl:for-each select=". | following-sibling::book[genre='Business &amp; Money'][position() &lt; 4]">
-                                <td>
-                                    <div class="book_link">
-                                        <a href="#{generate-id()}" class="link">
-                                            <img src="{image}"/><br/>
-                                            <xsl:value-of select="title"/>
-                                        </a>
-
-                                        <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
-                                        <a href="#{generate-id()}" class="link_button">View Details</a>
-                                    </div>
-                                    <p><b>By: </b><xsl:value-of select="author"/></p>
-                                    <xsl:value-of select="price"/><br/>
-                                </td>
-                            </xsl:for-each>
-                        </tr>
-                    </xsl:for-each>
-                </table>
-
-
-                <h2 class="genre" id="history">History</h2>
-                <table class="books_display">
-                    <xsl:for-each select="bookshop/book[genre='History'][position() mod 4 = 1]">
-                        <tr>
-                            <xsl:for-each select=". | following-sibling::book[genre='History'][position() &lt; 4]">
-                                <td>
-                                    <div class="book_link">
-                                        <a href="#{generate-id()}" class="link">
-                                            <img src="{image}"/><br/>
-                                            <xsl:value-of select="title"/>
-                                        </a>
-
-                                        <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
-                                        <a href="#{generate-id()}" class="link_button">View Details</a>
-                                    </div>
-                                    <p><b>By: </b><xsl:value-of select="author"/></p>
-                                    <xsl:value-of select="price"/><br/>
-                                </td>
-                            </xsl:for-each>
-                        </tr>
-                    </xsl:for-each>
-                </table>
-
-               
-                <h2 class="genre" id="religion">Religion and Spirituality</h2>
-                <table class="books_display">
-                    <xsl:for-each select="bookshop/book[genre='Religion and Spirituality'][position() mod 4 = 1]">
-                        <tr>
-                            <xsl:for-each select=". | following-sibling::book[genre='Religion and Spirituality'][position() &lt; 4]">
-                                <td>
-                                    <div class="book_link">
-                                        <a href="#{generate-id()}" class="link">
-                                            <img src="{image}"/><br/>
-                                            <xsl:value-of select="title"/>
-                                        </a>
-
-                                        <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
-                                        <a href="#{generate-id()}" class="link_button">View Details</a>
-                                    </div>
-                                    <p><b>By: </b><xsl:value-of select="author"/></p>
-                                    <xsl:value-of select="price"/><br/>
-                                </td>
-                            </xsl:for-each>
-                        </tr>
-                    </xsl:for-each>
-                </table>
-            </div>
-
-
-            <footer class="footer"> <!-- footer element styled with the "footer" class -->
-                <p class="Thank-you">Thank you for visiting DASI Bookshop!</p>
-
-                <table width="100%">
-
-                    <tr>
-                        <!--Find us-->
-                        <td width="33%" align="center">
-                            <h3>Find Us</h3>
-                            <p>DASI Book Company</p>
-                            <p>7 Avenue des Lilies</p>
-                            <p>Oceana, USA</p>
+                <table width="100%"> <!-- takes whole page -->
+                    <tr> <!-- first & only row in header table -->
+                        <td width="25%"></td>
+                        <td align="center" width="50%">
+                            <h1>DASI BOOKSHOP</h1> <!-- main heading with  bookshop name -->
+                            <p>Your next chapter starts here.</p> <!-- tagline -->
                         </td>
 
-                        <!--Contact us-->
-                        <td width="33%" align="center">
+                        <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
 
-                            <h3>Contact Us</h3>
-                            <p>777-345-8971</p>
-                            <p>orders@dasibookstore.com</p>
+                        <td align="right" width="25%">
+                            <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
+                            &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
+                            <a href="cart.html">Cart</a> <!-- link to cart.html -->
                         </td>
-
-
-                        <td width="33%" align="center">
-                            <!--Follow us-->
-                            <h3>Follow Us</h3>
-                            <a href="https://www.instagram.com/">Instagram</a>
-                            <br/>
-                            <a href="https://www.facebook.com/">Facebook</a>
-                            <br/>
-                            <a href="https://www.tiktok.com/">TikTok</a>
-
-                        </td>
-
                     </tr>
                 </table>
+            </header>
 
-                <p class="footer-divider" align="center">
-                    &copy; 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
-                </p>
-            </footer>
-        </div>
+
+            <!-- NAVIGATION BAR TO BE MADE PRETTY AFTER WITH CSS.. -->
+            <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
+            <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
+
+                <table width="100%">
+                    <tr> <!-- 1 row with all navigations -->
+                        <td align="center">
+                            <a href="index.html">Home</a>
+                        </td>
+
+                        <td align="center">
+                            <a href="staffpicks.html">Staff Picks</a>
+                        </td>
+
+                        <!-- books with dropdown menu -->
+                        <td align="center">
+                            <li class="dropdown">
+                                <a href="books.xml">Books ▾</a>
+                                <ul class="dropdown_content">
+                                    <!-- the # allows the browser to jump to a specific part of the page locally -->
+                                    <li><a href="#books">All books</a></li>
+                                    <li><a href="#fantasy">Fantasy</a></li>
+                                    <li><a href="#scifi">Science Fiction</a></li>
+                                    <li><a href="#thriller">Thriller</a></li>
+                                    <li><a href="#romance">Romance</a></li>
+                                    <li><a href="#parenting">Parenting and Relationships</a></li>
+                                    <li><a href="#business">Business &amp; Money</a></li>
+                                    <li><a href="#history">History</a></li>
+                                    <li><a href="#religion">Religion and Spirituality</a></li>
+                                </ul>
+                            </li>
+                        </td>
+
+                        <td align="center">
+                            <a href="index.html#newsletter">Newsletter</a>
+                        </td>
+
+                        <td align="center">
+                            <a href="events.html">Events</a>
+                        </td>
+
+                        <td align="center">
+                            <a href="merchandise.html">Merchandise</a>
+                        </td>
+
+                        <td align="center">
+                            <a href="coming_soon.xml">Coming Soon</a>
+                        </td>
+                    </tr>
+                </table>
+            </nav>       
             
-        <xsl:for-each select="bookshop/book">
-            <div class="popup" id="{generate-id()}">
-                <div class="card">
-                    <a href="#" class="close">✕</a>
+            <div class="background1">
+                
+                <!-- style centers the glass-effect box with no top and bottom margin and 180px on each side -->
+                <div style="text-align: center;margin: 0px 180px;" class="caption">
+                    <h2 class="new_arrivals">CHECK OUT OUR NEWEST ARRIVAL</h2>
 
-                    <img src="{image}"/>
-                    <div>
-                        <h2><xsl:value-of select="title"/></h2>
-                        <xsl:if test="@new='yes'"><span style="color:gold;">★ New Arrival</span><br/></xsl:if>
-                        <p><b>Author: </b><xsl:value-of select="author"/></p>
-                        <p><b>Genre: </b><xsl:value-of select="genre"/></p>
-                        <p><b>Description: </b><xsl:value-of select="description"/></p>
-                        <!-- adding to cart button next to price-->
-                        <div class="buy-row">
-                            <span class="price"><b>Price: </b><xsl:value-of select="price"/></span>
-                            <button class="add-btn" 
-                                data-title="{title}" 
-                                data-price="{substring-after(price, '$')}">
-                                add to cart
-                            </button>
+                    <!-- starts the grid to display the books -->
+                    <table class="books_display">
+                        looping through all the books where the attribute new is yes and keeping only the 1st, 5th, 9th and so on, on each row
+                        <xsl:for-each select="bookshop/book[@new='yes'][position() mod 4 = 1]">
+                            <tr>
+                                <!-- INNER LOOP -->
+                                <!-- displaying the current book and the next 3 book on the same level are are new -->
+                                <xsl:for-each select=". | following-sibling::book[@new='yes'][position() &lt; 4]">
+                                    <td>
+                                        <div class="book_link">
+                                            <!-- creates a unique id for the current book being clicked -->
+                                            <a href="#{generate-id()}" class="link">
+                                                <img src="{image}"/><br/>
+                                                <xsl:value-of select="title"/>
+                                            </a>
+
+                                            <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
+                                            <a href="#{generate-id()}" class="link_button">View Details</a>
+                                        </div>
+                                        <p><b>By: </b><xsl:value-of select="author"/></p>
+                                        <xsl:value-of select="price"/><br/>
+                                    </td>
+                                </xsl:for-each>
+                            </tr>
+                        </xsl:for-each>
+                    </table>
+                </div>
+            </div>
+
+            <div >
+                <h1 id="books" class="genre_type">Discover our books</h1>
+            </div>
+                            
+            <div class="background2">
+                <div style="text-align: center;margin: 0px auto;" class="caption">
+                    
+                    <!-- ila's og idea -->
+                    <table class="books_display">
+                        <xsl:for-each select="bookshop/book[position() mod 4 = 1]">
+                            <tr>
+                                <xsl:for-each select=". | following-sibling::book[position() &lt; 4]">
+                                    <td>
+                                        <div class="book_link">
+                                            <a href="#{generate-id()}" class="link">
+                                                <img src="{image}"/><br/>
+                                                <xsl:value-of select="title"/>
+                                                
+                                            </a>
+
+                                            <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
+                                            <a href="#{generate-id()}" class="link_button">View Details</a>
+                                        </div>
+                                        
+                                        <p><b>By: </b><xsl:value-of select="author"/></p>
+                                        <xsl:value-of select="price"/><br/>
+                                    </td>
+                                </xsl:for-each>
+                            </tr>
+                        </xsl:for-each>
+                    </table>
+                </div>
+
+                <div>
+                    <h1 class="genre_type">Fiction</h1>
+                </div>
+            </div>
+
+            <div class="background3">
+                <div style="text-align: center;margin: 0px auto;" class="caption">
+                    <!-- Displaying books by genre -->
+                    <h2 class="genre" id="fantasy">Fantasy</h2>
+                    <table class="books_display">
+                        <xsl:for-each select="bookshop/book[genre='Fantasy'][position() mod 4 = 1]">
+                            <tr>
+                                <xsl:for-each select=". | following-sibling::book[genre='Fantasy'][position() &lt; 4]">
+                                    <td>
+                                        <div class="book_link">
+                                            <a href="#{generate-id()}" class="link">
+                                                <img src="{image}"/><br/>
+                                                <xsl:value-of select="title"/>
+                                                
+                                            </a>
+
+                                            <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
+                                            <a href="#{generate-id()}" class="link_button">View Details</a>
+                                        </div>
+                                        
+                                        <p><b>By: </b><xsl:value-of select="author"/></p>
+                                        <xsl:value-of select="price"/><br/>
+                                    </td>
+                                </xsl:for-each>
+                            </tr>
+                        </xsl:for-each>
+                    </table>
+                
+                    <h2 class="genre" id="scifi">Science Fiction</h2>
+                    <table class="books_display">
+                        <xsl:for-each select="bookshop/book[genre='Science Fiction'][position() mod 4 = 1]">
+                            <tr>
+                                <xsl:for-each select=". | following-sibling::book[genre='Science Fiction'][position() &lt; 4]">
+                                    <td>
+                                        <div class="book_link">
+                                            <a href="#{generate-id()}" class="link">
+                                                <img src="{image}"/><br/>
+                                                <xsl:value-of select="title"/>
+                                                
+                                            </a>
+
+                                            <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
+                                            <a href="#{generate-id()}" class="link_button">View Details</a>
+                                        </div>
+                                        
+                                        <p><b>By: </b><xsl:value-of select="author"/></p>
+                                        <xsl:value-of select="price"/><br/>
+                                    </td>
+                                </xsl:for-each>
+                            </tr>
+                        </xsl:for-each>
+                    </table>
+
+
+                    <h2 class="genre" id="thriller">Thriller</h2>
+                    <table class="books_display">
+                        <xsl:for-each select="bookshop/book[genre='Thriller'][position() mod 4 = 1]">
+                            <tr>
+                                <xsl:for-each select=". | following-sibling::book[genre='Thriller'][position() &lt; 4]">
+                                    <td>
+                                        <div class="book_link">
+                                            <a href="#{generate-id()}" class="link">
+                                                <img src="{image}"/><br/>
+                                                <xsl:value-of select="title"/>
+                                                
+                                            </a>
+
+                                            <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
+                                            <a href="#{generate-id()}" class="link_button">View Details</a>
+                                        </div>
+                                    
+                                        <p><b>By: </b><xsl:value-of select="author"/></p>
+                                        <xsl:value-of select="price"/><br/>
+                                    </td>
+                                </xsl:for-each>
+                            </tr>
+                        </xsl:for-each>
+                    </table>
+
+                
+                    <h2 class="genre" id="romance">Romance</h2>
+                    <table class="books_display">
+                        <xsl:for-each select="bookshop/book[genre='Romance'][position() mod 4 = 1]">
+                            <tr>
+                                <xsl:for-each select=". | following-sibling::book[genre='Romance'][position() &lt; 4]">
+                                    <td>
+                                    <div class="book_link">
+                                            <a href="#{generate-id()}" class="link">
+                                                <img src="{image}"/><br/>
+                                                <xsl:value-of select="title"/>
+                                            </a>
+
+                                            <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
+                                            <a href="#{generate-id()}" class="link_button">View Details</a>
+                                        </div>
+                                        <p><b>By: </b><xsl:value-of select="author"/></p>
+                                        <xsl:value-of select="price"/><br/>
+                                    </td>
+                                </xsl:for-each>
+                            </tr>
+                        </xsl:for-each>
+                    </table>
+                </div>
+                <div>
+                    <h1 class="genre_type">Non Fiction</h1>
+                </div>
+            </div>
+
+            <div class="background1" >
+                <div style="text-align: center;margin: 0px 180px;" class="caption">
+                    <h2 class="genre" id="parenting">Parenting and Relationships</h2>
+                    <table class="books_display">
+                        <xsl:for-each select="bookshop/book[genre='Parenting and Relationships'][position() mod 4 = 1]">
+                            <tr>
+                                <xsl:for-each select=". | following-sibling::book[genre='Parenting and Relationships'][position() &lt; 4]">
+                                    <td>
+                                        <div class="book_link">
+                                            <a href="#{generate-id()}" class="link">
+                                                <img src="{image}"/><br/>
+                                                <xsl:value-of select="title"/>
+                                            </a>
+
+                                            <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
+                                            <a href="#{generate-id()}" class="link_button">View Details</a>
+                                        </div>
+                                        <p><b>By: </b><xsl:value-of select="author"/></p>
+                                        <xsl:value-of select="price"/><br/>
+                                    </td>
+                                </xsl:for-each>
+                            </tr>
+                        </xsl:for-each>
+                    </table>
+                
+                    <h2 class="genre" id="business">Business &amp; Money</h2>
+                    <table class="books_display">
+                        <xsl:for-each select="bookshop/book[genre='Business &amp; Money'][position() mod 4 = 1]">
+                            <tr>
+                                <xsl:for-each select=". | following-sibling::book[genre='Business &amp; Money'][position() &lt; 4]">
+                                    <td>
+                                        <div class="book_link">
+                                            <a href="#{generate-id()}" class="link">
+                                                <img src="{image}"/><br/>
+                                                <xsl:value-of select="title"/>
+                                            </a>
+
+                                            <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
+                                            <a href="#{generate-id()}" class="link_button">View Details</a>
+                                        </div>
+                                        <p><b>By: </b><xsl:value-of select="author"/></p>
+                                        <xsl:value-of select="price"/><br/>
+                                    </td>
+                                </xsl:for-each>
+                            </tr>
+                        </xsl:for-each>
+                    </table>
+
+
+                    <h2 class="genre" id="history">History</h2>
+                    <table class="books_display">
+                        <xsl:for-each select="bookshop/book[genre='History'][position() mod 4 = 1]">
+                            <tr>
+                                <xsl:for-each select=". | following-sibling::book[genre='History'][position() &lt; 4]">
+                                    <td>
+                                        <div class="book_link">
+                                            <a href="#{generate-id()}" class="link">
+                                                <img src="{image}"/><br/>
+                                                <xsl:value-of select="title"/>
+                                            </a>
+
+                                            <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
+                                            <a href="#{generate-id()}" class="link_button">View Details</a>
+                                        </div>
+                                        <p><b>By: </b><xsl:value-of select="author"/></p>
+                                        <xsl:value-of select="price"/><br/>
+                                    </td>
+                                </xsl:for-each>
+                            </tr>
+                        </xsl:for-each>
+                    </table>
+
+                
+                    <h2 class="genre" id="religion">Religion and Spirituality</h2>
+                    <table class="books_display">
+                        <xsl:for-each select="bookshop/book[genre='Religion and Spirituality'][position() mod 4 = 1]">
+                            <tr>
+                                <xsl:for-each select=". | following-sibling::book[genre='Religion and Spirituality'][position() &lt; 4]">
+                                    <td>
+                                        <div class="book_link">
+                                            <a href="#{generate-id()}" class="link">
+                                                <img src="{image}"/><br/>
+                                                <xsl:value-of select="title"/>
+                                            </a>
+
+                                            <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
+                                            <a href="#{generate-id()}" class="link_button">View Details</a>
+                                        </div>
+                                        <p><b>By: </b><xsl:value-of select="author"/></p>
+                                        <xsl:value-of select="price"/><br/>
+                                    </td>
+                                </xsl:for-each>
+                            </tr>
+                        </xsl:for-each>
+                    </table>
+                </div>
+
+
+                <footer class="footer"> <!-- footer element styled with the "footer" class -->
+                    <p class="Thank-you">Thank you for visiting DASI Bookshop!</p>
+
+                    <table width="100%">
+
+                        <tr>
+                            <!--Find us-->
+                            <td width="33%" align="center">
+                                <h3>Find Us</h3>
+                                <p>DASI Book Company</p>
+                                <p>7 Avenue des Lilies</p>
+                                <p>Oceana, USA</p>
+                            </td>
+
+                            <!--Contact us-->
+                            <td width="33%" align="center">
+
+                                <h3>Contact Us</h3>
+                                <p>777-345-8971</p>
+                                <p>orders@dasibookstore.com</p>
+                            </td>
+
+
+                            <td width="33%" align="center">
+                                <!--Follow us-->
+                                <h3>Follow Us</h3>
+                                <a href="https://www.instagram.com/">Instagram</a>
+                                <br/>
+                                <a href="https://www.facebook.com/">Facebook</a>
+                                <br/>
+                                <a href="https://www.tiktok.com/">TikTok</a>
+
+                            </td>
+
+                        </tr>
+                    </table>
+
+                    <p class="footer-divider" align="center">
+                        &copy; 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
+                    </p>
+                </footer>
+            </div>
+                
+            <xsl:for-each select="bookshop/book">
+                <div class="popup" id="{generate-id()}">
+                    <div class="card">
+                        <a href="#" class="close">✕</a>
+
+                        <img src="{image}"/>
+                        <div>
+                            <h2><xsl:value-of select="title"/></h2>
+                            <xsl:if test="@new='yes'"><span style="color:gold;">★ New Arrival</span><br/></xsl:if>
+                            <p><b>Author: </b><xsl:value-of select="author"/></p>
+                            <p><b>Genre: </b><xsl:value-of select="genre"/></p>
+                            <p><b>Description: </b><xsl:value-of select="description"/></p>
+                            <!-- adding to cart button next to price-->
+                            <div class="buy-row">
+                                <span class="price"><b>Price: </b><xsl:value-of select="price"/></span>
+                                <button class="add-btn" 
+                                    data-title="{title}" 
+                                    data-price="{substring-after(price, '$')}">
+                                    add to cart
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </xsl:for-each>    
+            </xsl:for-each>    
 
-        
-    </body>
-</html>
+            
+        </body>
+    </html>
 </xsl:template>
 </xsl:stylesheet>
