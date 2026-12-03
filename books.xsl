@@ -168,7 +168,7 @@
                 </table>
             </nav>       
             
-            <div class="background1">
+            <div class="background1" style="background-image:none">
                 
                 <!-- style centers the glass-effect box with no top and bottom margin and 180px on each side -->
                 <div style="text-align: center;margin: 0px 180px;" class="caption">
@@ -176,7 +176,7 @@
 
                     <!-- starts the grid to display the books -->
                     <table class="books_display">
-                        looping through all the books where the attribute new is yes and keeping only the 1st, 5th, 9th and so on, on each row
+                        <!-- looping through all the books where the attribute new is yes and keeping only the 1st, 5th, 9th and so on, on each row -->
                         <xsl:for-each select="bookshop/book[@new='yes'][position() mod 4 = 1]">
                             <tr>
                                 <!-- INNER LOOP -->
@@ -207,7 +207,7 @@
                 <h1 id="books" class="genre_type">Discover our books</h1>
             </div>
                             
-            <div class="background2">
+            <div class="background3" style="background-image:none">
                 <div style="text-align: center;margin: 0px auto;" class="caption">
                     
                     <!-- ila's og idea -->
@@ -241,7 +241,7 @@
                 </div>
             </div>
 
-            <div class="background3">
+            <div class="background3" style="background-image:none">
                 <div style="text-align: center;margin: 0px auto;" class="caption">
                     <!-- Displaying books by genre -->
                     <h2 class="genre" id="fantasy">Fantasy</h2>
@@ -349,7 +349,7 @@
                 </div>
             </div>
 
-            <div class="background1" >
+            <div class="background1" style="background-image:none">
                 <div style="text-align: center;margin: 0px 180px;" class="caption">
                     <h2 class="genre" id="parenting">Parenting and Relationships</h2>
                     <table class="books_display">

@@ -79,24 +79,7 @@
             </div>
         </div>
 
-        <!-- TO PUT THIS IN STYLES.CSS LATER AS THIS IS CSS STYLING-->
-        <style>                 /* opens internal CSS block to style your HTML elements */
-            .merch-table {             /* targets the main <table> element */
-                width: 100%;    /* makes the table stretch across 100% of its container's width */
-                background-color: #e0c6ae;
-            }
-
-            .merch-table, .merch-table th, .merch-table td {             /* targets table, table headers and table data cells together */
-            border-collapse: collapse;  /* merges adjacent cell borders into a single line (only affects <table>) */
-            padding: 8px;               /* adds 8 pixels of inner space around content inside cells (doesn't apply to <table> itself) */
-            text-align: left;           /* aligns all text inside headers and cells to the left */
-            }
-
-            .merch-table tr {                   /* targets every table row */
-            border-bottom: 2px solid #ddd;    /* adds a 2-pixel thick, solid, light-gray horizontal line under each row */
-            }
-        </style>
-
+       
 
         <table class="merch-table">
             <tr>
@@ -106,7 +89,7 @@
 
                 <td>
                     <p>Classic white crewneck hoodie with pink lettering. 100 % cotton and machine-washable.  </p>
-                    <p>$34.99</p>
+                    <p class="merchandise-price">$34.99</p>
                 </td>
             </tr>
 
@@ -117,7 +100,7 @@
 
                 <td>
                     <p>Classic green crewneck hoodie with white lettering and flower designs. 100 % cotton and machine-washable. </p>
-                    <p>$29.99</p>
+                    <p class="merchandise-price">$29.99</p>
                 </td>
             </tr>
             
@@ -128,7 +111,7 @@
 
                 <td>
                     <p>Simple off-white tee for our book lovers. 100 % cotton and machine-washable. </p>
-                    <p>$19.99</p>
+                    <p class="merchandise-price">$19.99</p>
                 </td>
             </tr>
 
@@ -139,7 +122,7 @@
 
                 <td>
                     <p>Comfy beanies for cold and cozy weather. Available in 3 different models</p>
-                    <p>$14.99</p>
+                    <p class="merchandise-price">$14.99</p>
                 </td>
             </tr>
 
@@ -150,7 +133,7 @@
 
                 <td>
                     <p>Cute book keychains to accessorise your bags. Stainless steel rings</p>
-                    <p>$9.99</p>
+                    <p class="merchandise-price">$9.99</p>
                 </td>
             </tr>
 
@@ -161,7 +144,7 @@
 
                 <td>
                     <p>Aesthetic bookmarks for your books. Available in 3 different designs</p>
-                    <p>$5.99</p>
+                    <p class="merchandise-price">$5.99</p>
                 </td>
             </tr>
 
@@ -172,7 +155,7 @@
 
                 <td>
                     <p>Cute mug to romanticise your coffee and book time. Can hold boiling water.</p>
-                    <p>$7.99</p>
+                    <p class="merchandise-price">$7.99</p>
                 </td>
             </tr>
             <tr>
@@ -182,13 +165,13 @@
 
                 <td>
                     <p>Pretty tote bag for your books and essentials.</p>
-                    <p>$12.99</p>
+                    <p class="merchandise-price">$12.99</p>
                 </td>
             </tr>
         </table>
 
         <p align="center">
-            <a href="index.html">Return to Home</a>
+            <a href="index.html" class="merchandise-button">Return to Home</a>
         </p>
 
         <!-- FOOTER -->

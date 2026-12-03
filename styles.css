@@ -942,6 +942,96 @@ when the pointer is over them */
     color:#4A1925;
     background-color:#FFE4A8;
 }
+/*Styling the merchandise page*/
+
+
+.merch-table td {             /* targets table, table headers and table data cells together */
+    padding: 25px;               /* adds 25 pixels of inner space around content inside cells (doesn't apply to <table> itself) */
+    text-align: left;           /* aligns all text inside headers and cells to the left */
+    color:#4A1925;
+    background-color:#FFF8E7;
+    vertical-align:middle;
+}
+
+.merch-table tr {                   /* targets every table row */
+    outline: 3px double #997A44;
+    box-shadow: 0 3px 6px #997A44;
+
+}
+
+.merch-table{
+    border-collapse:separate;
+    border-spacing:0 22px; /*Adds vertical spacing between the product image*/
+    margin:26px auto;  /*Centres the merchandise table*/
+    background-color:transparent;
+    width:85%;
+}
+
+/*Style the image inside the table*/
+.merch-table img{
+    border:3px double #997A44;
+    border-radius:6px; /*It slightly rounds the edges*/
+    width:130px;
+    height:130px;
+    box-shadow:0 3px 8px #997A44;
+    object-fit:cover;
+}
+.merch-table img:hover{
+    transform:scale(1.05); /*When the mouse hovers over the image, it enlarges it 
+                           1.05-the image increases by 5%*/
+}
+/*Style the descriptions and prices*/
+.merch-table p{
+    color:#4A1925;
+    font-style:italic;
+    font-size:17px;
+    line-height:1.5;
+    letter-spacing:0.5px;
+    max-width:500px; /*Creates a compact width for the row*/
+    margin-bottom:9px;
+    font-weight:500; /*Controls the thickness of the text*/
+}
+.merch-table .merchandise-price{
+    border:3px double #997A44;
+    border-radius:5px;
+    background-color:#4A1925;
+    color:#FFE4A8;
+    font-size:15px;
+    font-weight:bold;
+    display:inline-block;
+    letter-spacing:1px;
+    padding:9px 18px;
+}
+.merch-table .merchandise-price:hover{
+    transform:scale(1.05);
+
+}
+
+/*Style the return button*/
+.merchandise-button{
+    border:3px double #997A44;
+    border-radius:5px;
+    background-color:#4A1925;
+    color:#FFE4A8;
+     padding:10px 20px;
+    text-decoration:none;
+    font-weight:bold;
+    display:inline-block;
+    letter-spacing:1px;
+}
+/*Adds an arrow to the return button*/
+.merchandise-button::before{
+    content:"↩";
+    font-size:16px;
+    margin-right:12px;
+
+}
+/*Adds a hover effect when clicking the button*/
+.merchandise-button:hover{
+    color:#4A1925;
+    background-color:#FFE4A8;
+}
+
 
 
 
