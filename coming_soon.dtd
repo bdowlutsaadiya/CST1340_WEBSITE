@@ -10,3 +10,5 @@
 <!ATTLIST upcoming_book 
     type (fiction | non-fiction) #REQUIRED
     section (new | not_new) #REQUIRED>
+
+    
