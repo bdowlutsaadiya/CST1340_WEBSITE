@@ -9,8 +9,8 @@
 
     <body>
 
-        <header class="header"> <!-- using "header" CSS class -->
-            <!-- header tag used here to hold the identity and top-level bar of bookshop-->
+       <header class="header"> <!-- using "header" CSS class -->
+        <!-- header tag used here to hold the identity and top-level bar of bookshop-->
 
                 <table width="100%"> <!-- takes whole page -->
                     <tr> <!-- first & only row in header table -->
@@ -20,16 +20,16 @@
                             <p>Your next chapter starts here.</p> <!-- tagline -->
                         </td>
 
-                        <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
+                    <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
 
-                        <td align="right" width="25%">
-                            <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
-                            &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
-                            <a href="cart.html">Cart</a> <!-- link to cart.html -->
-                        </td>
-                    </tr>
-                </table>
-            </header>
+                    <td align="right" width="25%">
+                        <a href="about_us.html">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
+                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
+                        <a href="cart.html">Cart</a> <!-- link to cart.html -->
+                    </td>
+                </tr>
+            </table>
+        </header>
 
 
         <!-- SAME NAVIGATION BAR AS ALL OTHER PAGES -->
@@ -69,63 +69,56 @@
             </table>
         </nav>
 
+        <div class="staff-intro">
+        <h1>Staff Picks</h1>
+        <p>Discover some of our booksellers' favourite reads.</p>
+        <p>Divyanshi | Anshi | Saadiya | Ila</p>
 
-        <h1 style="text-align: center;">Staff Picks</h1>
-        <p style="text-align: center;">Discover some of our booksellers' favourite reads.</p>
-        <p style="text-align: center;">Divyanshi | Anshi | Saadiya | Ila</p>
-
-
+        </div>
         <br>
 
-        
-        <!-- Only targets tables with class="spaced-table"  TO MOVE THIS TO CSS FILE AND USE HREF TO REFER TO IT-->
-        <style> 
-            .spaced-table {                 /* class is called spaced-table */            
-                border-collapse: separate;  /* keeps table cell borders separate instead of merging them (required for spacing to work) */
-                border-spacing: 0 15px;     /* no horizontal gap b/w columns and 15px vertical gap between rows */
-            }
-        </style>
 
 
         <table width="100%" class="spaced-table">
             <tr align="center">
 
-                <td width="33%">
+                <td width="50%">
                     <h2>Divyanshi</h2>
                     <p>Divyanshi loves dark, twisty trhrillers that keep her up way past midnight. She's drawn to morally grey characters and stories you're never really sure who to root for.</p>
                     <p>"Revenge, art and obsession in one book. I couldn't put it down and i still don't know if I liked Morello or feared her."</p>
                     <img src="images/my_violent_muse.jpg" width="150" height="200">
-                    <p>My Violent Muse</p>
+                    <p class="book-title">My Violent Muse</p>
                     <p>A struggling artist is pulled into a yearly ritual of revenge killings.</p>
                 </td>
 
-                <td width="33%">
+                <td width="50%">
                     <h2>Anshi</h2>
                     <p>Anshi is a fantasy fan who loves big worlds, slow-burn romance and enemies who turn into something more.</p>
                     <p>"A war, a masked soldier and a commander who refuses to break. It's dark, intense and impossible to stop reading."</p>
                     <img src="images/under_the_iron_sky.jpg" width="150" height="200">
-                    <p>Under The Iron Sky</p>
+                    <p class="book-title">Under The Iron Sky</p>
                     <p>A captured war commander falls for the enemy soldier holding her.</p>
                 </td>
 
-                <td width="33%">
-                    <h2>Saadiya</h2>
-                    <p> Saadiya is a romantic at heart. She loves love stories with a twist, especially ones where love has to fight against impossible odds.</p>
-                    <p>"A time traveller who keeps rewriting history just to save the person he loves. Swoony, heartbreaking and totally unforgettable."</p>
-                    <img src="images/as_we_fall_through_time.jpg" width="150" height="200">
-                    <p>As We Fall Through Time</p>
-                    <p>Time travelers try to save loved ones as history breaks apart.</p>
-                </td>
 
             </tr>
 
             <tr align="center">
-                <td width="33%">
+                <td width="50%">
+                    <h2>Saadiya</h2>
+                    <p> Saadiya is a romantic at heart. She loves love stories with a twist, especially ones where love has to fight against impossible odds.</p>
+                    <p>"A time traveller who keeps rewriting history just to save the person he loves. Swoony, heartbreaking and totally unforgettable."</p>
+                    <img src="images/as_we_fall_through_time.jpg" width="150" height="200">
+                    <p class="book-title">As We Fall Through Time</p>
+                    <p>Time travelers try to save loved ones as history breaks apart.</p>
+                </td>
+
+                <td width="50%">
                     <h2>Ila</h2>
                     <p> Ila loves stories about the small moments that quietly change everything, and the "what ifs" we can't stop thinking about.</p>
                     <p>"One choice after a concert, and a whole life goes a different way. Funny, warm and a little bittersweet, it made me think about the moments I's replay."</p>
                     <img src="images/the_night_we_met.jpg" width="150" height="200">
-                    <p>The Night We Met</p>
+                    <p class="book-title">The Night We Met</p>
                     <p>A woman slowly falls for her boyfriend's best friend, who hides his feelings to protect their friendship.</p>
                 </td>
 
