@@ -24,7 +24,7 @@
 
                 <!-- links with class link inside an element with class books_display becomes white, bold, 20px with no underline -->
                 .books_display .link{
-                    font-size: 20px;
+                    font-size: 24px;
                     font-weight: bold;
                     text-decoration:none;
                     
@@ -34,7 +34,7 @@
                     letter-spacing:1px;
                 }
                 .books_display p{
-                    font-size: 15px;
+                    font-size: 24px;
                     color:#A67C32;
                     font-style:italic;
                     text-shadow:none;
