@@ -16,6 +16,19 @@
                 text-decoration:none;
             }
 
+            .books_display .link{
+                color:#A67C32;
+                font-style:italic;
+                text-shadow:none;
+                letter-spacing:1px;
+            }
+            .books_display p{
+                font-size: 15px;
+                color:#A67C32;
+                font-style:italic;
+                text-shadow:none;
+                letter-spacing:1px;
+            }
             .genre-section a:hover{
                 box-shadow:10px 5px 18px 0 rgba(255,255,255,0.877);
             }
@@ -204,7 +217,7 @@
                 </table>
             </div>
             <div >
-                <h1 style="background-color: #4A1925; color:white;" id="newsection" class="genre_type">New Section Unlocked: Manga!</h1>
+                <h1 style="background-color: #4A1925; color:white; margin-top: 30px;" id="newsection" class="genre_type">New Section Unlocked: Manga!</h1>
             </div>
         </div>
 
@@ -234,9 +247,7 @@
                     </xsl:for-each>
                 </table>
             </div>
-            
-        </div>
-        <footer class="footer"> <!-- footer element styled with the "footer" class -->
+            <footer class="footer" style="margin-top: 30px;"> <!-- footer element styled with the "footer" class -->
             <p class="Thank-you">Thank you for visiting DASI Bookshop!</p>
 
             <table width="100%">
@@ -277,6 +288,8 @@
                 <xsl:text>©</xsl:text> 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
             </p>
         </footer>
+        </div>
+        
 
     <xsl:for-each select="comingsoon/upcoming_book">
         <div class="popup" id="{generate-id()}">
