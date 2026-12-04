@@ -4,19 +4,20 @@
     <head>
         <meta charset="utf-8">
         <title>DASI - Events</title>
-        <link rel="stylesheet" type="text/css" href="styles.css">
-        <style>
+        <link rel="stylesheet" type="text/css" href="styles.css"> <!-- links an external CSS file to the HTML document -->
+        
+        <!-- internal css -->
+        <style>  /* styles all img elements in this html document */
             img{
-            width:160px;
-            max-width: 160px;
-            height:auto;}
+            width:160px;      /* sets the width of every image to 160 pixels */
+            max-width: 160px; /* sets the maximum allowed width */
+            height:auto;}     /* prevents the images from looking stretched or distorted */
         </style>
     </head>
 
     <body>
 
-        <header class="header"> <!-- using "header" CSS class --> <!-- SAME HEADER MAINTAINED THROUGHOUT -->
-            
+        <header class="header">  <!-- using "header" CSS class --> <!-- SAME HEADER MAINTAINED THROUGHOUT -->
             <table width="100%"> <!-- takes whole page -->
                 <tr>             <!-- first & only row in header table -->
                     <td width="25%"></td>
@@ -25,19 +26,18 @@
                         <p>Your next chapter starts here.</p> <!-- tagline -->
                     </td>
 
-                    <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
 
                     <td align="right" width="25%">
                         <a href="about_us.html">About Us</a> 
-                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
+                        &nbsp;&nbsp;&nbsp;           <!-- adding space between links -->
                         <a href="cart.html">Cart</a> <!-- link to cart.html -->
                     </td>
                 </tr>
             </table>
         </header>
 
-        <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar --> <!-- SAME NAVIGATION BAR AS ALL OTHER PAGES -->
-            <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
+        <nav class="navigation">  <!-- SAME NAVIGATION BAR AS ALL OTHER PAGES -->
+        <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
 
             <table width="100%">
                 <tr> <!-- 1 row with all navigations -->
@@ -72,9 +72,9 @@
             </table>
         </nav>
 
-        <div class="background1"> <!-- banner container styled with "background1" class -->
+        <div class="background1"> <!-- container styled with "background1" class -->
 
-            <div class="caption"> <!-- inner wrapper positioning text over the banner background -->
+            <div class="caption"> <!-- inner wrapper positioning text over the background -->
                 <h1>Events at DASI</h1>
 
                 <p>
@@ -85,13 +85,12 @@
         </div>
 
     
-        <!-- TO USE TABLE STYLING (using css) maybe consult styles from w3schools + add horizontal separator-->
-        <table class="events-table"> <!-- TO MAKE TABLE PRETTIER AFTER - add spacing... -->
+        <table class="events-table">
 
             <tr>                                    <!-- ROW 1 -->
                 <td width="20%" class="events-date">
                     TUESDAY 15 DEC
-                    <br>
+                    <br>                <!-- inserts a line break, forcing any text or content after it to start on a new line-->
                     7:00 PM - 8:30 PM
                     <br>
                     <img src="images/the_book_of_the_dead.jpg" >
@@ -186,18 +185,13 @@
             </tr>
         </table>
 
-        <br>
-        <br>
-
+       <br>
 
         <p align="center">
-            <a href="index.html" class="event-button">Return to Home</a>  <!-- MAKE THIS INTO A PRETTY BUTTON USING CSS -->
+            <a href="index.html" class="event-button">Return to Home</a>
         </p>
 
-
         <br>
-        <br>
-
 
         <!-- FOOTER, same as main page -->
         <footer class="footer"> <!-- footer element styled with the "footer" class -->
