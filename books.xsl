@@ -24,12 +24,22 @@
 
                 <!-- links with class link inside an element with class books_display becomes white, bold, 20px with no underline -->
                 .books_display .link{
-                    color: white;
                     font-size: 20px;
                     font-weight: bold;
                     text-decoration:none;
+                    
+                    color:#A67C32;
+                    font-style:italic;
+                    text-shadow:none;
+                    letter-spacing:1px;
                 }
-
+                .books_display p{
+                    font-size: 15px;
+                    color:#A67C32;
+                    font-style:italic;
+                    text-shadow:none;
+                    letter-spacing:1px;
+                }
                 
                 <!-- to align the books eventho the titles take up 2 lines -->
                 .link{
@@ -107,7 +117,7 @@
                         <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
 
                         <td align="right" width="25%">
-                            <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
+                            <a href="about_us.html">About Us</a> 
                             &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
                             <a href="cart.html">Cart</a> <!-- link to cart.html -->
                         </td>
@@ -168,7 +178,7 @@
                 </table>
             </nav>       
             
-            <div class="background1" style="background-image:none">
+            <div class="background3" style="background-image:none">
                 
                 <!-- style centers the glass-effect box with no top and bottom margin and 180px on each side -->
                 <div style="text-align: center;margin: 0px 180px;" class="caption">
@@ -194,7 +204,7 @@
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <xsl:value-of select="price"/><br/>
+                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -204,7 +214,7 @@
             </div>
 
             <div >
-                <h1 id="books" class="genre_type">Discover our books</h1>
+                <h1 id="books" class="genre_type" style="margin-top: 30px;">Discover our books</h1>
             </div>
                             
             <div class="background3" style="background-image:none">
@@ -228,7 +238,7 @@
                                         </div>
                                         
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <xsl:value-of select="price"/><br/>
+                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -237,7 +247,7 @@
                 </div>
 
                 <div>
-                    <h1 class="genre_type">Fiction</h1>
+                    <h1 class="genre_type" style="margin-top: 30px;">Fiction</h1>
                 </div>
             </div>
 
@@ -262,7 +272,7 @@
                                         </div>
                                         
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <xsl:value-of select="price"/><br/>
+                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -287,7 +297,7 @@
                                         </div>
                                         
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <xsl:value-of select="price"/><br/>
+                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -313,7 +323,7 @@
                                         </div>
                                     
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <xsl:value-of select="price"/><br/>
+                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -337,7 +347,7 @@
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <xsl:value-of select="price"/><br/>
+                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -345,12 +355,12 @@
                     </table>
                 </div>
                 <div>
-                    <h1 class="genre_type">Non Fiction</h1>
+                    <h1 class="genre_type" style="margin-top: 30px;">Non Fiction</h1>
                 </div>
             </div>
 
-            <div class="background1" style="background-image:none">
-                <div style="text-align: center;margin: 0px 180px;" class="caption">
+            <div class="background3" style="background-image:none">
+                <div style="text-align: center;margin: 0px auto;" class="caption">
                     <h2 class="genre" id="parenting">Parenting and Relationships</h2>
                     <table class="books_display">
                         <xsl:for-each select="bookshop/book[genre='Parenting and Relationships'][position() mod 4 = 1]">
@@ -367,7 +377,7 @@
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <xsl:value-of select="price"/><br/>
+                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -390,7 +400,7 @@
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <xsl:value-of select="price"/><br/>
+                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -414,7 +424,7 @@
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <xsl:value-of select="price"/><br/>
+                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -438,7 +448,7 @@
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <xsl:value-of select="price"/><br/>
+                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -447,7 +457,7 @@
                 </div>
 
 
-                <footer class="footer"> <!-- footer element styled with the "footer" class -->
+                <footer class="footer" style="margin-top: 30px;"> <!-- footer element styled with the "footer" class -->
                     <p class="Thank-you">Thank you for visiting DASI Bookshop!</p>
 
                     <table width="100%">

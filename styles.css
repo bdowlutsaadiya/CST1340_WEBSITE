@@ -204,6 +204,46 @@ padding-top:40px
     line-height:1.7; /* Increase spacing between text*/
     margin:15px auto; /* It centres the box horizontally and add vertical space*/
 }
+
+/*Styling the why choose DASI Bookshop list*/
+.about-list{
+    color:#4A1925;
+    font-style:italic;
+    padding:18px 30px 18px 30px; /*Creates 18 pixels of space on top, 30 pixels of space on the right,18px on botton and 30px on left*/ 
+    width:fit-content; /*Makes the list the same as the contents*/
+    margin:20px auto; /*It centres the list*/
+    text-align:left;
+    line-height:1.6; /*Creates space between the items*/
+    border:3px solid #4A1925;
+    border-radius:5px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+    background-color:#FFE4A8;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15); /*Adds black shadow to give depth tp the box*/
+
+}
+/*.about-list targets the list using this class, li-targets the individual items inside the list,
+::marker-targets the bullet points of each item in the list*/
+.about-list li::marker{ 
+    content:"➣ ";
+    color:#4A1925;
+    font-size:normal; /*Controls the sizing of the arrow*/   
+}
+/*Adds spaces between each individual list and their texts*/
+/*This indicates each individuals item in the list*/
+.about-list li{
+    margin-bottom:4px; /*It adds space between each items*/
+    padding-left:6px; /*It adds spaces between the arrows and the texts*/
+}
+/*Styling the heading, h3 because it is a subheading in the about us section*/
+.about-section h3{
+    font-size:20px;
+    color:#4A1925;
+    font-weight:bold;
+    margin-top:26px; /*It separates it from the above paragraphs*/
+    letter-spacing:1px;
+    text-transform:capitalize; /*Capitalising the subheader*/
+}
+
 .latest-books{
     background-color:#4A1925;
     color:#F5E6CC;

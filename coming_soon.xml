@@ -4,7 +4,10 @@
 <comingsoon>
     <upcoming_book type="fiction" section="not_new" >
         <title>Once Upon a Broken Heart</title>
-        <author>Stephanie Garber</author>
+        <author>
+            <first_name>Stephanie</first_name>
+            <last_name>Garber</last_name>
+        </author>
         <genre>Fantasy</genre>
         <description>Magical bargains, enchanted objects and a dark fairytale atmosphere, 
             come discover the secrets and curses of the Magnificent North</description>
@@ -13,7 +16,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>The Lord of the Rings</title>
-        <author>J.R.R. Tolkien</author>
+        <author>
+            <first_name>J.R.R.</first_name>
+            <last_name>Tolkien</last_name>
+        </author>
         <genre>Fantasy</genre>
         <description>This epic sequel to The Hobbit follows Frodo Baggins on a perilous 
             mission to destroy the One Ring.</description>
@@ -22,7 +28,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>The Hobbit</title>
-        <author>J.R.R. Tolkien</author>
+        <author>
+            <first_name>J.R.R.</first_name>
+            <last_name>Tolkien</last_name>
+        </author>
         <genre>Fantasy</genre>
         <description>A comfort-loving hobbit named Bilbo Baggins 
             is swept into a dangerous quest by a wizard and a company of dwarves.</description>
@@ -31,7 +40,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>Harry Potter and the Philosopher's Stone</title>
-        <author>J.K. Rowling</author>
+        <author>
+            <first_name>J.K.</first_name>
+            <last_name>Rowling</last_name>
+        </author>
         <genre>Fantasy</genre>
         <description>An orphaned eleven-year-old boy discovers that he is actually a famous wizard. 
             He leaves his abusive relatives to attend Hogwarts School of Witchcraft and Wizardry, 
@@ -41,7 +53,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>The Chronicles of Narnia</title>
-        <author>C.S. Lewis</author>
+        <author>
+            <first_name>C.S.</first_name>
+            <last_name>Lewis</last_name>
+        </author>
         <genre>Fantasy</genre>
         <description>This series begins when four siblings step through a magical wardrobe 
             into the frozen land of Narnia. Alongside the noble lion Aslan,
@@ -52,7 +67,10 @@
 
     <upcoming_book type="fiction" section="not_new">
         <title>The Love Hypothesis</title>
-        <author>Ali Hazelwood</author>
+        <author>
+            <first_name>Ali</first_name>
+            <last_name>Hazelwood</last_name>
+        </author>
         <genre>Romance</genre>
         <description>A third-year Ph.D. candidate resorts to fake-dating a notoriously moody biology professor 
             to convince her best friend that she is in a happy relationship.</description>
@@ -61,7 +79,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>A Court of Thorns and Roses</title>
-        <author>Sarah J. Maas</author>
+        <author>
+            <first_name>Sarah J.</first_name>
+            <last_name>Maas</last_name>
+        </author>
         <genre>Romance</genre>
         <description>A young human huntress kills a wolf in the woods and is dragged into a dangerous,
              magical faerie realm as punishment. </description>
@@ -70,7 +91,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>Things We Never Got Over</title>
-        <author>Lucy Score</author>
+        <author>
+            <first_name>Lucy</first_name>
+            <last_name>Score</last_name>
+        </author>
         <genre>Romance</genre>
         <description>A runaway bride flees her life and arrives in a 
             rough-around-the-edges small town to rescue her estranged twin sister.</description>
@@ -79,7 +103,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>Twisted Love</title>
-        <author>Ana Huang</author>
+        <author>
+            <first_name>Ana</first_name>
+            <last_name>Huang</last_name>
+        </author>
         <genre>Romance</genre>
         <description>A college student with a traumatic past finds herself under the protection 
             of her overprotective brother's best friend.</description>
@@ -88,7 +115,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>It Ends with Us</title>
-        <author>Colleen Hoover</author>
+        <author>
+            <first_name>Colleen</first_name>
+            <last_name>Hoover</last_name>
+        </author>
         <genre>Romance</genre>
         <description>A hardworking boutique owner builds a life in Boston and falls for a brilliant, ambitious neurosurgeon. 
             As his hidden abusive tendencies mirror her own painful childhood memories, 
@@ -105,7 +135,10 @@
 
     <upcoming_book type="fiction" section="not_new">
         <title>The Girl with the Dragon Tattoo</title>
-        <author>Stieg Larsson</author>
+        <author>
+            <first_name>Stieg</first_name>
+            <last_name>Larsson</last_name>
+        </author>
         <genre>Thriller</genre>
         <description>A disgraced journalist and a brilliant hacker investigate a decades-old family disappearance.</description>
         <releaseDate>12 January 2027</releaseDate>
@@ -113,7 +146,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>A Good Girl's Guide to Murder</title>
-        <author>Holly Jackson</author>
+        <author>
+            <first_name>Holly</first_name>
+            <last_name>Jackson</last_name>
+        </author>
         <genre>Thriller</genre>
         <description>A high school senior reopens a closed local murder case for her capstone project.</description>
         <releaseDate>1 January 2027</releaseDate>
@@ -121,7 +157,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>The Hunger Games Trilogy</title>
-        <author>Suzanne Collins</author>
+        <author>
+            <first_name>Suzanne</first_name>
+            <last_name>Collins</last_name>
+        </author>
         <genre>Thriller</genre>
         <description>In a brutal future where twenty-four teens are forced into a televised fight to the death,
             sixteen year old Katniss Everdeen volunteers to save her sister and must outsmart a ruthless government
@@ -132,7 +171,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>Dark Matter</title>
-        <author>Blake Crouch</author>
+        <author>
+            <first_name>Blake</first_name>
+            <last_name>Crouch</last_name>
+        </author>
         <genre>Thriller</genre>
         <description>A physicist is abducted and wakes up in an alternate version of his life.</description>
         <releaseDate>20 February 2027</releaseDate>
@@ -140,7 +182,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
         <title>Escape Room</title>
-        <author>Maren Stoffels</author>
+        <author>
+            <first_name>Maren</first_name>
+            <last_name>Stoffels</last_name>
+        </author>
         <genre>Thriller</genre>
         <description>Four teenagers sign up for a fun Friday night escape room challenge, 
             only to discover the Games Master has locked the doors with no intention of ever letting them out.
@@ -152,7 +197,10 @@
     <!-- New section -->
     <upcoming_book type="fiction" section="new">
         <title>One Piece (Vol 1-10)</title>
-        <author>Eiichiro Oda</author>
+        <author>
+            <first_name>Eiichiro</first_name>
+            <last_name>Oda</last_name>
+        </author>
         <genre>Action</genre>
         <description>Join Monkey D. Luffy and his crew, the Straw Hat Pirates, in search of the legendary One Piece.</description>
         <releaseDate>15 January 2027</releaseDate>
@@ -160,7 +208,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
         <title>Fullmetal Alchemist (Vol 1-10)</title>
-        <author>Hiromu Arakawa</author>
+        <author>
+            <first_name>Hiromu</first_name>
+            <last_name>Arakawa</last_name>
+        </author>
         <genre>Action</genre>
         <description>Two alchemist brothers seek the Philosopher's Stone to restore their bodies.</description>
         <releaseDate>15 January 2027</releaseDate>
@@ -168,7 +219,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
         <title>Attack on Titan (Vol 1-10)</title>
-        <author>Hajime Isayama</author>
+        <author>
+            <first_name>Hajime</first_name>
+            <last_name>Isayama</last_name>
+        </author>
         <genre>Action</genre>
         <description>Humanity fights for survival behind giant walls against man-eating Titans</description>
         <releaseDate>15 January 2027</releaseDate>
@@ -176,7 +230,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
         <title>Jujutsu Kaisen (Vol 1-10)</title>
-        <author>Gege Akutami</author>
+        <author>
+            <first_name>Gege</first_name>
+            <last_name>Akutami</last_name>
+        </author>
         <genre>Action</genre>
         <description>Sorcerers battle cursed spirits born from negative human emotions.</description>
         <releaseDate>15 January 2027</releaseDate>
@@ -184,7 +241,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
         <title>Chainsaw Man (Vol 1-10)</title>
-        <author>Tatsuki Fujimoto</author>
+        <author>
+            <first_name>Tatsuki</first_name>
+            <last_name>Fujimoto</last_name>
+        </author>
         <genre>Action</genre>
         <description>A down on his luck young man merges with a chainsaw devil and hunts monsters.</description>
         <releaseDate>15 January 2027</releaseDate>
@@ -192,7 +252,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
         <title>SpyxFamily (Vol 1-10)</title>
-        <author>Tatsuya Endo</author>
+        <author>
+            <first_name>Tatsuya</first_name>
+            <last_name>Endo</last_name>
+        </author>
         <genre>Action</genre>
         <description>A spy, an assassin and a telepathic child form a fake family for a secret mission.</description>
         <releaseDate>15 January 2027</releaseDate>
@@ -200,7 +263,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
         <title>Demon Slayer: Kimetsu no Yaiba (Vol 1-10)</title>
-        <author>Koyoharu Gotouge</author>
+        <author>
+            <first_name>Koyoharu</first_name>
+            <last_name>Gotouge</last_name>
+        </author>
         <genre>Action</genre>
         <description>Tanjiro Kamado joins the Demon Slayer Corps to find a cure for his sister who turned into a demon</description>
         <releaseDate>15 January 2027</releaseDate>
@@ -208,7 +274,10 @@
     </upcoming_book>
     <upcoming_book type="fiction" section="new">
         <title>Gurren Lagann (Vol 1-10)</title>
-        <author>Kotaro Mori</author>
+        <author>
+            <first_name>Kotaro</first_name>
+            <last_name>Mori</last_name>
+        </author>
         <genre>Action</genre>
         <description>Two underground brothers break the surface in a giant drill-powered robot to
              liberate humanity from oppressive beastmen and cosmic threats.</description>

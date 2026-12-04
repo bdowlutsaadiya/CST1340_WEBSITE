@@ -4,18 +4,29 @@
     <head>
         <!-- contains metadata, stylesheet links, and the page title (not shown directly on the page). -->
         <meta charset="utf-8">
-        <!--allows display of different characters including emogies-->
+
+        <!-- allows display of different characters including emogies -->
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <!--makes page fit phone screens-->
+
+        <!-- makes page fit phone screens-->
         <meta name="title" content="Coursework">
-        <!--name of the title to be changed when the name has been decided. This title is for the page's name for search engines-->
+
+        <!-- name of the title to be changed when the name has been decided. This title is for the page's name for search engines -->
         <meta name="keywords" content="Books">
-        <!--The words or set of words that will help the search engine find the website.-->
+
+        <!-- the words or set of words that will help the search engine find the website -->
         <meta name="description" content="description">
-        <!--the description will appear under the name when searched.-->
+
+        <!-- the description will appear under the name when searched -->
         <meta name="google" content="notranslate">
-        <!--prevents google from translating the page-->
+
+        <!-- prevents google from translating the page -->
         <link rel="stylesheet" type="text/css" href="styles.css">
+
+        <!-- loads an external javascript file and tells browser to wait until the HTML document finishes parsing before running it -->
+        <!-- script: creates an HTML script element that holds or loads javascript -->
+        <!-- src (source) tells the browser the file path/URL of an external resource to fetch and embed directly into the webpage -->
+        <!-- defer: specifies that the script is downloaded in parallel to parsing the page, and executed after the page has finished parsing -->
         <script src="cart.js" defer></script>
 
         <title>DASI BOOKSHOP</title>
@@ -23,7 +34,7 @@
 
     
     <body> <!-- contains the visible page content -->
-        <header class="header"> <!-- using "header" CSS class -->
+        <header class="header"> <!-- using "header" CSS class from styles.css -->
         <!-- header tag used here to hold the identity and top-level bar of bookshop-->
 
             <table width="100%"> <!-- takes whole page -->
@@ -34,11 +45,9 @@
                         <p>Your next chapter starts here.</p> <!-- tagline -->
                     </td>
 
-                    <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
-
                     <td align="right" width="25%">
-                        <a href="#about">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
-                        &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
+                        <a href="about_us.html">About Us</a> <!-- a: defines a hyperlink, href: indicates destination (about_us.html) -->
+                        &nbsp;&nbsp;&nbsp;  <!-- non-breaking space: adding space between links/prevents linebreaks so browser doesn't change lines -->
                         <a href="cart.html">Cart</a> <!-- link to cart.html -->
                     </td>
                 </tr>
@@ -46,14 +55,13 @@
         </header>
 
 
-        <!-- NAVIGATION BAR TO BE MADE PRETTY AFTER WITH CSS.. -->
-        <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
+        <nav class="navigation"> <!-- styled with the "navigation" CSS class --> <!-- defines a set of navigation links --> 
         <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
 
             <table width="100%">
                 <tr> <!-- 1 row with all navigations -->
                     <td align="center">
-                        <a href="index.html">Home</a>
+                        <a href="index.html">Home</a> <!-- a: anchor, href: hypertext reference-->
                     </td>
 
                     <td align="center">
@@ -64,9 +72,9 @@
                         <a href="books.xml">Books</a>
                     </td>
 
-                    <td align="center">
-                        <a href="#newsletter">Newsletter</a>
-                    </td>
+                    <td align="center">                      <!-- tells browser where to jump / id="newsletter" for #newsletter links -->
+                        <a href="#newsletter">Newsletter</a> <!-- anchor link that jumps directly to the element with id="newsletter" -->
+                    </td>                                    <!-- without #, browser assumes you are trying to open a completely separate file or webpage -->
 
                     <td align="center">
                         <a href="events.html">Events</a>
@@ -84,21 +92,17 @@
         </nav>
 
 
-        <!-- MAIN BANNER -->
-        <!-- A banner container is an outer HTML element that wraps a prominent, full-width or featured visual strip on a page
-        typically holding a background image, color block, or visual theme—along with inner text like a heading, short message, or call-to-action link.-->
-
-        <!-- <div> stands for division, (is a banner container- more like just a container and "banner" would be the class name that someone chooses)
+        <!-- div: division// section in an HTML document
         used to group elements together so you can style them as a single unit, position them on the page, or attach a class/ID to them
         lets you draw a boundary around a group of tags (like a heading + paragraph + button) so they act as one block 
         so when changes are made, they don't affect the whole page -->
         
-        <div class="background1"> <!-- banner container styled with "background1" class -->
+        <div class="background1"> <!-- container styled with "background1" class -->
 
-            <div class="caption"> <!-- inner wrapper positioning text over the banner background. -->
+            <div class="caption"> <!-- inner wrapper positioning text over the background -->
                 <h1>Welcome to DASI!</h1>
 
-                <p>
+                <p> <!-- paragraph -->
                     Discover new stories, revisit old favourites
                     and find your next great read.
                 </p>
@@ -115,8 +119,8 @@
         </table> <!-- closing 'table' picture -->
 
 
-        <!-- ABOUT US SECTION , maybe add more like a cute little story -->
-        <div class="about-section" id="about"> <!-- id="about" for #about links // so knows where to jump // id used only once in a page -->
+        <!-- INTRODUCTION SECTION -->
+        <div class="about-section">
             <h2>A Bookshop for Every Reader</h2>
 
             <p>
@@ -129,6 +133,16 @@
                 Explore our collection, discover recommendations from
                 our team and join us for events celebrating the joy of reading.
             </p>
+
+            <h3>Why choose DASI Bookshop?</h3>
+
+            <ul class="about-list"> <!-- unordered list styled with about-list css class -->
+                <li>Inspiring bookish gatherings</li>
+                <li>Wonderful reads at affordable prices</li>
+                <li>Timeless stories and new discoveries</li>
+                <li>Exclusive literary merchandise</li>
+                <li>A cosy haven for passionate readers</li>
+            </ul>
         </div>
 
 
@@ -144,7 +158,7 @@
         </div>
 
 
-        <div class="background3"> <!-- 3rd background banner styled by "background3" -->
+        <div class="background3"> <!-- 3rd background picture//styled by "background3" -->
 
             <div class="caption"> <!-- caption container inside genre banner -->
                 <h2>Explore Our Collection</h2>
@@ -158,12 +172,12 @@
         </div>
 
 
-        <!-- BOOK GENRES--- REMOVE LINKS AND USE CSS TO MAKE PRETTY AS THEY ARE -->
+        <!-- BOOK GENRES -->
         <div class="genre-section"> <!-- container for genre links -->
             <p>Start Browsing Your Favourite Stories</p>
 
             <table width="100%">
-                <tr>
+                <tr> <!-- row 1 for genres -->
                     <td align="center">
                         Romance
                     </td>
@@ -181,7 +195,7 @@
                     </td>
                 </tr>
 
-                <tr>
+                <tr> <!-- row 2 for genres -->
                     <td align="center">
                         History
                     </td>
@@ -210,15 +224,14 @@
                 Discover some of our team's favourite books and recommendations.
             </p>
 
-            <!--a is the anchor, href is hypertext reference-->
-            <!-- a opens the link and href="about us" is where the link goes-->
+            <!-- a opens the link and href="staffpicks.html" is where the link goes -->
             <a href="staffpicks.html">Explore Staff Picks</a>
         </div>
 
 
-        <div class="background2"> <!-- 2nd background banner styled by "background2" -->
+        <div class="background2"> <!-- 2nd background type // styled by "background2" -->
 
-            <div class="caption"> <!-- caption wrapper inside background. -->
+            <div class="caption"> <!-- caption wrapper inside background -->
                 <h2>More to Discover at DASI</h2>
 
                 <p>
@@ -230,11 +243,11 @@
         </div>
 
 
-        <div class="merch-events"> <!-- container holding a two columns for merchandise and events -->
-            <table class="merch-events-table" width="100%">
+        <div class="merch-events"> <!-- big container holding two columns for merchandise and events -->
+            <table class="merch-events-table" width="100%"> <!-- nested table for merchandise and events, styled with css class -->
 
-                <tr>
-                    <td class="merchandise" width="50%" align="center">
+                <tr> <!-- 1 row containing all info for merch & events -->
+                    <td class="merchandise" width="50%" align="center"> <!-- left cell, centered for merchandise, styled with css class -->
                         <h2>Bookshop Merchandise</h2>
 
                         <img src="images/hoodie1.jpeg" width="100" height="100">    <!-- 1st merchandise image -->
@@ -252,7 +265,7 @@
                     </td>
 
 
-                    <td class="upcoming-events" width="50%" align="center"> <!-- right column, centered for upcoming events -->
+                    <td class="upcoming-events" width="50%" align="center"> <!-- right cell, centered for events, styled with css class -->
                         <h2>Upcoming Events</h2>
 
                         <p>
@@ -261,11 +274,6 @@
                         </p>
 
                         <table class="upcoming-events-table" width="90%"> <!-- nested table listing event types -->
-                            <tr>
-                                <th>Discover</th>
-                                <th>Activities</th>
-                            </tr>
-
                             <tr>
                                 <td>TUESDAY 15 DEC</td>
                                 <td>BOOK CLUB MEETING : THE BOOK OF THE DEAD</td>
@@ -280,7 +288,6 @@
                                 <td>MONDAY 28 DEC</td>
                                 <td>SPECULATIONS & THEORIES</td>
                             </tr>
-
                         </table>
 
                         <p>
@@ -297,9 +304,9 @@
 
 
         <!-- NEWSLETTER SECTION -->
-        <div class="newsletter-section" id="newsletter"> <!-- container promoting email subscriptions -->
+        <div class="newsletter-section" id="newsletter"> <!-- container enabling newsletter section to be aligned in the middle (+ added padding) -->
 
-            <div class="newsletter-form">
+            <div class="newsletter-form"> <!-- styles the actual newsletter section with font/colours -->
                 <h1>Subscribe to our Newsletter</h1>
                 <p>Stay in the loop with everything happening at DASI Bookshop!</p>
                 <p>
@@ -307,18 +314,25 @@
                     and special offers delivered straight to your inbox.
                 </p>
 
-                <!-- the check email part checks the @gmail or @yahoo email-->
-                <form> <!-- creates the email subscription form -->
-                    <p>
-                        <label for="email">Enter your email address:</label> <!-- tells the visitor what to enter --> 
+
+                <form>  <!-- creates the email subscription form, allows users to enter and submit information -->
+                    <p> <!-- label tells the user what information they are expected to enter (here: email ) -->
+                        <!-- for="email" attribute connects label to the input field with matching id="email" -->
+                        <label for="email">Enter your email address:</label>  
                     </p>
 
-                    <p> <!-- creates an email input field -->
-                        <!-- type="email" allows browser to perform basic email-format validation when user submits the form -->
-                        <!-- placeholder displays example guidance inside the empty field -->
-                        <input type="email" id="email" name="email" placeholder="Enter your email" class="email-box"> </p>
+                    <p> <!-- input: creates an input field -->
+                        <!-- type="email": allows browser to perform basic email-format validation when user submits the form -->
+                        <!-- id: gives the input field a unique identifier, connects it to the label above -->
+                        <!-- name="email": gives the input a name so its value can be identified by browser when the form data is submitted -->
+                        <!-- placeholder: displays example guidance inside the empty field -->
+                        <!-- required: prevents empty submissions -->
+                        <input type="email" id="email" name="email" placeholder="email" class="email-box" required>
+                    </p>
 
                     <p>
+                        <!-- type="submit" creates a button that submits the form when clicked -->
+                        <!-- value="Subscribe" specifies the text displayed on the button -->
                         <input type="submit" value="Subscribe" class="subscribe-button"> <!-- creates the subscribe button -->
                     </p>
                 </form>
@@ -326,7 +340,7 @@
         </div>
 
 
-        <div class="background1 visit-us"> <!-- reuses background1 class for opening hours banner -->
+        <div class="background1 visit-us"> <!-- reuses background1 class for opening hours -->
             <div class="caption">
                 <h2>Come Visit Us!</h2>
                 <p>Stop by, browse our shelves and find your next read.</p>

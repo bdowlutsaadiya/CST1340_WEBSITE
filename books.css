@@ -29,8 +29,8 @@ and the position will be relative to this class*/
     /* makes it invisible */
     opacity:0;
 
-    background:#E8DCC8;
-    color:rgb(12, 12, 12);
+    background:#441717;
+    color:rgb(255, 255, 255);
     padding:8px 30px;
 
     text-decoration:none;
@@ -103,7 +103,7 @@ img{
 
 
 /* Banner for genre */
-.genre{
+/* .genre{
     background-color:#292420c1;
     color:white;
     padding:10px 10px;
@@ -112,7 +112,7 @@ img{
     width:50%;
     font-family: Courier New,Brush Script MT;
     
-}
+} */
 
 /* Banner for the genre types */
 .genre_type{
@@ -125,7 +125,7 @@ img{
 }
 
 /* Banner of new arrivals */
-.new_arrivals{
+.new_arrivals, .genre{
     color:rgb(0, 0, 0); 
     background-color:#E8DCC8;
     margin:1em auto;
