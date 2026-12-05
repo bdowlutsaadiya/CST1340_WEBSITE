@@ -181,7 +181,7 @@
             <div class="background3" style="background-image:none">
                 
                 <!-- style centers the glass-effect box with no top and bottom margin and 180px on each side -->
-                <div style="text-align: center;margin: 0px 180px;" class="caption">
+                <div style="text-align: center;margin: 0px auto;" class="caption">
                     <h2 class="new_arrivals">CHECK OUT OUR NEWEST ARRIVAL</h2>
 
                     <!-- starts the grid to display the books -->
