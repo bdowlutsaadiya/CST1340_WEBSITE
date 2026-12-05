@@ -8,6 +8,7 @@
         <title>Books Coming Soon</title>
         <link rel="stylesheet" href="styles.css"/>
         <link rel="stylesheet" href="books.css?v=2"/>
+        <link rel="icon" type="image/png" sizes="512x512" href="images/icon-512x512.png"/>
         <style type="text/css">
             .books_display .link, .link_new a {
                 color: white;

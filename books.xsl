@@ -15,7 +15,7 @@
             <link rel="stylesheet" href="styles.css"/>
             <!-- ?v=2 makes the browser treat the stylesheet as a new file so it skips its cached copy -->
             <link rel="stylesheet" href="books.css?v=2"/>
-
+            <link rel="icon" type="image/png" sizes="512x512" href="images/icon-512x512.png"/>
             <!-- loads cart.js, defer waits until the page has loaded. defer='defer' is included as XML needs every attribute to have a value -->
             <script src="cart.js" defer="defer"></script>
 
