@@ -12,40 +12,22 @@
         <style type="text/css">
             .books_display .link, .link_new a {
                 color: white;
-                font-size: 20px;
+                font-size: 24px;
                 font-weight: bold;
                 text-decoration:none;
             }
 
             .books_display .link{
-                color:#A67C32;
+                color:#691f1f;
                 font-style:italic;
                 text-shadow:none;
                 letter-spacing:1px;
             }
-            .books_display p{
-                font-size: 15px;
-                color:#A67C32;
-                font-style:italic;
-                text-shadow:none;
-                letter-spacing:1px;
-            }
+            
             .genre-section a:hover{
                 box-shadow:10px 5px 18px 0 rgba(255,255,255,0.877);
             }
-            <!-- to align the books eventho the titles take up 2 lines -->
-            .link{
-                display : block;
-                min-height: calc(220px + 2.6em);
-            }
-            .caption table tr td{
-                color:white;
-            }
-            
-            .background3 table {
-                margin-bottom: 0;
-                border-spacing: 0;
-            }
+        
         </style>
     </head>
 
@@ -222,7 +204,7 @@
             </div>
         </div>
 
-        <div class="background2">
+        <div class="background3">
             
             <div  style="text-align: center;margin: 0px auto;" class="caption">
                 <h2 class="new_arrivals" >✧ ACTION ✧</h2>

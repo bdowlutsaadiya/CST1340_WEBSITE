@@ -26,23 +26,10 @@
                     font-weight: bold;
                     text-decoration:none;
                     
-                    color:#A67C32;
+                    color:#691f1f;
                     font-style:italic;
                     text-shadow:none;
                     letter-spacing:1px;
-                }
-                .books_display p{
-                    font-size: 24px;
-                    color:#A67C32;
-                    font-style:italic;
-                    text-shadow:none;
-                    letter-spacing:1px;
-                }
-                
-                <!-- to align the books eventho the titles take up 2 lines -->
-                .link{
-                    display : block;
-                    min-height: calc(220px + 2.6em);
                 }
                 
                 .navigation {
@@ -86,17 +73,6 @@
                     background:#5E2222
                 }
                 
-                <!-- makes the text in the table cells under class caption white -->
-                .caption table tr td{
-                    color:white;
-                }
-                
-                <!-- removes extra space under the bottom of the table with class background3 -->
-                .background3 table {
-                    margin-bottom: 0;
-                    border-spacing: 0;
-                }
-
             </style>
         </head>
         
@@ -176,7 +152,7 @@
                 </table>
             </nav>       
             
-            <div class="background3" style="background-image:none">
+            <div class="background3" >
                 
                 <!-- style centers the glass-effect box with no top and bottom margin and 180px on each side -->
                 <div style="text-align: center;margin: 0px auto;" class="caption">
@@ -209,13 +185,14 @@
                         </xsl:for-each>
                     </table>
                 </div>
-            </div>
 
-            <div >
-                <h1 id="books" class="genre_type" style="margin-top: 30px;">Discover our books</h1>
+                <div>
+                    <h1 id="books" class="genre_type" style="margin-top: 30px;">Discover our books</h1>
+                </div>
+
             </div>
-                            
-            <div class="background3" style="background-image:none">
+                         
+            <div class="background3">
                 <div style="text-align: center;margin: 0px auto;" class="caption">
                     
                     <!-- ila's og idea -->
@@ -249,7 +226,7 @@
                 </div>
             </div>
 
-            <div class="background3" style="background-image:none">
+            <div class="background3">
                 <div style="text-align: center;margin: 0px auto;" class="caption">
                     <!-- Displaying books by genre -->
                     <h2 class="genre" id="fantasy">Fantasy</h2>
@@ -357,7 +334,7 @@
                 </div>
             </div>
 
-            <div class="background3" style="background-image:none">
+            <div class="background3">
                 <div style="text-align: center;margin: 0px auto;" class="caption">
                     <h2 class="genre" id="parenting">Parenting and Relationships</h2>
                     <table class="books_display">

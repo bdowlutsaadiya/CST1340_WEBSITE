@@ -40,20 +40,42 @@ and the position will be relative to this class*/
     transition:0.3s;
 }
 
+/* <!-- to align the books eventho the titles take up 2 lines --> */
+.link{
+    display : block;
+    min-height: calc(220px + 2.6em);
+}
+
 /* button slides from the right to the bottom of the image when hovering */
 .book_link:hover .link_button{
     transform:translate(-50%,50%);
     opacity:1;
 }
 
+.books_display p{
+    font-size: 24px;
+    color:#691f1f;
+    font-style:italic;
+    text-shadow:none;
+    letter-spacing:1px;
+}
 img{
     width:160px;
     height:220px;
     object-fit:cover;
+    box-shadow: 0 6px 14px rgba(43, 19, 19, 0.35);
 }
 
+.background3{
+    /* background-image:none; */
+    box-shadow: inset 0 0 0 100vmax rgba(19, 14, 14, 0.35);
+}
 
-
+/* removes extra space under the bottom of the table with class background3 */
+.background3 table {
+    margin-bottom: 0;
+    border-spacing: 0;
+}
 .popup{
     display: none;
     position: fixed;
