@@ -99,7 +99,7 @@
         lets you draw a boundary around a group of tags (like a heading + paragraph + button) so they act as one block 
         so when changes are made, they don't affect the whole page -->
         
-        <div class="background1"> <!-- container styled with "background1" class -->
+        <div class="background1 hero"> <!-- container styled with "background1" class -->
 
             <div class="caption"> <!-- inner wrapper positioning text over the background -->
                 <h1>Welcome to DASI!</h1>
@@ -112,43 +112,53 @@
         </div>
 
 
-         <table width="100%" class="bookstore-image">
+         <!-- <table width="100%" class="bookstore-image">
             <tr>
                 <td align="center">
                     <img src="images/bookstore.jpeg" width=100% height=600>
                 </td>
             </tr>
-        </table> <!-- closing 'table' picture -->
+        </table> closing 'table' picture -->
 
 
-        <!-- INTRODUCTION SECTION -->
-        <div class="about-section">
-            <h2>A Bookshop for Every Reader</h2>
+        <!-- INTRODUCTION SECTION: shop photo inside DASI bookshop with description -->
+        <div>
+            <table style="padding:10px">
+                
+                <td align="center">
+                    <img src="images/bookstore.jpeg" alt="Inside DASI Bookshop" class="bookstore-image">
+                </td>
+                
+                <td class="about-section">
+                    <h2>A Bookshop for Every Reader</h2>
 
-            <p>
-                Welcome to DASI, a place where stories bring people together.
-                Whether you enjoy romance, mystery, fantasy or non-fiction,
-                we have something for every kind of reader.
-            </p>
+                    <p>
+                        Welcome to DASI, a place where stories bring people together.
+                        Whether you enjoy romance, mystery, fantasy or non-fiction,
+                        we have something for every kind of reader.
+                    </p>
 
-            <p>
-                Explore our collection, discover recommendations from
-                our team and join us for events celebrating the joy of reading.
-            </p>
+                    <p>
+                        Explore our collection, discover recommendations from
+                        our team and join us for events celebrating the joy of reading.
+                    </p>
 
-            <h3>Why choose DASI Bookshop?</h3>
+                    <h3>Why choose DASI Bookshop?</h3>
 
-            <ul class="about-list"> <!-- unordered list styled with about-list css class -->
-                <li>Inspiring bookish gatherings</li>
-                <li>Wonderful reads at affordable prices</li>
-                <li>Timeless stories and new discoveries</li>
-                <li>Exclusive literary merchandise</li>
-                <li>A cosy haven for passionate readers</li>
-            </ul>
+                    <ul class="about-list"> <!-- unordered list styled with about-list css class -->
+                        <li>Inspiring bookish gatherings</li>
+                        <li>Wonderful reads at affordable prices</li>
+                        <li>Timeless stories and new discoveries</li>
+                        <li>Exclusive literary merchandise</li>
+                        <li>A cosy haven for passionate readers</li>
+                    </ul>
+                </td>
+            </table>
         </div>
 
 
-        <div class="latest-books">
+        <!-- Introducing Books Section (genres)-->
+        <!-- <div class="latest-books">
             <h2>Discover Something New</h2>
 
             <p>
@@ -156,27 +166,26 @@
                 Explore our latest collection and discover exciting new stories.
             </p>
 
-            <a href="books.xml">Explore Our Books</a> <!-- link pointing to books.xml to browse books -->
-        </div>
+            <a href="books.xml">Explore Our Books</a> link pointing to books.xml to browse books
+        </div> -->
 
 
-        <div class="background3"> <!-- 3rd background picture//styled by "background3" -->
+        <div class="background3 hero"> <!-- 3rd background picture//styled by "background3" -->
 
             <div class="caption"> <!-- caption container inside genre banner -->
-                <h2>Explore Our Collection</h2>
+                <h2>Discover Something New</h2>
 
                 <p>
                     From page-turning mysteries to unforgettable adventures,
                     there is a story waiting for you.
                 </p>
             </div>
-
         </div>
 
 
         <!-- BOOK GENRES -->
         <div class="genre-section"> <!-- container for genre links -->
-            <p>Start Browsing Your Favourite Stories</p>
+            <p>Check Out Our Genres.</p>
 
             <table width="100%">
                 <tr> <!-- row 1 for genres -->
@@ -215,6 +224,15 @@
                     </td>
                 </tr>
             </table>
+
+            <div class="latest-books">
+                <p>
+                    Looking for your next favourite book?
+                    Explore our latest collection.
+                </p>
+                <!-- link pointing to books.xml to browse books -->
+                <a href="books.xml" class="btn">Explore Our Books →</a> 
+            </div>
         </div>
 
 
@@ -227,11 +245,11 @@
             </p>
 
             <!-- a opens the link and href="staffpicks.html" is where the link goes -->
-            <a href="staffpicks.html">Explore Staff Picks</a>
+            <a href="staffpicks.html" class="btn">Explore Staff Picks →</a>
         </div>
 
 
-        <div class="background2"> <!-- 2nd background type // styled by "background2" -->
+        <div class="background2 hero"> <!-- 2nd background type // styled by "background2" -->
 
             <div class="caption"> <!-- caption wrapper inside background -->
                 <h2>More to Discover at DASI</h2>
@@ -263,7 +281,7 @@
                             and find something special to take home.
                         </p>
 
-                        <a href="merchandise.html">View Merchandise</a>
+                        <a href="merchandise.html" class="btn">View Merchandise</a>
                     </td>
 
 
@@ -293,7 +311,7 @@
                         </table>
 
                         <p>
-                            <a href="events.html">View All Events</a>
+                            <a href="events.html" class="btn">View All Events</a>
                         </p>
 
                     </td>
@@ -342,7 +360,7 @@
         </div>
 
 
-        <div class="background1 visit-us"> <!-- reuses background1 class for opening hours -->
+        <div class="background1 visit-us hero"> <!-- reuses background1 class for opening hours -->
             <div class="caption">
                 <h2>Come Visit Us!</h2>
                 <p>Stop by, browse our shelves and find your next read.</p>

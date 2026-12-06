@@ -36,6 +36,15 @@ min-height: 500px;
 padding-top:40px
 }
 
+/* centers the content inside the hero section and ensures that it takes up at least 320 pixels in height. 
+ The flexbox properties allow for easy vertical and horizontal alignment of the content within the hero section. */
+.hero {
+    min-height: 320px;
+    display: flex;
+    /* Align the box center vertically and horizontally */
+    align-items: center;
+}
+
 /* Glass effect for the caption text */
 .caption {
     text-align: center;
@@ -165,9 +174,15 @@ padding-top:40px
 
 /*Styling the border of the bookstore image*/
 .bookstore-image{
-    border-spacing:0; /*Removing the spacing between the cells*/
-    border-bottom:1px solid #a67c32; /*Add a golden line divider*/
-    border-collapse:collapse /*Removing the gap betweent the cells*/
+    /*border-spacing:0; /*Removing the spacing between the cells*/
+    /* border-bottom:1px solid #a67c32; Add a golden line divider */
+    /* border-collapse:collapse; Removing the gap betweent the cells */
+
+    width: 90%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
 
 }
 /*Styling the paragraphs*/
@@ -245,50 +260,57 @@ padding-top:40px
 }
 
 .latest-books{
-    background-color:#4A1925;
     color:#F5E6CC;
     text-align:center;
     padding:33px 20px; /*Creating space inside*/
     margin-top:0px;
     padding-top:20px;
     border-bottom:2px solid #A67C32;
+    margin-bottom:0px;
 }
 
 /*Style the header*/
-.latest-books h2{
+/* .latest-books h2{
     font-family:"Palatino Linotype",serif;
     font-size:25px;
     letter-spacing:2px;
-}
+} */
 .latest-books p{
-    font-style:italic;
-    font-family:"Palatino Linotype",serif;
     margin:14px auto 24px; /*It creates space below the button and centres the paragraph*/
     line-height:1.5; /*Creates space between the lines*/
     font-size:17px;
 }
 
 /*Styling the button*/
-.latest-books a{
-    text-decoration:none; /*Removing the default line beneath the link*/
-    font-weight:bold; /*Making it more stand out*/
+/* .latest-books a{ 
+    background-color:#4A1925;
+    text-decoration:none; Removing the default line beneath the link
+    font-weight:bold; Making it more stand out
     color:#F5E6CC;
     padding:11px 25px;
     border:3px double #F5E6CC;
-    border-radius:5px; /*It rounds the corner*/
+    border-radius:5px; It rounds the corner
     font-size:15px;
     cursor:pointer;
-    display:block; /*It allows to position the button*/
-    margin-left:auto;
-    margin-right:25px;
+    display:block; It allows to position the button
+    margin:0 auto; It centres the button horizontally
     width:fit-content;
+} */
+
+.latest-books .btn{
+    text-decoration:none; /* Removing the default line beneath the link*/
+    color:#4A1925;
+    font-weight:bold;
+    border:3px double #A67C32;
+    border-radius:5px;
+    font-size:15px;
+    cursor:pointer;
+    background-color:#A67C32;
+    padding:15px 30px;
+    letter-spacing:2px;
+    display:inline-block;
 }
-/*Adding an arrow after the button*/
-.latest-books a::after{
-    content:"→";
-    color:#F5E6CC;
-    margin-left:6px; /*Adds 6 pixels of space to the left side*/
-}
+
 .background3 .caption{
     border:6px double #A67C32;
     border-radius:14px;
@@ -388,8 +410,8 @@ padding-top:40px
     margin-top:6px;
 }
 
-.genre-section a:hover{
-    color:#A67C32;
+.btn:hover{
+    color:#dec9cf;
 }
 
 .staff-picks{
@@ -436,12 +458,6 @@ padding-top:40px
     padding:15px 30px;
     letter-spacing:2px;
     display:inline-block;
-}
-
-/*Add an arrow to the button*/
-.staff-picks a::after{
-    content:"→";
-    margin-left:6px;
 }
 
 /*Style the banner*/
