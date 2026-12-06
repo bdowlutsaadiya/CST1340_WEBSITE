@@ -91,7 +91,7 @@
                     </td>
 
                     <td align="center">
-                        <a href="#newsletter">Newsletter</a>
+                        <a href="index.html#newsletter">Newsletter</a>
                     </td>
 
                     <td align="center">
@@ -109,7 +109,7 @@
             </table>
         </nav>
 
-        <div class="background2">
+        <div class="background2 hero">
             <div class="caption" style="font-size:25px">
                 <h2>Coming Soon!</h2>
                 <h5>~Check out our fresh stories arriving at DASI~</h5>
@@ -225,7 +225,7 @@
         <div class="background2">
             
             <div  style="text-align: center;margin: 0px auto;" class="caption">
-                <h2 class="new_arrivals" >Action</h2>
+                <h2 class="new_arrivals" >✧ ACTION ✧</h2>
                 <table class="books_display">
                     <xsl:for-each select="comingsoon/upcoming_book[genre='Action'][position() mod 4 = 1]">
                         <tr>
@@ -248,6 +248,11 @@
                     </xsl:for-each>
                 </table>
             </div>
+            <p align="center">
+                <a href="coming_soon.xml" class="return_button">Return to Top</a>
+                &nbsp;&nbsp;&nbsp;
+                <a href="index.html" class="return_button">Return to Home</a>
+            </p>
             <footer class="footer" style="margin-top: 30px;"> <!-- footer element styled with the "footer" class -->
             <p class="Thank-you">Thank you for visiting DASI Bookshop!</p>
 

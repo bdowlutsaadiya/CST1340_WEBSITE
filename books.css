@@ -169,3 +169,28 @@ img{
 .dropdown:hover .dropdown_content {
     display: block;
 }
+
+.return_button{
+    border:3px double #997A44;
+    border-radius:5px;
+    background-color:#4A1925;
+    color:#FFE4A8;
+    padding:10px 20px;
+    text-decoration:none;
+    font-weight:bold;
+    display:inline-block;
+    letter-spacing:1px;
+}
+
+/*Adds an arrow to the return button*/
+.return_button::before{
+    content:"↩";
+    font-size:16px;
+    margin-right:12px;
+
+}
+/*Adds a hover effect when clicking the button*/
+.return_button:hover{
+    color:#4A1925;
+    background-color:#FFE4A8;
+}

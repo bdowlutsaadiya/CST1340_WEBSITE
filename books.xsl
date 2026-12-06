@@ -18,8 +18,6 @@
             <link rel="icon" type="image/png" sizes="512x512" href="images/icon-512x512.png"/>
             <!-- loads cart.js, defer waits until the page has loaded. defer='defer' is included as XML needs every attribute to have a value -->
             <script src="cart.js" defer="defer"></script>
-
-            
             <style>
 
                 <!-- links with class link inside an element with class books_display becomes white, bold, 20px with no underline -->
@@ -456,7 +454,11 @@
                     </table>
                 </div>
 
-
+                <p align="center">
+                    <a href="coming_soon.xml" class="return_button">Return to Top</a>
+                    &nbsp;&nbsp;&nbsp;
+                    <a href="index.html" class="return_button">Return to Home</a>
+                </p>
                 <footer class="footer" style="margin-top: 30px;"> <!-- footer element styled with the "footer" class -->
                     <p class="Thank-you">Thank you for visiting DASI Bookshop!</p>
 
