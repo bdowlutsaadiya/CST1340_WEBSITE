@@ -32,8 +32,10 @@
         </author>
         <genre>Fantasy</genre>
         <description>This epic sequel to The Hobbit follows Frodo Baggins on a perilous 
-            mission to destroy the One Ring.</description>
-        <releaseDate>10 January 2027</releaseDate>
+        mission to destroy the One Ring.</description>
+
+        <!-- No releaseing date decided yet -->
+        <releaseDate></releaseDate>
         <image>images/lord_of_the_rings.jpg</image>
     </upcoming_book>
     <upcoming_book type="fiction" section="not_new">
