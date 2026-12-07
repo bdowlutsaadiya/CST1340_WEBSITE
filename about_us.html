@@ -16,22 +16,24 @@
                 font-style: italic;
                 text-align: center;
             }
-        
+            
+            /* styles the box and background with the about us content */
             .about {
                 background-color: #4A1925;
                 color: #eedcb6;
                 width: 100%;                 /* shrinks with the screen */
-                max-width: 1100px;          /* never gets too wide */
+                max-width: 1100px;          /* makes sure it never gets too wide */
                 margin: 100px auto;         /* centres the box with 100px around it */
                 padding: 30px 40px;
                 box-sizing: border-box;     /* padding stays inside the width */
                 text-align: center;
                 border-radius: 20px;
             }
+
             /* Ensures it fix the bigger box and does not get too large */
             .image_box {
                 width: 100%;                
-                  max-width: 900px;           
+                max-width: 900px;           
                 aspect-ratio: 16 / 9;       /* this keeps the shape instead of declaring a height */
                 margin: 20px auto;         
             }
@@ -57,8 +59,6 @@
                         <p>Your next chapter starts here.</p> <!-- tagline -->
                     </td>
 
-                    <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
-
                     <td align="right" width="25%">
                         <a href="about_us.html">About Us</a> <!-- anchor link that jumps directly to the element with id="about" -->
                         &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
@@ -69,7 +69,7 @@
         </header>
 
 
-        <!-- NAVIGATION BAR TO BE MADE PRETTY AFTER WITH CSS.. -->
+        <!-- NAVIGATION BAR -->
         <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
         <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
 
@@ -106,9 +106,10 @@
             </table>
         </nav>
 
-        <div class="background2"> <!-- banner container styled with "background1" class -->
-
-            <div class="caption"> <!-- inner wrapper positioning text over the banner background. -->
+        <!-- banner container styled with "background2" class -->
+        <div class="background2"> 
+            <!-- inner container positioning text over the banner background. -->
+            <div class="caption"> 
                 <h1 style="font-family:Courier New;font-size:50px;">About Us</h1>
             </div>
             <div class="about">
@@ -183,9 +184,11 @@
             <footer class="footer"> <!-- footer element styled with the "footer" class -->
                 <p class="Thank-you">Thank you for visiting DASI Bookshop!</p>
 
+                <!-- CONATCT INFORMATION -->
                 <table width="100%">
 
                     <tr>
+                        <!-- FIND US -->
                         <td width="33%" align="center">
                             <h3>Find Us</h3>
                             <p>DASI Book Company</p>
@@ -193,16 +196,14 @@
                             <p>Oceana, USA</p>
                         </td>
 
-
+                        <!-- CONTACT US -->
                         <td width="33%" align="center">
-
                             <h3>Contact Us</h3>
                             <p>777-345-8971</p>
                             <p>orders@dasibookstore.com</p>
-
                         </td>
 
-
+                        <!-- FOLLOW US -->
                         <td width="33%" align="center">
 
                             <h3>Follow Us</h3>
@@ -222,9 +223,6 @@
                 </p>
             </footer>
         </div>
-
-        
-
-           
+                  
     </body>
 </html>
