@@ -30,7 +30,10 @@
         <!-- src (source) tells the browser the file path/URL of an external resource to fetch and embed directly into the webpage -->
         <!-- defer: specifies that the script is downloaded in parallel to parsing the page, and executed after the page has finished parsing -->
         <script src="cart.js" defer></script>
+
+        <!-- rel: tells the browser that the linked file is the website's icon (favicon) -->
         <link rel="icon" type="image/png" sizes="512x512" href="images/icon-512x512.png">
+
         <title>DASI BOOKSHOP</title>
     </head>
 
@@ -48,7 +51,7 @@
                     </td>
 
                     <td align="right" width="25%">
-                        <a href="about_us.html">About Us</a> <!-- a: defines a hyperlink, href: indicates destination (about_us.html) -->
+                        <a href="about_us.html">About Us</a> <!-- a (anchor): defines hyperlink, href: indicates destination (about_us.html) -->
                         &nbsp;&nbsp;&nbsp;  <!-- non-breaking space: adding space between links/prevents linebreaks so browser doesn't change lines -->
                         <a href="cart.html">Cart</a> <!-- link to cart.html -->
                     </td>
@@ -99,7 +102,7 @@
         lets you draw a boundary around a group of tags (like a heading + paragraph + button) so they act as one block 
         so when changes are made, they don't affect the whole page -->
         
-        <div class="background1 hero"> <!-- container styled with "background1" class -->
+        <div class="background1 hero"> <!-- container styled with 2 classes (background1 and hero) -->
 
             <div class="caption"> <!-- inner wrapper positioning text over the background -->
                 <h1>Welcome to DASI!</h1>
@@ -112,65 +115,44 @@
         </div>
 
 
-         <!-- <table width="100%" class="bookstore-image">
-            <tr>
-                <td align="center">
-                    <img src="images/bookstore.jpeg" width=100% height=600>
-                </td>
-            </tr>
-        </table> closing 'table' picture -->
-
-
         <!-- INTRODUCTION SECTION: shop photo inside DASI bookshop with description -->
-        <div>
-            <table style="padding:10px">
-                
-                <td align="center">
-                    <img src="images/bookstore.jpeg" alt="Inside DASI Bookshop" class="bookstore-image">
-                </td>
-                
-                <td class="about-section">
-                    <h2>A Bookshop for Every Reader</h2>
+        <div> <!-- container that wraps these elements together -->
+            <table style="padding:10px"> <!-- inline css to style the table -->
+                <tr>
+                    <td align="center"> <!-- cell 1 with picture of bookstore -->
+                        <img src="images/bookstore.jpeg" class="bookstore-image"> <!-- image styles with css class -->
+                    </td>
+                    
+                    <td class="about-section"> <!-- cell 2 with little introduction-->
+                        <h2>A Bookshop for Every Reader</h2>
 
-                    <p>
-                        Welcome to DASI, a place where stories bring people together.
-                        Whether you enjoy romance, mystery, fantasy or non-fiction,
-                        we have something for every kind of reader.
-                    </p>
+                        <p>
+                            Welcome to DASI, a place where stories bring people together.
+                            Whether you enjoy romance, mystery, fantasy or non-fiction,
+                            we have something for every kind of reader.
+                        </p>
 
-                    <p>
-                        Explore our collection, discover recommendations from
-                        our team and join us for events celebrating the joy of reading.
-                    </p>
+                        <p>
+                            Explore our collection, discover recommendations from
+                            our team and join us for events celebrating the joy of reading.
+                        </p>
 
-                    <h3>Why choose DASI Bookshop?</h3>
+                        <h3>Why choose DASI Bookshop?</h3>
 
-                    <ul class="about-list"> <!-- unordered list styled with about-list css class -->
-                        <li>Inspiring bookish gatherings</li>
-                        <li>Wonderful reads at affordable prices</li>
-                        <li>Timeless stories and new discoveries</li>
-                        <li>Exclusive literary merchandise</li>
-                        <li>A cosy haven for passionate readers</li>
-                    </ul>
-                </td>
+                        <ul class="about-list"> <!-- unordered list styled with about-list css class -->
+                            <li>Inspiring bookish gatherings</li>
+                            <li>Wonderful reads at affordable prices</li>
+                            <li>Timeless stories and new discoveries</li>
+                            <li>Exclusive literary merchandise</li>
+                            <li>A cosy haven for passionate readers</li>
+                        </ul>
+                    </td>
+                </tr>
             </table>
         </div>
 
 
-        <!-- Introducing Books Section (genres)-->
-        <!-- <div class="latest-books">
-            <h2>Discover Something New</h2>
-
-            <p>
-                Looking for your next favourite book?
-                Explore our latest collection and discover exciting new stories.
-            </p>
-
-            <a href="books.xml">Explore Our Books</a> link pointing to books.xml to browse books
-        </div> -->
-
-
-        <div class="background3 hero"> <!-- 3rd background picture//styled by "background3" -->
+        <div class="background3 hero"> <!-- 3rd background picture//styled by background3 and hero -->
 
             <div class="caption"> <!-- caption container inside genre banner -->
                 <h2>Discover Something New</h2>
@@ -310,7 +292,7 @@
                             </tr>
                         </table>
 
-                        <p>
+                        <p> <!-- css used to style the button so it looks like a clickable button (ie- using hover) -->
                             <a href="events.html" class="btn">View All Events</a>
                         </p>
 
@@ -433,7 +415,7 @@
                 </tr>
             </table>
 
-            <p class="footer-divider" align="center">
+            <p class="footer-divider" align="center">      <!-- Adds divider to the bottom footer-->
                 &copy; 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
             </p>
         </footer>
