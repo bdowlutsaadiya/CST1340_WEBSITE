@@ -1,7 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?> 
+<!-- stores data for comingsoon whereby each upcoming_book is a record-->
+
+<!-- links coming_soon.xml to coming_soon.dtd so that it can check the correct structure -->
 <!DOCTYPE comingsoon SYSTEM "coming_soon.dtd">
+
+<!-- tells the drowser to display coming_soon.xml using the template in coming_soon.xsl -->
 <?xml-stylesheet type="text/xsl" href="coming_soon.xsl"?>
+
+<!-- ROOT ELEMENT is coming soon -->
 <comingsoon>
+
+    <!-- upcoming_books have type: fiction and section: new or not_new for genres that 
+    already in the bookshop and genre that is being introduced -->
     <upcoming_book type="fiction" section="not_new" >
         <title>Once Upon a Broken Heart</title>
         <author>

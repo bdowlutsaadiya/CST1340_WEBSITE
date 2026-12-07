@@ -21,6 +21,18 @@
     letter-spacing:1px;
 }
 
+/* links with class link inside an element with class books_display becomes bold, 24px with no underline */
+.books_display .link{
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration:none;
+    
+    color:#691f1f;
+    font-style:italic;
+    text-shadow:none;
+    letter-spacing:1px;
+}
+
 /* Creates a type of box in the concerned area whereby objects can be placed on top of it 
 and the position will be relative to this class*/
 .book_link{
@@ -191,7 +203,7 @@ img{
     text-decoration: none;
 }
 
-content will be displayed aligned one after the other vertically
+/* content will be displayed and aligned one after the other vertically */
 .dropdown:hover .dropdown_content {
     display: block;
 }

@@ -19,19 +19,7 @@
             <!-- loads cart.js, defer waits until the page has loaded. defer='defer' is included as XML needs every attribute to have a value -->
             <script src="cart.js" defer="defer"></script>
             <style>
-
-                <!-- links with class link inside an element with class books_display becomes bold, 24px with no underline -->
-                .books_display .link{
-                    font-size: 24px;
-                    font-weight: bold;
-                    text-decoration:none;
-                    
-                    color:#691f1f;
-                    font-style:italic;
-                    text-shadow:none;
-                    letter-spacing:1px;
-                }
-                
+           
                 .navigation {
                     <!-- to remove the bullet points of the unordered list in the nav bar -->
                     list-style: none
@@ -88,11 +76,9 @@
                             <p>Your next chapter starts here.</p> <!-- tagline -->
                         </td>
 
-                        <!--MAYBE ADD CODE FOR LOGO HERE LATER, then align centre , code is in trial file-->
-
                         <td align="right" width="25%">
                             <a href="about_us.html">About Us</a> 
-                            &nbsp;&nbsp;&nbsp;  <!-- adding space between links -->
+                            &nbsp;&nbsp;&nbsp; 
                             <a href="cart.html">Cart</a> <!-- link to cart.html -->
                         </td>
                     </tr>
@@ -100,7 +86,7 @@
             </header>
 
 
-            <!-- NAVIGATION BAR TO BE MADE PRETTY AFTER WITH CSS.. -->
+            
             <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
             <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
 
@@ -118,7 +104,7 @@
                         <td align="center">
                             <li class="dropdown">
                                 <a href="books.xml">Books ▾</a>
-                                <ul class="dropdown_content">
+                                <ol class="dropdown_content">
                                     <!-- the # allows the browser to jump to a specific part of the page locally -->
                                     <li><a href="#books">All books</a></li>
                                     <li><a href="#fantasy">Fantasy</a></li>
@@ -129,7 +115,7 @@
                                     <li><a href="#business">Business &amp; Money</a></li>
                                     <li><a href="#history">History</a></li>
                                     <li><a href="#religion">Religion and Spirituality</a></li>
-                                </ul>
+                                </ol>
                             </li>
                         </td>
 
@@ -192,9 +178,7 @@
                     <h1 id="books" class="genre_type" style="margin: 30px 0px;">Discover our books</h1>
                 </div>
 
-            
-
-            <!-- DISPLAYING ALL BOOKS AVAILABLE IN BOOKSHOP -->
+                <!-- DISPLAYING ALL BOOKS AVAILABLE IN BOOKSHOP -->
             
                 <div style="text-align: center;margin: 0px auto;" class="caption">
                     <table class="books_display">
@@ -207,7 +191,6 @@
                                             <a href="#{generate-id()}" class="link">
                                                 <img src="{image}"/><br/>
                                                 <xsl:value-of select="title"/>
-                                                
                                             </a>
 
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
@@ -229,11 +212,9 @@
                 <div>
                     <h1 class="genre_type" style="margin: 30px 0px;">Fiction</h1>
                 </div>
-            
 
-
-            <!-- DISPLAYING BOOKS BY GENRE -->
-            <!-- Each block of code selects a different genre which will be displayed with its respective banner -->
+                <!-- DISPLAYING BOOKS BY GENRE -->
+                <!-- Each block of code selects a different genre which will be displayed with its respective banner -->
             
                 <!-- FICTION -->
                 <div style="text-align: center;margin: 0px auto;" class="caption">
@@ -248,7 +229,6 @@
                                             <a href="#{generate-id()}" class="link">
                                                 <img src="{image}"/><br/>
                                                 <xsl:value-of select="title"/>
-                                                
                                             </a>
 
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
@@ -343,6 +323,7 @@
                     <h1 class="genre_type" style="margin: 30px 0px;">Non Fiction</h1>
                 </div>
 
+                <!-- NON-FICTION -->
                 <div style="text-align: center;margin: 0px auto;" class="caption">
                     <h2 class="genre" id="parenting">Parenting and Relationships</h2>
                     <table class="books_display">
@@ -441,8 +422,8 @@
 
                 <!-- return to top of page and return to home page buttons -->
                 <p align="center">
-                    <a href="coming_soon.xml" class="return_button">Return to Top</a>
-                    &nbsp;&nbsp;&nbsp; <!--Adding spaces between buttons so they are not flush together-->
+                    <a href="books.xml" class="return_button">Return to Top</a>
+                    &nbsp;&nbsp;&nbsp; <!-- Adding spaces between buttons so they are not flush together -->
                     <a href="index.html" class="return_button">Return to Home</a>
                 </p>
 
@@ -489,8 +470,8 @@
             <!-- loops over every book once and creates one popup for each -->
             <xsl:for-each select="bookshop/book">
 
-            <!-- id is the same as the value generate-id() gave the links when selecting the books -->
-            <!-- So clicking 'View Details' makes this popup the target and the css from books.css will display it -->
+                <!-- id is the same as the value generate-id() given to the links when selecting the books -->
+                <!-- So clicking 'View Details' makes this popup the target and the css from books.css will display it -->
                 <div class="popup" id="{generate-id()}">
                     <!-- white box inside the popup -->
                     <div class="card">
@@ -507,12 +488,11 @@
                             <p><b>Author: </b><xsl:value-of select="author"/></p>
                             <p><b>Genre: </b><xsl:value-of select="genre"/></p>
                             <p><b>Description: </b><xsl:value-of select="description"/></p>
+
                             <!-- adding to cart button next to price-->
                             <div class="buy-row">
                                 <span class="price"><b>Price: </b><xsl:value-of select="price"/></span>
-                                <button class="add-btn" 
-                                    data-title="{title}" 
-                                    data-price="{substring-after(price, '$')}">
+                                <button class="add-btn" data-title="{title}" data-price="{substring-after(price, '$')}">
                                     add to cart
                                 </button>
                             </div>
@@ -522,9 +502,7 @@
                     </div>
                 </div>
 
-            </xsl:for-each>    
-
-            
+            </xsl:for-each>        
         </body>
     </html>
 </xsl:template>
