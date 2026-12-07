@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?> <!--declared that this file is xml and uses the UTF-8 character set-->
-<!DOCTYPE xsl:stylesheet [<!ENTITY copy "&#169;"><!ENTITY nbsp "&#160;">]>   <!--DTD declaration of custom entity to get copyright symbol in the footer (XML knows only a few built-in entites)-->
+<!--DTD declaration of custom entity to get copyright symbol in the footer (XML knows only a few built-in entites)-->
+<!DOCTYPE xsl:stylesheet [<!ENTITY copy "&#169;"><!ENTITY nbsp "&#160;">]>   
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 <xsl:output method="html" doctype-system="about:legacy-compat"/>
 
@@ -22,7 +23,7 @@
            
                 .navigation {
                     <!-- to remove the bullet points of the unordered list in the nav bar -->
-                    list-style: none
+                    list-style: none;
                 }
                 
                 <!--removes the gaps between cells-->
