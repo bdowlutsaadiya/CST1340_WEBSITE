@@ -186,21 +186,23 @@
                     </table>
                 </div>
 
+                <!-- Banner for next set of book with margin 30px 0px so it takes the whole width of the screen 
+                and leaves 30px space between the banner and the table of books -->
                 <div>
-                    <h1 id="books" class="genre_type" style="margin-top: 30px;">Discover our books</h1>
+                    <h1 id="books" class="genre_type" style="margin: 30px 0px;">Discover our books</h1>
                 </div>
 
-            </div>
-                         
-            <div class="background3">
+            
+
+            <!-- DISPLAYING ALL BOOKS AVAILABLE IN BOOKSHOP -->
+            
                 <div style="text-align: center;margin: 0px auto;" class="caption">
-                    
-                    <!-- ila's og idea -->
                     <table class="books_display">
                         <xsl:for-each select="bookshop/book[position() mod 4 = 1]">
                             <tr>
                                 <xsl:for-each select=". | following-sibling::book[position() &lt; 4]">
                                     <td>
+                                        <!-- the image of the book and title will be assigned a link -->
                                         <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
                                                 <img src="{image}"/><br/>
@@ -212,6 +214,7 @@
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
                                         
+                                        <!-- From the attributes of the book, respective author and price are selected -->
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
                                         <p><b>Price: </b><xsl:value-of select="price"/></p>
                                     </td>
@@ -221,20 +224,26 @@
                     </table>
                 </div>
 
+                <!-- Banner for next set of book with margin 30px 0px so it takes the whole width of the screen 
+                and leaves 30px space between the banner and the table of books -->
                 <div>
-                    <h1 class="genre_type" style="margin-top: 30px;">Fiction</h1>
+                    <h1 class="genre_type" style="margin: 30px 0px;">Fiction</h1>
                 </div>
-            </div>
+            
 
-            <div class="background3">
+
+            <!-- DISPLAYING BOOKS BY GENRE -->
+            <!-- Each block of code selects a different genre which will be displayed with its respective banner -->
+            
+                <!-- FICTION -->
                 <div style="text-align: center;margin: 0px auto;" class="caption">
-                    <!-- Displaying books by genre -->
                     <h2 class="genre" id="fantasy">Fantasy</h2>
                     <table class="books_display">
                         <xsl:for-each select="bookshop/book[genre='Fantasy'][position() mod 4 = 1]">
                             <tr>
                                 <xsl:for-each select=". | following-sibling::book[genre='Fantasy'][position() &lt; 4]">
                                     <td>
+                                        <!-- the image of the book and title will be assigned a link -->
                                         <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
                                                 <img src="{image}"/><br/>
@@ -260,25 +269,24 @@
                             <tr>
                                 <xsl:for-each select=". | following-sibling::book[genre='Science Fiction'][position() &lt; 4]">
                                     <td>
+                                        
                                         <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
                                                 <img src="{image}"/><br/>
                                                 <xsl:value-of select="title"/>
-                                                
                                             </a>
-
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
                                         
                                         <p><b>By: </b><xsl:value-of select="author"/></p>
                                         <p><b>Price: </b><xsl:value-of select="price"/></p>
+
                                     </td>
                                 </xsl:for-each>
                             </tr>
                         </xsl:for-each>
                     </table>
-
 
                     <h2 class="genre" id="thriller">Thriller</h2>
                     <table class="books_display">
@@ -305,7 +313,6 @@
                         </xsl:for-each>
                     </table>
 
-                
                     <h2 class="genre" id="romance">Romance</h2>
                     <table class="books_display">
                         <xsl:for-each select="bookshop/book[genre='Romance'][position() mod 4 = 1]">
@@ -329,12 +336,13 @@
                         </xsl:for-each>
                     </table>
                 </div>
-                <div>
-                    <h1 class="genre_type" style="margin-top: 30px;">Non Fiction</h1>
-                </div>
-            </div>
 
-            <div class="background3">
+                <!-- Banner for next set of book with margin 30px 0px so it takes the whole width of the screen 
+                and leaves 30px space between the banner and the table of books -->
+                <div>
+                    <h1 class="genre_type" style="margin: 30px 0px;">Non Fiction</h1>
+                </div>
+
                 <div style="text-align: center;margin: 0px auto;" class="caption">
                     <h2 class="genre" id="parenting">Parenting and Relationships</h2>
                     <table class="books_display">
@@ -431,16 +439,19 @@
                     </table>
                 </div>
 
+                <!-- return to top of page and return to home page buttons -->
                 <p align="center">
                     <a href="coming_soon.xml" class="return_button">Return to Top</a>
-                    &nbsp;&nbsp;&nbsp;
+                    &nbsp;&nbsp;&nbsp; <!--Adding spaces between buttons so they are not flush together-->
                     <a href="index.html" class="return_button">Return to Home</a>
                 </p>
-                <footer class="footer" style="margin-top: 30px;"> <!-- footer element styled with the "footer" class -->
+
+                <!-- footer element styled with the "footer" class and ensures it is spaced 30 px from the content on top -->
+                <footer class="footer" style="margin-top: 30px;"> 
                     <p class="Thank-you">Thank you for visiting DASI Bookshop!</p>
 
+                    <!-- CONTACT INFORMATION -->
                     <table width="100%">
-
                         <tr>
                             <!--Find us-->
                             <td width="33%" align="center">
@@ -452,24 +463,20 @@
 
                             <!--Contact us-->
                             <td width="33%" align="center">
-
                                 <h3>Contact Us</h3>
                                 <p>777-345-8971</p>
                                 <p>orders@dasibookstore.com</p>
                             </td>
 
-
+                            <!--Follow us-->
                             <td width="33%" align="center">
-                                <!--Follow us-->
                                 <h3>Follow Us</h3>
                                 <a href="https://www.instagram.com/">Instagram</a>
                                 <br/>
                                 <a href="https://www.facebook.com/">Facebook</a>
                                 <br/>
                                 <a href="https://www.tiktok.com/">TikTok</a>
-
                             </td>
-
                         </tr>
                     </table>
 
@@ -478,14 +485,18 @@
                     </p>
                 </footer>
             </div>
-                
+            
+            
             <xsl:for-each select="bookshop/book">
+
                 <div class="popup" id="{generate-id()}">
                     <div class="card">
-                        <a href="#" class="close">✕</a>
 
+                        <a href="#" class="close">✕</a>
                         <img src="{image}"/>
+
                         <div>
+
                             <h2><xsl:value-of select="title"/></h2>
                             <xsl:if test="@new='yes'"><span style="color:gold;">★ New Arrival</span><br/></xsl:if>
                             <p><b>Author: </b><xsl:value-of select="author"/></p>
@@ -500,9 +511,12 @@
                                     add to cart
                                 </button>
                             </div>
+
                         </div>
+
                     </div>
                 </div>
+
             </xsl:for-each>    
 
             
