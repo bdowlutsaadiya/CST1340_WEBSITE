@@ -480,19 +480,24 @@
                         </tr>
                     </table>
 
-                    <p class="footer-divider" align="center">
+                    <p class="footer-divider" align="center"><!-- Adds divider to the bottom footer-->
                         &copy; 2026 DASI - Your Favourite Bookshop <!-- adds little copyright symbol -->
                     </p>
                 </footer>
             </div>
             
-            
+            <!-- loops over every book once and creates one popup for each -->
             <xsl:for-each select="bookshop/book">
 
+            <!-- id is the same as the value generate-id() gave the links when selecting the books -->
+            <!-- So clicking 'View Details' makes this popup the target and the css from books.css will display it -->
                 <div class="popup" id="{generate-id()}">
+                    <!-- white box inside the popup -->
                     <div class="card">
-
+                        <!-- close button clear the target and return user to the top -->
                         <a href="#" class="close">✕</a>
+
+                        <!-- shows the cover page and respective author, genre, description, price according to id -->
                         <img src="{image}"/>
 
                         <div>
