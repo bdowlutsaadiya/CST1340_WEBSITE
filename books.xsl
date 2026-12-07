@@ -20,7 +20,7 @@
             <script src="cart.js" defer="defer"></script>
             <style>
 
-                <!-- links with class link inside an element with class books_display becomes white, bold, 20px with no underline -->
+                <!-- links with class link inside an element with class books_display becomes bold, 24px with no underline -->
                 .books_display .link{
                     font-size: 24px;
                     font-weight: bold;

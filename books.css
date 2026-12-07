@@ -1,13 +1,24 @@
+/* The table displaying the books is fix and takes 90% of the width of the screen */
 .books_display {
     table-layout:fixed;
     width:90%;
     margin:auto;
 }
 
+/* books in cells are centered with 15px space on the inside of the cell's border */
 .books_display td{
     vertical-align:top;
     text-align:center;
     padding: 15px;
+}
+
+/* styles the information displayed with tags p under class books_display */
+.books_display p{
+    font-size: 24px;
+    color:#691f1f;
+    font-style:italic;
+    text-shadow:none;
+    letter-spacing:1px;
 }
 
 /* Creates a type of box in the concerned area whereby objects can be placed on top of it 
@@ -23,8 +34,9 @@ and the position will be relative to this class*/
     position:absolute;
     bottom:0;
     left:50%;
-
-    transform:translateX(-50%,100%);
+    
+    /* shifts the View Details half of its width to the left and one full height down */
+    transform:translate(-50%,100%);
 
     /* makes it invisible */
     opacity:0;
@@ -33,6 +45,7 @@ and the position will be relative to this class*/
     color:rgb(255, 255, 255);
     padding:8px 30px;
 
+    /* removes underline and makes corner rounded */
     text-decoration:none;
     border-radius:5px;
 
@@ -40,34 +53,29 @@ and the position will be relative to this class*/
     transition:0.3s;
 }
 
-/* <!-- to align the books eventho the titles take up 2 lines --> */
+/* to align the books even though the titles take up 2 lines */
 .link{
     display : block;
     min-height: calc(220px + 2.6em);
 }
 
-/* button slides from the right to the bottom of the image when hovering */
+/* reveals the button and shifts it left by half its width and half its height up*/
 .book_link:hover .link_button{
     transform:translate(-50%,50%);
     opacity:1;
 }
 
-.books_display p{
-    font-size: 24px;
-    color:#691f1f;
-    font-style:italic;
-    text-shadow:none;
-    letter-spacing:1px;
-}
+/* gives the book covers a size of 160 by 220 */
 img{
     width:160px;
     height:220px;
     object-fit:cover;
+    /* brings the image out by adding a subtle shadow under it */
     box-shadow: 0 6px 14px rgba(43, 19, 19, 0.35);
 }
 
+/* dims the background image so the books are more visible */
 .background3{
-    /* background-image:none; */
     box-shadow: inset 0 0 0 100vmax rgba(19, 14, 14, 0.35);
 }
 
@@ -76,20 +84,24 @@ img{
     margin-bottom: 0;
     border-spacing: 0;
 }
+
+/* POPUP AND CARD */
+
+/* is not visible until the user clicks on the link to a book */
 .popup{
     display: none;
     position: fixed;
     inset: 0;
     background: rgba(0,0,0,0.6);
 }
+
 .popup:target{
     display:flex;
     justify-content:center;
     align-items:center;
 }
 
-
-
+/* creates a white box where content is displayed */
 .card {
     background: white;
     display:flex;
@@ -102,7 +114,8 @@ img{
     transition:0.3s;
     border:2px solid transparent;
 }
-/* gives the card a purple border and white glow */
+
+/* gives the card a purple border and white glow when cursor hovers over it */
 .card:hover{
     border-color:#6c00f8;
     box-shadow:10px 5px 18px 0 rgba(255,255,255,0.877);
@@ -119,22 +132,10 @@ img{
     color:black;
     font-weight:bold;
 }
+/* close button glows red when user hovers over it */
 .close:hover{
     color:red;
 }
-
-
-/* Banner for genre */
-/* .genre{
-    background-color:#292420c1;
-    color:white;
-    padding:10px 10px;
-    font-size:25px;
-    margin: 1em auto;
-    width:50%;
-    font-family: Courier New,Brush Script MT;
-    
-} */
 
 /* Banner for the genre types */
 .genre_type{
@@ -159,8 +160,9 @@ img{
 }
 
 
-
 /* DROPDOWN STYLING */
+
+/* relative to the navigation */
 .dropdown {
     position: relative;
 }
@@ -168,7 +170,7 @@ img{
 .dropdown_content {
     display: none;
     position: absolute;
-    top: 100%;                   /* directly under "Genres" */
+    top: 100%;                   /* directly under "Books" */
     left: 0;
     min-width: 200px;
 
@@ -182,16 +184,20 @@ img{
     z-index: 1000;
 }
 
+/* aligns left and removes underline of links */
 .dropdown_content a {
     text-align: left;
     padding: 12px 16px;
     text-decoration: none;
 }
 
+content will be displayed aligned one after the other vertically
 .dropdown:hover .dropdown_content {
     display: block;
 }
 
+
+/* RETURN BUTTON STYLING */
 .return_button{
     border:3px double #997A44;
     border-radius:5px;
@@ -211,6 +217,7 @@ img{
     margin-right:12px;
 
 }
+
 /*Adds a hover effect when clicking the button*/
 .return_button:hover{
     color:#4A1925;
