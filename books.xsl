@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?> <!--declared that this file is xml and uses the UTF-8 character set-->
 <!--DTD declaration of custom entity to get copyright symbol in the footer (XML knows only a few built-in entites)-->
 <!DOCTYPE xsl:stylesheet [<!ENTITY copy "&#169;"><!ENTITY nbsp "&#160;">]>   
-<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+xmlns:b="http://www.dasibookstore.com/books">
 <xsl:output method="html" doctype-system="about:legacy-compat"/>
 
 <!-- A template that matches the root of the xml document.
@@ -148,24 +149,24 @@
                     <!-- starts the grid to display the books -->
                     <table class="books_display">
                         <!-- looping through all the books where the attribute new is yes and keeping only the 1st, 5th, 9th and so on, on each row -->
-                        <xsl:for-each select="bookshop/book[@new='yes'][position() mod 4 = 1]">
+                        <xsl:for-each select="bookshop/b:book[@new='yes'][position() mod 4 = 1]">
                             <tr>
                                 <!-- INNER LOOP -->
                                 <!-- displaying the current book and the next 3 book on the same level are are new -->
-                                <xsl:for-each select=". | following-sibling::book[@new='yes'][position() &lt; 4]">
+                                <xsl:for-each select=". | following-sibling::b:book[@new='yes'][position() &lt; 4]">
                                     <td>
                                         <div class="book_link">
                                             <!-- creates a unique id for the current book being clicked -->
                                             <a href="#{generate-id()}" class="link">
-                                                <img src="{image}"/><br/>
-                                                <xsl:value-of select="title"/>
+                                                <img src="{b:image}"/><br/>
+                                                <xsl:value-of select="b:title"/>
                                             </a>
 
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
-                                        <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
+                                        <p><b>By: </b><xsl:value-of select="b:author"/></p>
+                                        <p><b>Price: </b><xsl:value-of select="b:price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -183,15 +184,15 @@
             
                 <div style="text-align: center;margin: 0px auto;" class="caption">
                     <table class="books_display">
-                        <xsl:for-each select="bookshop/book[position() mod 4 = 1]">
+                        <xsl:for-each select="bookshop/b:book[position() mod 4 = 1]">
                             <tr>
-                                <xsl:for-each select=". | following-sibling::book[position() &lt; 4]">
+                                <xsl:for-each select=". | following-sibling::b:book[position() &lt; 4]">
                                     <td>
                                         <!-- the image of the book and title will be assigned a link -->
                                         <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
-                                                <img src="{image}"/><br/>
-                                                <xsl:value-of select="title"/>
+                                                <img src="{b:image}"/><br/>
+                                                <xsl:value-of select="b:title"/>
                                             </a>
 
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
@@ -199,8 +200,8 @@
                                         </div>
                                         
                                         <!-- From the attributes of the book, respective author and price are selected -->
-                                        <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
+                                        <p><b>By: </b><xsl:value-of select="b:author"/></p>
+                                        <p><b>Price: </b><xsl:value-of select="b:price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -221,23 +222,23 @@
                 <div style="text-align: center;margin: 0px auto;" class="caption">
                     <h2 class="genre" id="fantasy">Fantasy</h2>
                     <table class="books_display">
-                        <xsl:for-each select="bookshop/book[genre='Fantasy'][position() mod 4 = 1]">
+                        <xsl:for-each select="bookshop/b:book[b:genre='Fantasy'][position() mod 4 = 1]">
                             <tr>
-                                <xsl:for-each select=". | following-sibling::book[genre='Fantasy'][position() &lt; 4]">
+                                <xsl:for-each select=". | following-sibling::b:book[b:genre='Fantasy'][position() &lt; 4]">
                                     <td>
                                         <!-- the image of the book and title will be assigned a link -->
                                         <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
-                                                <img src="{image}"/><br/>
-                                                <xsl:value-of select="title"/>
+                                                <img src="{b:image}"/><br/>
+                                                <xsl:value-of select="b:title"/>
                                             </a>
 
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
                                         
-                                        <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
+                                        <p><b>By: </b><xsl:value-of select="b:author"/></p>
+                                        <p><b>Price: </b><xsl:value-of select="b:price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -246,22 +247,22 @@
                 
                     <h2 class="genre" id="scifi">Science Fiction</h2>
                     <table class="books_display">
-                        <xsl:for-each select="bookshop/book[genre='Science Fiction'][position() mod 4 = 1]">
+                        <xsl:for-each select="bookshop/b:book[b:genre='Science Fiction'][position() mod 4 = 1]">
                             <tr>
-                                <xsl:for-each select=". | following-sibling::book[genre='Science Fiction'][position() &lt; 4]">
+                                <xsl:for-each select=". | following-sibling::b:book[b:genre='Science Fiction'][position() &lt; 4]">
                                     <td>
                                         
                                         <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
-                                                <img src="{image}"/><br/>
-                                                <xsl:value-of select="title"/>
+                                                <img src="{b:image}"/><br/>
+                                                <xsl:value-of select="b:title"/>
                                             </a>
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
                                         
-                                        <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
+                                        <p><b>By: </b><xsl:value-of select="b:author"/></p>
+                                        <p><b>Price: </b><xsl:value-of select="b:price"/></p>
 
                                     </td>
                                 </xsl:for-each>
@@ -271,14 +272,14 @@
 
                     <h2 class="genre" id="thriller">Thriller</h2>
                     <table class="books_display">
-                        <xsl:for-each select="bookshop/book[genre='Thriller'][position() mod 4 = 1]">
+                        <xsl:for-each select="bookshop/b:book[b:genre='Thriller'][position() mod 4 = 1]">
                             <tr>
-                                <xsl:for-each select=". | following-sibling::book[genre='Thriller'][position() &lt; 4]">
+                                <xsl:for-each select=". | following-sibling::b:book[b:genre='Thriller'][position() &lt; 4]">
                                     <td>
                                         <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
-                                                <img src="{image}"/><br/>
-                                                <xsl:value-of select="title"/>
+                                                <img src="{b:image}"/><br/>
+                                                <xsl:value-of select="b:title"/>
                                                 
                                             </a>
 
@@ -286,8 +287,8 @@
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
                                     
-                                        <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
+                                        <p><b>By: </b><xsl:value-of select="b:author"/></p>
+                                        <p><b>Price: </b><xsl:value-of select="b:price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -296,21 +297,21 @@
 
                     <h2 class="genre" id="romance">Romance</h2>
                     <table class="books_display">
-                        <xsl:for-each select="bookshop/book[genre='Romance'][position() mod 4 = 1]">
+                        <xsl:for-each select="bookshop/b:book[b:genre='Romance'][position() mod 4 = 1]">
                             <tr>
-                                <xsl:for-each select=". | following-sibling::book[genre='Romance'][position() &lt; 4]">
+                                <xsl:for-each select=". | following-sibling::b:book[b:genre='Romance'][position() &lt; 4]">
                                     <td>
                                     <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
-                                                <img src="{image}"/><br/>
-                                                <xsl:value-of select="title"/>
+                                                <img src="{b:image}"/><br/>
+                                                <xsl:value-of select="b:title"/>
                                             </a>
 
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
-                                        <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
+                                        <p><b>By: </b><xsl:value-of select="b:author"/></p>
+                                        <p><b>Price: </b><xsl:value-of select="b:price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -328,21 +329,21 @@
                 <div style="text-align: center;margin: 0px auto;" class="caption">
                     <h2 class="genre" id="parenting">Parenting and Relationships</h2>
                     <table class="books_display">
-                        <xsl:for-each select="bookshop/book[genre='Parenting and Relationships'][position() mod 4 = 1]">
+                        <xsl:for-each select="bookshop/b:book[b:genre='Parenting and Relationships'][position() mod 4 = 1]">
                             <tr>
-                                <xsl:for-each select=". | following-sibling::book[genre='Parenting and Relationships'][position() &lt; 4]">
+                                <xsl:for-each select=". | following-sibling::b:book[b:genre='Parenting and Relationships'][position() &lt; 4]">
                                     <td>
                                         <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
-                                                <img src="{image}"/><br/>
-                                                <xsl:value-of select="title"/>
+                                                <img src="{b:image}"/><br/>
+                                                <xsl:value-of select="b:title"/>
                                             </a>
 
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
-                                        <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
+                                        <p><b>By: </b><xsl:value-of select="b:author"/></p>
+                                        <p><b>Price: </b><xsl:value-of select="b:price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -351,21 +352,21 @@
                 
                     <h2 class="genre" id="business">Business &amp; Money</h2>
                     <table class="books_display">
-                        <xsl:for-each select="bookshop/book[genre='Business &amp; Money'][position() mod 4 = 1]">
+                        <xsl:for-each select="bookshop/b:book[b:genre='Business &amp; Money'][position() mod 4 = 1]">
                             <tr>
-                                <xsl:for-each select=". | following-sibling::book[genre='Business &amp; Money'][position() &lt; 4]">
+                                <xsl:for-each select=". | following-sibling::b:book[b:genre='Business &amp; Money'][position() &lt; 4]">
                                     <td>
                                         <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
-                                                <img src="{image}"/><br/>
-                                                <xsl:value-of select="title"/>
+                                                <img src="{b:image}"/><br/>
+                                                <xsl:value-of select="b:title"/>
                                             </a>
 
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
-                                        <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
+                                        <p><b>By: </b><xsl:value-of select="b:author"/></p>
+                                        <p><b>Price: </b><xsl:value-of select="b:price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -375,21 +376,21 @@
 
                     <h2 class="genre" id="history">History</h2>
                     <table class="books_display">
-                        <xsl:for-each select="bookshop/book[genre='History'][position() mod 4 = 1]">
+                        <xsl:for-each select="bookshop/b:book[b:genre='History'][position() mod 4 = 1]">
                             <tr>
-                                <xsl:for-each select=". | following-sibling::book[genre='History'][position() &lt; 4]">
+                                <xsl:for-each select=". | following-sibling::b:book[b:genre='History'][position() &lt; 4]">
                                     <td>
                                         <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
-                                                <img src="{image}"/><br/>
-                                                <xsl:value-of select="title"/>
+                                                <img src="{b:image}"/><br/>
+                                                <xsl:value-of select="b:title"/>
                                             </a>
 
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
-                                        <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
+                                        <p><b>By: </b><xsl:value-of select="b:author"/></p>
+                                        <p><b>Price: </b><xsl:value-of select="b:price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -399,21 +400,21 @@
                 
                     <h2 class="genre" id="religion">Religion and Spirituality</h2>
                     <table class="books_display">
-                        <xsl:for-each select="bookshop/book[genre='Religion and Spirituality'][position() mod 4 = 1]">
+                        <xsl:for-each select="bookshop/b:book[b:genre='Religion and Spirituality'][position() mod 4 = 1]">
                             <tr>
-                                <xsl:for-each select=". | following-sibling::book[genre='Religion and Spirituality'][position() &lt; 4]">
+                                <xsl:for-each select=". | following-sibling::b:book[b:genre='Religion and Spirituality'][position() &lt; 4]">
                                     <td>
                                         <div class="book_link">
                                             <a href="#{generate-id()}" class="link">
-                                                <img src="{image}"/><br/>
-                                                <xsl:value-of select="title"/>
+                                                <img src="{b:image}"/><br/>
+                                                <xsl:value-of select="b:title"/>
                                             </a>
 
                                             <!-- When cursor will hover, a box with 'View Details' will appear and clicking on it will open the pop up -->
                                             <a href="#{generate-id()}" class="link_button">View Details</a>
                                         </div>
-                                        <p><b>By: </b><xsl:value-of select="author"/></p>
-                                        <p><b>Price: </b><xsl:value-of select="price"/></p>
+                                        <p><b>By: </b><xsl:value-of select="b:author"/></p>
+                                        <p><b>Price: </b><xsl:value-of select="b:price"/></p>
                                     </td>
                                 </xsl:for-each>
                             </tr>
@@ -469,7 +470,7 @@
             </div>
             
             <!-- loops over every book once and creates one popup for each -->
-            <xsl:for-each select="bookshop/book">
+            <xsl:for-each select="bookshop/b:book">
 
                 <!-- id is the same as the value generate-id() given to the links when selecting the books -->
                 <!-- So clicking 'View Details' makes this popup the target and the css from books.css will display it -->
@@ -480,20 +481,20 @@
                         <a href="#" class="close">✕</a>
 
                         <!-- shows the cover page and respective author, genre, description, price according to id -->
-                        <img src="{image}"/>
+                        <img src="{b:image}"/>
 
                         <div>
 
-                            <h2><xsl:value-of select="title"/></h2>
+                            <h2><xsl:value-of select="b:title"/></h2>
                             <xsl:if test="@new='yes'"><span style="color:gold;">★ New Arrival</span><br/></xsl:if>
-                            <p><b>Author: </b><xsl:value-of select="author"/></p>
-                            <p><b>Genre: </b><xsl:value-of select="genre"/></p>
-                            <p><b>Description: </b><xsl:value-of select="description"/></p>
+                            <p><b>Author: </b><xsl:value-of select="b:author"/></p>
+                            <p><b>Genre: </b><xsl:value-of select="b:genre"/></p>
+                            <p><b>Description: </b><xsl:value-of select="b:description"/></p>
 
                             <!-- adding to cart button next to price-->
                             <div class="buy-row">
-                                <span class="price"><b>Price: </b><xsl:value-of select="price"/></span>
-                                <button class="add-btn" data-title="{title}" data-price="{substring-after(price, '$')}">
+                                <span class="price"><b>Price: </b><xsl:value-of select="b:price"/></span>
+                                <button class="add-btn" data-title="{b:title}" data-price="{substring-after(b:price, '$')}">
                                     add to cart
                                 </button>
                             </div>
