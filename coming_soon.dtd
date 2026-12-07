@@ -1,5 +1,10 @@
+<!-- ROOT comingsoon expects one or more upcoming_book -->
 <!ELEMENT comingsoon (upcoming_book+)>
+
+<!-- Each upcoming_book must list its details in this exact order -->
 <!ELEMENT upcoming_book (title, author, genre, description, releaseDate, image)>
+
+<!--Elements should be text only-->
 <!ELEMENT title (#PCDATA)>
 <!ELEMENT author (first_name,last_name)>
 <!ELEMENT first_name (#PCDATA)>
@@ -8,6 +13,7 @@
 <!ELEMENT description (#PCDATA)>
 <!ELEMENT releaseDate (#PCDATA)>
 <!ELEMENT image (#PCDATA)>
+
 
 <!ATTLIST upcoming_book 
     type (fiction | non-fiction) #REQUIRED
