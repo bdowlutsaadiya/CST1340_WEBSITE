@@ -1,21 +1,28 @@
+
 <!-- ROOT comingsoon expects one or more upcoming_book -->
-<!ELEMENT comingsoon (upcoming_book+)>
+<!ELEMENT cs:comingsoon (cs:upcoming_book+)>
+
+<!-- the namespace URI is fixed, so the XML cannot change it -->
+<!ATTLIST cs:comingsoon xmlns:cs CDATA #FIXED "http://www.dasibookstore.com/comingsoon">
 
 <!-- Each upcoming_book must list its details in this exact order -->
-<!ELEMENT upcoming_book (title, author, genre, description, releaseDate?, image)>
+<!ELEMENT cs:upcoming_book (cs:title, cs:author, cs:genre, cs:description, cs:releaseDate?, cs:image, cs:preorder?)>
 
 <!--Elements should be text only-->
-<!ELEMENT title (#PCDATA)>
-<!ELEMENT author (first_name,last_name)>
-<!ELEMENT first_name (#PCDATA)>
-<!ELEMENT last_name (#PCDATA)>
-<!ELEMENT genre (#PCDATA)>
-<!ELEMENT description (#PCDATA)>
-<!ELEMENT releaseDate (#PCDATA)>
-<!ELEMENT image (#PCDATA)>
+<!ELEMENT cs:title (#PCDATA)>
 
+<!--CONTAINER-->
+<!ELEMENT cs:author (cs:first_name,cs:last_name)>
+<!ELEMENT cs:first_name (#PCDATA)>
+<!ELEMENT cs:last_name (#PCDATA)>
+<!ELEMENT cs:genre (#PCDATA)>
+<!ELEMENT cs:description (#PCDATA)>
+<!ELEMENT cs:releaseDate (#PCDATA)>
+<!ELEMENT cs:image (#PCDATA)>
+<!ELEMENT cs:preorder EMPTY>
 
-<!ATTLIST upcoming_book 
+<!--ATTRIBUTES-->
+<!ATTLIST cs:upcoming_book 
     type (fiction | non-fiction) #REQUIRED
     section (new | not_new) #REQUIRED>
 

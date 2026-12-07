@@ -2,142 +2,143 @@
 <!-- stores data for comingsoon whereby each upcoming_book is a record-->
 
 <!-- links coming_soon.xml to coming_soon.dtd so that it can check the correct structure -->
-<!DOCTYPE comingsoon SYSTEM "coming_soon.dtd">
+<!DOCTYPE cs:comingsoon SYSTEM "coming_soon.dtd">
 
 <!-- tells the drowser to display coming_soon.xml using the template in coming_soon.xsl -->
 <?xml-stylesheet type="text/xsl" href="coming_soon.xsl"?>
 
 <!-- ROOT ELEMENT is coming soon -->
-<comingsoon>
+<cs:comingsoon xmlns:cs="http://www.dasibookstore.com/comingsoon">
 
     <!-- upcoming_books have type: fiction and section: new or not_new for genres that 
     already in the bookshop and genre that is being introduced -->
-    <upcoming_book type="fiction" section="not_new" >
-        <title>Once Upon a Broken Heart</title>
-        <author>
-            <first_name>Stephanie</first_name>
-            <last_name>Garber</last_name>
-        </author>
-        <genre>Fantasy</genre>
-        <description>Magical bargains, enchanted objects and a dark fairytale atmosphere, 
-            come discover the secrets and curses of the Magnificent North</description>
-        <releaseDate>1 January 2027</releaseDate>
-        <image>images/once_upon_a_broken_heart.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>The Lord of the Rings</title>
-        <author>
-            <first_name>J.R.R.</first_name>
-            <last_name>Tolkien</last_name>
-        </author>
-        <genre>Fantasy</genre>
-        <description>This epic sequel to The Hobbit follows Frodo Baggins on a perilous 
-        mission to destroy the One Ring.</description>
+    <cs:upcoming_book type="fiction" section="not_new" >
+        <cs:title>Once Upon a Broken Heart</cs:title>
+        <cs:author>
+            <cs:first_name>Stephanie</cs:first_name>
+            <cs:last_name>Garber</cs:last_name>
+        </cs:author>
+        <cs:genre>Fantasy</cs:genre>
+        <cs:description>Magical bargains, enchanted objects and a dark fairytale atmosphere, 
+            come discover the secrets and curses of the Magnificent North</cs:description>
+        <cs:releaseDate>1 January 2027</cs:releaseDate>
+        <cs:image>images/once_upon_a_broken_heart.jpg</cs:image>
+        <cs:preorder/>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>The Lord of the Rings</cs:title>
+        <cs:author>
+            <cs:first_name>J.R.R.</cs:first_name>
+            <cs:last_name>Tolkien</cs:last_name>
+        </cs:author>
+        <cs:genre>Fantasy</cs:genre>
+        <cs:description>This epic sequel to The Hobbit follows Frodo Baggins on a perilous 
+        mission to destroy the One Ring.</cs:description>
 
         <!-- No releaseing date decided yet -->
-        <releaseDate></releaseDate>
-        <image>images/lord_of_the_rings.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>The Hobbit</title>
-        <author>
-            <first_name>J.R.R.</first_name>
-            <last_name>Tolkien</last_name>
-        </author>
-        <genre>Fantasy</genre>
-        <description>A comfort-loving hobbit named Bilbo Baggins 
-            is swept into a dangerous quest by a wizard and a company of dwarves.</description>
-        <releaseDate>1 January 2027</releaseDate>
-        <image>images/the_hobbit.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>Harry Potter and the Philosopher's Stone</title>
-        <author>
-            <first_name>J.K.</first_name>
-            <last_name>Rowling</last_name>
-        </author>
-        <genre>Fantasy</genre>
-        <description>An orphaned eleven-year-old boy discovers that he is actually a famous wizard. 
+        <cs:releaseDate></cs:releaseDate>
+        <cs:image>images/lord_of_the_rings.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>The Hobbit</cs:title>
+        <cs:author>
+            <cs:first_name>J.R.R.</cs:first_name>
+            <cs:last_name>Tolkien</cs:last_name>
+        </cs:author>
+        <cs:genre>Fantasy</cs:genre>
+        <cs:description>A comfort-loving hobbit named Bilbo Baggins 
+            is swept into a dangerous quest by a wizard and a company of dwarves.</cs:description>
+        <cs:releaseDate>1 January 2027</cs:releaseDate>
+        <cs:image>images/the_hobbit.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>Harry Potter and the Philosopher's Stone</cs:title>
+        <cs:author>
+            <cs:first_name>J.K.</cs:first_name>
+            <cs:last_name>Rowling</cs:last_name>
+        </cs:author>
+        <cs:genre>Fantasy</cs:genre>
+        <cs:description>An orphaned eleven-year-old boy discovers that he is actually a famous wizard. 
             He leaves his abusive relatives to attend Hogwarts School of Witchcraft and Wizardry, 
-            where he uncovers a dark plot regarding a magical stone.</description>
-        <releaseDate>31 January 2027</releaseDate>
-        <image>images/harry_potter.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>The Chronicles of Narnia</title>
-        <author>
-            <first_name>C.S.</first_name>
-            <last_name>Lewis</last_name>
-        </author>
-        <genre>Fantasy</genre>
-        <description>This series begins when four siblings step through a magical wardrobe 
+            where he uncovers a dark plot regarding a magical stone.</cs:description>
+        <cs:releaseDate>31 January 2027</cs:releaseDate>
+        <cs:image>images/harry_potter.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>The Chronicles of Narnia</cs:title>
+        <cs:author>
+            <cs:first_name>C.S.</cs:first_name>
+            <cs:last_name>Lewis</cs:last_name>
+        </cs:author>
+        <cs:genre>Fantasy</cs:genre>
+        <cs:description>This series begins when four siblings step through a magical wardrobe 
             into the frozen land of Narnia. Alongside the noble lion Aslan,
-            they fight to break the eternal winter imposed by the evil White Witch.</description>
-        <releaseDate>1 February 2027</releaseDate>
-        <image>images/narnia.jpg</image>
-    </upcoming_book>
+            they fight to break the eternal winter imposed by the evil White Witch.</cs:description>
+        <cs:releaseDate>1 February 2027</cs:releaseDate>
+        <cs:image>images/narnia.jpg</cs:image>
+    </cs:upcoming_book>
 
-    <upcoming_book type="fiction" section="not_new">
-        <title>The Love Hypothesis</title>
-        <author>
-            <first_name>Ali</first_name>
-            <last_name>Hazelwood</last_name>
-        </author>
-        <genre>Romance</genre>
-        <description>A third-year Ph.D. candidate resorts to fake-dating a notoriously moody biology professor 
-            to convince her best friend that she is in a happy relationship.</description>
-        <releaseDate>28 December 2026</releaseDate>
-        <image>images/love_hypothesis.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>A Court of Thorns and Roses</title>
-        <author>
-            <first_name>Sarah J.</first_name>
-            <last_name>Maas</last_name>
-        </author>
-        <genre>Romance</genre>
-        <description>A young human huntress kills a wolf in the woods and is dragged into a dangerous,
-             magical faerie realm as punishment. </description>
-        <releaseDate>1 March 2027</releaseDate>
-        <image>images/court_of_thorns_and_roses.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>Things We Never Got Over</title>
-        <author>
-            <first_name>Lucy</first_name>
-            <last_name>Score</last_name>
-        </author>
-        <genre>Romance</genre>
-        <description>A runaway bride flees her life and arrives in a 
-            rough-around-the-edges small town to rescue her estranged twin sister.</description>
-        <releaseDate>27 April 2027</releaseDate>
-        <image>images/things_we_never_got_over.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>Twisted Love</title>
-        <author>
-            <first_name>Ana</first_name>
-            <last_name>Huang</last_name>
-        </author>
-        <genre>Romance</genre>
-        <description>A college student with a traumatic past finds herself under the protection 
-            of her overprotective brother's best friend.</description>
-        <releaseDate>1 January 2027</releaseDate>
-        <image>images/twisted_love.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>It Ends with Us</title>
-        <author>
-            <first_name>Colleen</first_name>
-            <last_name>Hoover</last_name>
-        </author>
-        <genre>Romance</genre>
-        <description>A hardworking boutique owner builds a life in Boston and falls for a brilliant, ambitious neurosurgeon. 
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>The Love Hypothesis</cs:title>
+        <cs:author>
+            <cs:first_name>Ali</cs:first_name>
+            <cs:last_name>Hazelwood</cs:last_name>
+        </cs:author>
+        <cs:genre>Romance</cs:genre>
+        <cs:description>A third-year Ph.D. candidate resorts to fake-dating a notoriously moody biology professor 
+            to convince her best friend that she is in a happy relationship.</cs:description>
+        <cs:releaseDate>28 December 2026</cs:releaseDate>
+        <cs:image>images/love_hypothesis.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>A Court of Thorns and Roses</cs:title>
+        <cs:author>
+            <cs:first_name>Sarah J.</cs:first_name>
+            <cs:last_name>Maas</cs:last_name>
+        </cs:author>
+        <cs:genre>Romance</cs:genre>
+        <cs:description>A young human huntress kills a wolf in the woods and is dragged into a dangerous,
+            magical faerie realm as punishment. </cs:description>
+        <cs:releaseDate>1 March 2027</cs:releaseDate>
+        <cs:image>images/court_of_thorns_and_roses.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>Things We Never Got Over</cs:title>
+        <cs:author>
+            <cs:first_name>Lucy</cs:first_name>
+            <cs:last_name>Score</cs:last_name>
+        </cs:author>
+        <cs:genre>Romance</cs:genre>
+        <cs:description>A runaway bride flees her life and arrives in a 
+            rough-around-the-edges small town to rescue her estranged twin sister.</cs:description>
+        <cs:releaseDate>27 April 2027</cs:releaseDate>
+        <cs:image>images/things_we_never_got_over.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>Twisted Love</cs:title>
+        <cs:author>
+            <cs:first_name>Ana</cs:first_name>
+            <cs:last_name>Huang</cs:last_name>
+        </cs:author>
+        <cs:genre>Romance</cs:genre>
+        <cs:description>A college student with a traumatic past finds herself under the protection 
+            of her overprotective brother's best friend.</cs:description>
+        <cs:releaseDate>1 January 2027</cs:releaseDate>
+        <cs:image>images/twisted_love.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>It Ends with Us</cs:title>
+        <cs:author>
+            <cs:first_name>Colleen</cs:first_name>
+            <cs:last_name>Hoover</cs:last_name>
+        </cs:author>
+        <cs:genre>Romance</cs:genre>
+        <cs:description>A hardworking boutique owner builds a life in Boston and falls for a brilliant, ambitious neurosurgeon. 
             As his hidden abusive tendencies mirror her own painful childhood memories, 
-            her first love re-enters her life and forces her to make a devastating choice.</description>
-        <releaseDate>25 January 2027</releaseDate>
-        <image>images/it_ends_with_us.jpg</image>
-    </upcoming_book>
+            her first love re-enters her life and forces her to make a devastating choice.</cs:description>
+        <cs:releaseDate>25 January 2027</cs:releaseDate>
+        <cs:image>images/it_ends_with_us.jpg</cs:image>
+    </cs:upcoming_book>
 
 
 
@@ -145,155 +146,156 @@
 
 
 
-    <upcoming_book type="fiction" section="not_new">
-        <title>The Girl with the Dragon Tattoo</title>
-        <author>
-            <first_name>Stieg</first_name>
-            <last_name>Larsson</last_name>
-        </author>
-        <genre>Thriller</genre>
-        <description>A disgraced journalist and a brilliant hacker investigate a decades-old family disappearance.</description>
-        <releaseDate>12 January 2027</releaseDate>
-        <image>images/dragon_tattoo.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>A Good Girl's Guide to Murder</title>
-        <author>
-            <first_name>Holly</first_name>
-            <last_name>Jackson</last_name>
-        </author>
-        <genre>Thriller</genre>
-        <description>A high school senior reopens a closed local murder case for her capstone project.</description>
-        <releaseDate>1 January 2027</releaseDate>
-        <image>images/a_good_girl_guide_to_murder.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>The Hunger Games Trilogy</title>
-        <author>
-            <first_name>Suzanne</first_name>
-            <last_name>Collins</last_name>
-        </author>
-        <genre>Thriller</genre>
-        <description>In a brutal future where twenty-four teens are forced into a televised fight to the death,
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>The Girl with the Dragon Tattoo</cs:title>
+        <cs:author>
+            <cs:first_name>Stieg</cs:first_name>
+            <cs:last_name>Larsson</cs:last_name>
+        </cs:author>
+        <cs:genre>Thriller</cs:genre>
+        <cs:description>A disgraced journalist and a brilliant hacker investigate a decades-old family disappearance.</cs:description>
+        <cs:releaseDate>12 January 2027</cs:releaseDate>
+        <cs:image>images/dragon_tattoo.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>A Good Girl's Guide to Murder</cs:title>
+        <cs:author>
+            <cs:first_name>Holly</cs:first_name>
+            <cs:last_name>Jackson</cs:last_name>
+        </cs:author>
+        <cs:genre>Thriller</cs:genre>
+        <cs:description>A high school senior reopens a closed local murder case for her capstone project.</cs:description>
+        <cs:releaseDate>1 January 2027</cs:releaseDate>
+        <cs:image>images/a_good_girl_guide_to_murder.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>The Hunger Games Trilogy</cs:title>
+        <cs:author>
+            <cs:first_name>Suzanne</cs:first_name>
+            <cs:last_name>Collins</cs:last_name>
+        </cs:author>
+        <cs:genre>Thriller</cs:genre>
+        <cs:description>In a brutal future where twenty-four teens are forced into a televised fight to the death,
             sixteen year old Katniss Everdeen volunteers to save her sister and must outsmart a ruthless government
             to survive.
-        </description>
-        <releaseDate>12 January 2027</releaseDate>
-        <image>images/the_hunger_games.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>Dark Matter</title>
-        <author>
-            <first_name>Blake</first_name>
-            <last_name>Crouch</last_name>
-        </author>
-        <genre>Thriller</genre>
-        <description>A physicist is abducted and wakes up in an alternate version of his life.</description>
-        <releaseDate>20 February 2027</releaseDate>
-        <image>images/dark_matter.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="not_new">
-        <title>Escape Room</title>
-        <author>
-            <first_name>Maren</first_name>
-            <last_name>Stoffels</last_name>
-        </author>
-        <genre>Thriller</genre>
-        <description>Four teenagers sign up for a fun Friday night escape room challenge, 
+        </cs:description>
+        <cs:releaseDate>12 January 2027</cs:releaseDate>
+        <cs:image>images/the_hunger_games.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>Dark Matter</cs:title>
+        <cs:author>
+            <cs:first_name>Blake</cs:first_name>
+            <cs:last_name>Crouch</cs:last_name>
+        </cs:author>
+        <cs:genre>Thriller</cs:genre>
+        <cs:description>A physicist is abducted and wakes up in an alternate version of his life.</cs:description>
+        <cs:releaseDate>20 February 2027</cs:releaseDate>
+        <cs:image>images/dark_matter.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="not_new">
+        <cs:title>Escape Room</cs:title>
+        <cs:author>
+            <cs:first_name>Maren</cs:first_name>
+            <cs:last_name>Stoffels</cs:last_name>
+        </cs:author>
+        <cs:genre>Thriller</cs:genre>
+        <cs:description>Four teenagers sign up for a fun Friday night escape room challenge, 
             only to discover the Games Master has locked the doors with no intention of ever letting them out.
-        </description>
-        <releaseDate>15 March 2027</releaseDate>
-        <image>images/escape_room.jpg</image>
-    </upcoming_book>
+        </cs:description>
+        <cs:releaseDate>15 March 2027</cs:releaseDate>
+        <cs:image>images/escape_room.jpg</cs:image>
+    </cs:upcoming_book>
 
     <!-- New section -->
-    <upcoming_book type="fiction" section="new">
-        <title>One Piece (Vol 1-10)</title>
-        <author>
-            <first_name>Eiichiro</first_name>
-            <last_name>Oda</last_name>
-        </author>
-        <genre>Action</genre>
-        <description>Join Monkey D. Luffy and his crew, the Straw Hat Pirates, in search of the legendary One Piece.</description>
-        <releaseDate>15 January 2027</releaseDate>
-        <image>images/one_piece.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="new">
-        <title>Fullmetal Alchemist (Vol 1-10)</title>
-        <author>
-            <first_name>Hiromu</first_name>
-            <last_name>Arakawa</last_name>
-        </author>
-        <genre>Action</genre>
-        <description>Two alchemist brothers seek the Philosopher's Stone to restore their bodies.</description>
-        <releaseDate>15 January 2027</releaseDate>
-        <image>images/fullmetal.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="new">
-        <title>Attack on Titan (Vol 1-10)</title>
-        <author>
-            <first_name>Hajime</first_name>
-            <last_name>Isayama</last_name>
-        </author>
-        <genre>Action</genre>
-        <description>Humanity fights for survival behind giant walls against man-eating Titans</description>
-        <releaseDate>15 January 2027</releaseDate>
-        <image>images/attack_on_titan.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="new">
-        <title>Jujutsu Kaisen (Vol 1-10)</title>
-        <author>
-            <first_name>Gege</first_name>
-            <last_name>Akutami</last_name>
-        </author>
-        <genre>Action</genre>
-        <description>Sorcerers battle cursed spirits born from negative human emotions.</description>
-        <releaseDate>15 January 2027</releaseDate>
-        <image>images/jujutsu_kaisen.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="new">
-        <title>Chainsaw Man (Vol 1-10)</title>
-        <author>
-            <first_name>Tatsuki</first_name>
-            <last_name>Fujimoto</last_name>
-        </author>
-        <genre>Action</genre>
-        <description>A down on his luck young man merges with a chainsaw devil and hunts monsters.</description>
-        <releaseDate>15 January 2027</releaseDate>
-        <image>images/chainsaw_man.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="new">
-        <title>SpyxFamily (Vol 1-10)</title>
-        <author>
-            <first_name>Tatsuya</first_name>
-            <last_name>Endo</last_name>
-        </author>
-        <genre>Action</genre>
-        <description>A spy, an assassin and a telepathic child form a fake family for a secret mission.</description>
-        <releaseDate>15 January 2027</releaseDate>
-        <image>images/spyxfamily.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="new">
-        <title>Demon Slayer: Kimetsu no Yaiba (Vol 1-10)</title>
-        <author>
-            <first_name>Koyoharu</first_name>
-            <last_name>Gotouge</last_name>
-        </author>
-        <genre>Action</genre>
-        <description>Tanjiro Kamado joins the Demon Slayer Corps to find a cure for his sister who turned into a demon</description>
-        <releaseDate>15 January 2027</releaseDate>
-        <image>images/demon_slayer.jpg</image>
-    </upcoming_book>
-    <upcoming_book type="fiction" section="new">
-        <title>Gurren Lagann (Vol 1-10)</title>
-        <author>
-            <first_name>Kotaro</first_name>
-            <last_name>Mori</last_name>
-        </author>
-        <genre>Action</genre>
-        <description>Two underground brothers break the surface in a giant drill-powered robot to
-             liberate humanity from oppressive beastmen and cosmic threats.</description>
-        <releaseDate>15 January 2027</releaseDate>
-        <image>images/gurren_lagann.jpg</image>
-    </upcoming_book>
-</comingsoon>
+    <cs:upcoming_book type="fiction" section="new">
+        <cs:title>One Piece (Vol 1-10)</cs:title>
+        <cs:author>
+            <cs:first_name>Eiichiro</cs:first_name>
+            <cs:last_name>Oda</cs:last_name>
+        </cs:author>
+        <cs:genre>Action</cs:genre>
+        <cs:description>Join Monkey D. Luffy and his crew, the Straw Hat Pirates, in search of the legendary One Piece.</cs:description>
+        <cs:releaseDate>15 January 2027</cs:releaseDate>
+        <cs:image>images/one_piece.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="new">
+        <cs:title>Fullmetal Alchemist (Vol 1-10)</cs:title>
+        <cs:author>
+            <cs:first_name>Hiromu</cs:first_name>
+            <cs:last_name>Arakawa</cs:last_name>
+        </cs:author>
+        <cs:genre>Action</cs:genre>
+        <cs:description>Two alchemist brothers seek the Philosopher's Stone to restore their bodies.</cs:description>
+        <cs:releaseDate>15 January 2027</cs:releaseDate>
+        <cs:image>images/fullmetal.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="new">
+        <cs:title>Attack on Titan (Vol 1-10)</cs:title>
+        <cs:author>
+            <cs:first_name>Hajime</cs:first_name>
+            <cs:last_name>Isayama</cs:last_name>
+        </cs:author>
+        <cs:genre>Action</cs:genre>
+        <cs:description>Humanity fights for survival behind giant walls against man-eating Titans</cs:description>
+        <cs:releaseDate>15 January 2027</cs:releaseDate>
+        <cs:image>images/attack_on_titan.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="new">
+        <cs:title>Jujutsu Kaisen (Vol 1-10)</cs:title>
+        <cs:author>
+            <cs:first_name>Gege</cs:first_name>
+            <cs:last_name>Akutami</cs:last_name>
+        </cs:author>
+        <cs:genre>Action</cs:genre>
+        <cs:description>Sorcerers battle cursed spirits born from negative human emotions.</cs:description>
+        <cs:releaseDate>15 January 2027</cs:releaseDate>
+        <cs:image>images/jujutsu_kaisen.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="new">
+        <cs:title>Chainsaw Man (Vol 1-10)</cs:title>
+        <cs:author>
+            <cs:first_name>Tatsuki</cs:first_name>
+            <cs:last_name>Fujimoto</cs:last_name>
+        </cs:author>
+        <cs:genre>Action</cs:genre>
+        <cs:description>A down on his luck young man merges with a chainsaw devil and hunts monsters.</cs:description>
+        <cs:releaseDate>15 January 2027</cs:releaseDate>
+        <cs:image>images/chainsaw_man.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="new">
+        <cs:title>SpyxFamily (Vol 1-10)</cs:title>
+        <cs:author>
+            <cs:first_name>Tatsuya</cs:first_name>
+            <cs:last_name>Endo</cs:last_name>
+        </cs:author>
+        <cs:genre>Action</cs:genre>
+        <cs:description>A spy, an assassin and a telepathic child form a fake family for a secret mission.</cs:description>
+        <cs:releaseDate>15 January 2027</cs:releaseDate>
+        <cs:image>images/spyxfamily.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="new">
+        <cs:title>Demon Slayer: Kimetsu no Yaiba (Vol 1-10)</cs:title>
+        <cs:author>
+            <cs:first_name>Koyoharu</cs:first_name>
+            <cs:last_name>Gotouge</cs:last_name>
+        </cs:author>
+        <cs:genre>Action</cs:genre>
+        <cs:description>Tanjiro Kamado joins the Demon Slayer Corps to find a cure for his sister who turned into a demon</cs:description>
+        <cs:releaseDate>15 January 2027</cs:releaseDate>
+        <cs:image>images/demon_slayer.jpg</cs:image>
+    </cs:upcoming_book>
+    <cs:upcoming_book type="fiction" section="new">
+        <cs:title>Gurren Lagann (Vol 1-10)</cs:title>
+        <cs:author>
+            <cs:first_name>Kotaro</cs:first_name>
+            <cs:last_name>Mori</cs:last_name>
+        </cs:author>
+        <cs:genre>Action</cs:genre>
+        <cs:description>Two underground brothers break the surface in a giant drill-powered robot to
+            liberate humanity from oppressive beastmen and cosmic threats.</cs:description>
+        <cs:releaseDate>15 January 2027</cs:releaseDate>
+        <cs:image>images/gurren_lagann.jpg</cs:image>
+    </cs:upcoming_book>
+    
+</cs:comingsoon>
