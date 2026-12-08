@@ -1,17 +1,23 @@
-<!--ROOT bookshop expects one or more books-->
-<!ELEMENT bookshop (book+)>
+<!--ROOT bookshop containing one or more books-->
+<!ELEMENT bookshop (b:book+)>
+<!-- FIXED namespace declaration for books -->
+<!ATTLIST bookshop 
+    xmlns:b CDATA #FIXED "http://www.dasibookstore.com/books">
 
+<!--VOCABULARY FOR BOOKS: elements belonging to the book namespace-->
 <!-- Each book must list its details in this exact order-->
-<!ELEMENT book (title, author, genre, description, price,image)>
+<!ELEMENT b:book (b:title, b:author, b:genre, b:description, b:price,b:image, b:review?)>
 
-<!--Elements should be text only-->
-<!ELEMENT title (#PCDATA)>
-<!ELEMENT author (#PCDATA)>
-<!ELEMENT genre (#PCDATA)>
-<!ELEMENT description (#PCDATA)>
-<!ELEMENT price (#PCDATA)>
-<!ELEMENT image (#PCDATA)>
+<!--Data elements containing text data-->
+<!ELEMENT b:title (#PCDATA)>
+<!ELEMENT b:author (#PCDATA)>
+<!ELEMENT b:genre (#PCDATA)>
+<!ELEMENT b:description (#PCDATA)>
+<!ELEMENT b:price (#PCDATA)>
+<!ELEMENT b:image (#PCDATA)>
+<!ELEMENT b:review EMPTY>
 
-<!ATTLIST book
+<!--ATTRIBUTES FOR BOOK: type is mandatory, new is optional with default value "no"-->
+<!ATTLIST b:book
     type (fiction | non-fiction) #REQUIRED
     new (yes | no) "no">
