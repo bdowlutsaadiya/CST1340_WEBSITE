@@ -21,6 +21,7 @@
         <b:description>A young woman bargains with a demon to save her brothers.</b:description>
         <b:price>$14</b:price>
         <b:image>images/reap_and_sow.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>Under the Iron Sky</b:title>
@@ -29,6 +30,7 @@
         <b:description>A captured war commander falls for the enemy soldier holding her.</b:description>
         <b:price>$15</b:price>
         <b:image>images/under_the_iron_sky.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>The Lost Guardian</b:title>
@@ -37,6 +39,7 @@
         <b:description>A museum researcher races through Peru to break an ancient Incan curse.</b:description>
         <b:price>$12</b:price>
         <b:image>images/the_lost_guardian.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>The Memory of Borrowed Books</b:title>
@@ -45,6 +48,7 @@
         <b:description>A librarian finds a magical hidden room that could save her library.</b:description>
         <b:price>$8</b:price>
         <b:image>images/the_memory_of_borrowed_books.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>The Stolen Crown</b:title>
@@ -53,6 +57,7 @@
         <b:description>Two shipwrecked rivals must work together to find their way home.</b:description>
         <b:price>$10</b:price>
         <b:image>images/the_stolen_crown.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>Strange Lights</b:title>
@@ -61,6 +66,7 @@
         <b:description>A paranormal investigator protects her adopted Chupacabra toddler from a secret agency.</b:description>
         <b:price>$13</b:price>
         <b:image>images/strange_lights.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>The Book of the Dead</b:title>
@@ -69,6 +75,7 @@
         <b:description>Short stories exploring death and what might come after.</b:description>
         <b:price>$23</b:price>
         <b:image>images/the_book_of_the_dead.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="yes">
         <b:title>Sea of Tranquility</b:title>
@@ -77,6 +84,7 @@
         <b:description>A detective investigates a strange event that links lives across 500 years.</b:description>
         <b:price>$13</b:price>
         <b:image>images/sea_of_tranquility.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>As We Fall Through Time</b:title>
@@ -85,6 +93,7 @@
         <b:description>Time travelers try to save loved ones as history breaks apart.</b:description>
         <b:price>$10</b:price>
         <b:image>images/as_we_fall_through_time.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>Life Out of Order</b:title>
@@ -93,6 +102,7 @@
         <b:description>A young woman slips through time and sees a future she can't change.</b:description>
         <b:price>$22</b:price>
         <b:image>images/life_out_of_order.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>The Finalist</b:title>
@@ -101,6 +111,7 @@
         <b:description>Seven ballerinas compete in a cursed mansion where only one survives.</b:description>
         <b:price>$13</b:price>
         <b:image>images/the_finalist.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>My Violent Muse</b:title>
@@ -109,6 +120,7 @@
         <b:description>A struggling artist is pulled into a yearly ritual of revenge killings.</b:description>
         <b:price>$15</b:price>
         <b:image>images/my_violent_muse.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>Angels &amp; Demons</b:title>
@@ -117,6 +129,7 @@
         <b:description>A symbologist races to stop a bomb hidden in Vatican City.</b:description>
         <b:price>$24</b:price>
         <b:image>images/angels_and_demons.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="yes">
         <b:title>The Housemaid's Secret</b:title>
@@ -125,6 +138,7 @@
         <b:description>A housemaid with a dark past uncovers her employer's secret.</b:description>
         <b:price>$15</b:price>
         <b:image>images/the_housemaids_secret.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="yes">
         <b:title>The Guest List</b:title>
@@ -133,6 +147,7 @@
         <b:description>A glamorous island wedding turns deadly when a guest is found dead.</b:description>
         <b:price>$14</b:price>
         <b:image>images/the_guest_list.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="yes">
         <b:title>Broken Rival</b:title>
@@ -141,6 +156,7 @@
         <b:description>A girl stranded from the future is torn between two brothers.</b:description>
         <b:price>$12</b:price>
         <b:image>images/broken_rival.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>Love You to Death</b:title>
@@ -149,6 +165,7 @@
         <b:description>After dying, a woman gets a second chance at life and finds love with her grim reaper.</b:description>
         <b:price>$16</b:price>
         <b:image>images/love_you_to_death.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>A Court of Splintered Harmony</b:title>
@@ -157,6 +174,7 @@
         <b:description>The Night Court must reunite to fight an ancient threat.</b:description>
         <b:price>$18</b:price>
         <b:image>images/a_court_of_splintered_harmony.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>Reminders of Him</b:title>
@@ -165,6 +183,7 @@
         <b:description>A mother leaving prison fights to reconnect with her daughter.</b:description>
         <b:price>$20</b:price>
         <b:image>images/reminders_of_him.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="fiction" new="no">
         <b:title>The Night We Met</b:title>
@@ -173,6 +192,7 @@
         <b:description>A woman slowly falls for her boyfriend's best friend, who hides his feelings to protect their friendship.</b:description>
         <b:price>$15</b:price>
         <b:image>images/the_night_we_met.jpg</b:image>
+        <b:review/>
     </b:book>
 
 
@@ -183,6 +203,7 @@
         <b:description>God's messengers are walking among us.</b:description>
         <b:price>$27</b:price>
         <b:image>images/the_angels_among_us.jpg</b:image>
+        <b:review/>
     </b:book>
 
     <b:book type="non-fiction" new="no">
@@ -192,6 +213,7 @@
         <b:description>How does life go on in the face of irreconcilable loss and how can the irredeemable find redemption?</b:description>
         <b:price>$17</b:price>
         <b:image>images/return_to_the_shack.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>Dust to Dust: Aging Wisely in an Anti-Aging World</b:title>
@@ -200,6 +222,7 @@
         <b:description>A Hopeful Perspective on Aging and the Aged</b:description>
         <b:price>$11</b:price>
         <b:image>images/dust_to_dust.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>Tao Te Ching</b:title>
@@ -208,6 +231,7 @@
         <b:description>A classic Daoist text offering short, philosophical insights on harmony and natural flow.</b:description>
         <b:price>$20</b:price>
         <b:image>images/tao_te_ching.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>The Dhammapada</b:title>
@@ -216,6 +240,7 @@
         <b:description>A collection of sayings attributed to the Buddha, emphasizing ethical and philosophical principles.</b:description>
         <b:price>$15</b:price>
         <b:image>images/the_dhammapada.jpg</b:image>
+        <b:review/>
     </b:book>
 
     <b:book type="non-fiction" new="no">
@@ -225,6 +250,7 @@
         <b:description>Collin Gosselin breaks his silence to share the shocking story hidden behind the facade of a picture-perfect family.</b:description>
         <b:price>$17</b:price>
         <b:image>images/in_the_shadow_of_eight.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>Giving The Love That Heals</b:title>
@@ -233,6 +259,7 @@
         <b:description>A parenting and relationship guide about healing your own childhood wounds to build a healthier bond with your children.</b:description>
         <b:price>$15</b:price>
         <b:image>images/giving_the_love_that_heals.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>Good Inside</b:title>
@@ -241,6 +268,7 @@
         <b:description>A guide to compassionate, boundary-setting parenting that builds emotional resilience.</b:description>
         <b:price>$14</b:price>
         <b:image>images/good_inside.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>Hold Me Tight</b:title>
@@ -249,6 +277,7 @@
         <b:description>A guide to strengthening emotional bonds and resolving conflicts in relationships.</b:description>
         <b:price>$16</b:price>
         <b:image>images/hold_me_tight.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>How Not to Hate Your Husband After Kids</b:title>
@@ -257,6 +286,7 @@
         <b:description>Discover a hilariously candid story of one woman's journey to bring her post-baby marriage back from the brink.</b:description>
         <b:price>$15</b:price>
         <b:image>images/how_not_to_hate_your_husband_after_kids.jpg</b:image>
+        <b:review/>
     </b:book>
 
     <b:book type="non-fiction" new="yes">
@@ -266,6 +296,7 @@
         <b:description>A principle-centered framework for personal and interpersonal growth.</b:description>
         <b:price>$15</b:price>
         <b:image>images/habits_of_highly_effective_people.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>The Essentialism Planner</b:title>
@@ -274,6 +305,7 @@
         <b:description>A 90-Day guide to accomplishing more by doing less.</b:description>
         <b:price>$13</b:price>
         <b:image>images/essentialism.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="yes">
         <b:title>Mindset: The New Psychology of Success</b:title>
@@ -282,6 +314,7 @@
         <b:description>Discover how people's beliefs about their abilities shape their motivation, resilience, and achievements.</b:description>
         <b:price>$18</b:price>
         <b:image>images/mindset.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="yes">
         <b:title>The Lean Startup</b:title>
@@ -290,6 +323,7 @@
         <b:description>Learn as teams how to test assumptions quickly and have high adaptability based on real customer behavior</b:description>
         <b:price>$9</b:price>
         <b:image>images/the_lean_startup.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>How to Make Money in Stocks</b:title>
@@ -298,6 +332,7 @@
         <b:description>Learn to wisely invest with this bestselling investment system.</b:description>
         <b:price>$58</b:price>
         <b:image>images/how_to_make_money_in_stocks.jpg</b:image>
+        <b:review/>
     </b:book>
 
     <b:book type="non-fiction" new="no">
@@ -307,6 +342,7 @@
         <b:description>Explore the ways in which biology and history have defined us and enhanced our understanding of being human.</b:description>
         <b:price>$10</b:price>
         <b:image>images/sapiens.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>Killers of the Flower Moon</b:title>
@@ -315,6 +351,7 @@
         <b:description>The 1920s murders of wealthy Osage Nation members in Oklahoma and the early federal investigation that shaped the FBI.</b:description>
         <b:price>$14</b:price>
         <b:image>images/killers_of_the_flower_moon.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>Guns, Germs, and Steel</b:title>
@@ -323,6 +360,7 @@
         <b:description>Discover why Eurasian civilizations came to dominate other parts of the world due to environmental and geographic advantages rather than biological differences.</b:description>
         <b:price>$27</b:price>
         <b:image>images/guns_germs_and_steel.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>The Wager: A Tale of Shipwreck, Mutiny and Murder</b:title>
@@ -331,6 +369,7 @@
         <b:description>Dive into the nerve-wrecking truth behindthe 1741 wreck of the British warship HMS Wager off Patagonia.</b:description>
         <b:price>$15</b:price>
         <b:image>images/the_wager.jpg</b:image>
+        <b:review/>
     </b:book>
     <b:book type="non-fiction" new="no">
         <b:title>The Warmth of Other Suns</b:title>
@@ -339,5 +378,6 @@
         <b:description>Discover the decades-long movement of nearly six million Black Americans from the Jim Crow South to the North and West between roughly 1915 and 1970.</b:description>
         <b:price>$21</b:price>
         <b:image>images/the_warmth_of_other_suns.jpg</b:image>
+        <b:review/>
     </b:book>
 </bookshop>
