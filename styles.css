@@ -263,14 +263,14 @@ padding-top:40px
     margin-bottom:0px; /*Removes inner space below the section*/
 }
 
-.latest-books p{
+.latest-books p{ /*Styles the paragraph*/
     margin:14px auto 24px; /*Creates 14px of space above,24px below with automatic side margins*/
     line-height:1.5; /*Creates space between the lines*/
     font-size:17px;
 }
 
 
-.latest-books .btn{
+.latest-books .btn{  /*Styles the button*/
     text-decoration:none; /* Removes the default line below the link*/
     color:#4A1925;
     font-weight:bold;
@@ -281,22 +281,22 @@ padding-top:40px
     background-color:#A67C32;
     padding:15px 30px;
     letter-spacing:2px;
-    display:inline-block;
+    display:inline-block; /*Prevents the button from stretching across the section*/
 }
 /*Targets the only the caption inside the third background section*/
 .background3 .caption{
     border:6px double #A67C32;
     border-radius:14px;
     text-align:center;
-    margin:0px auto;
+    margin:0px auto; /*Removes the top and bottom margin and centres the caption horizontally*/
     background-color:rgba(245,230,204,0.5); /*Creates a tranparent background*/
-    padding:22px 30px;
+    padding:22px 30px; /*Adds 22px space above and below, 30px space on both sides*/
     box-shadow:0 4px 10px rgba(0,0,0,0.2);
     width:80%;
     box-sizing:border-box; /*Includes the padding  and border within the specified width*/
    
 }
-/*Styling the heading*/
+/*Styles the heading*/
 .background3 .caption h2{
     color:#4A1925;
     font-weight:bold;
@@ -318,25 +318,19 @@ padding-top:40px
     color:#4A1925;
     margin-left:12px;
 }
-
+/*Targets and styles the entire genre section*/
 .genre-section{
-    background-color:rgba(245,230,204,0);
+    background-color:rgba(245,230,204,0); /*Makes the background color cream*/
     padding-top:25px;
 }
-/*Style the table for the genres*/
+/*Style the table inside the genre section to organise the genre cards*/
 .genre-section table{
-    table-layout:fixed;
-    margin:0 auto; /*It centres it horizontally*/
+    table-layout:fixed;/*Prevents the width of the columns from resizing based on the length of the text*/
+    margin:0 auto; /*Removes outer space on top and bottom,automatically centres it horizontally*/
     width:80%; /* It avoids stretching across the whole section*/
     border-collapse:separate; /*It keeps the table cells separately*/
     border-spacing:16px; /* It creates spacing between the cards*/
     
-}
-
-.genre-section td{
-    width:30%;
-    padding:0px;  /*It avoids extra spacing inside the cells*/
-    text-align: center; 
 }
 
 /*Changing the links into cards*/
@@ -352,19 +346,21 @@ padding-top:40px
     padding:24px 10px;
     box-shadow:0 4px 7px rgba(0,0,0,0.2);
 }
-/*Targets individual table cells inside the section*/
+/*Targets and styles individual table cells inside the section to look like individual cards*/
 .genre-section td{
     background-color:#4A1925;
     color:#F5E6CC;
     border: 4px double #A67C32;
-    text-decoration:none; /*Removing the default line*/
+    text-decoration:none; /*Removes the default line*/
     font-weight:bold;
     font-size:16px;
     font-style:italic;
     padding:24px 10px;
     box-shadow:0 4px 7px rgba(0,0,0,0.2);/*0-does not move left or right,4px-moves 4px downwards,blurs the shadow by 7px*/
+    width:30%;
+    text-align: center; 
 }
-
+/*Styles the paragrapg inside the genre section*/
 .genre-section p{
     font-family:"Palatino Linotype",serif;
     color:#4A1925;
@@ -373,101 +369,99 @@ padding-top:40px
     text-align:center;
 
 }
-
+/*Uses pseudo-element to add decorative symbols after the paragraph without modifying the HTML*/
 .genre-section p::after{
     content:"─── ↓ ───";
-    display:block;
+    display:block; /*Allows to display the symbol on a separate line*/
     color:#A67C32;
     font-weight:normal;
     font-size:26px;
-    margin-top:6px;
+    margin-top:6px; /*Create 6px of space above the paragraph*/
 }
-
+/*Changes color when the mouse moves over the element to make it interactive*/
 .btn:hover{
     color:#dec9cf;
 }
-
+/*Styles the staff pick section*/
 .staff-picks{
     background-color:rgba(245,230,204,0);
     text-align:center;
-    margin-top:0px;
-    padding:24px 30px 38px;
+    margin-top:0px; /*Removes the outer spacing on top*/
+    padding:24px 30px 38px; /*Adds 24px of space on top, 30px on left and right, 38px at the bottom inside the section*/
 
 }
-/*Style the heading*/
+/*Styles the heading inside the staff picks section in main page*/
 .staff-picks h2{
     color:#4A1925;
     font-family:"Palatino Linotype",serif;
     font-size:24px;
     margin-top:0px; /*It removes unnecessary spacing above the headings*/
-    letter-spacing:3px;
+    letter-spacing:3px; /*Adds space between the letters*/
 }
 
 .staff-picks h2::before{
     content:"━━━ ⚜️ ━━━";
-    display:block;
+    display:block; /*Displays it on a separate line below the heading*/
     color:#A67C32;
 
 }
-/*Style the paragraph*/
+/*Styles the paragraph*/
 .staff-picks p{
     font-size:16px;
     color:#4A1925;
     font-style:italic;
-    line-height:1.5;
-    margin-bottom:23px;
+    line-height:1.5; /*Sets the line height to 1.5 times the font size*/
+    margin-bottom:23px; /*Adds outer space below the paragraph*/
 }
 
-/*Style the button*/
+/*Styles the button*/
 .staff-picks a{
-    text-decoration:none; /* Removing the default line beneath the link*/
+    text-decoration:none; /* Removes the default line beneath the link*/
     color:#4A1925;
     font-weight:bold;
-    border:3px double #A67C32;
-    border-radius:5px;
+    border:3px double #A67C32;/*Adds a 3px double golden border*/
+    border-radius:5px; /*Slightly rounds the corner of the border by 5px*/
     font-size:15px;
-    cursor:pointer;
+    cursor:pointer; /*Changes the mouse cursor to a hand when hovering over the button*/
     background-color:#A67C32;
-    padding:15px 30px;
+    padding:15px 30px; /*Adds 15px of space on top and bottom,30px on both sides*/
     letter-spacing:2px;
-    display:inline-block;
+    display:inline-block; /*Prevents the button from stretching across the section*/
 }
 
-/*Style the banner*/
+/*Styles the caption box inside the second background banner*/
 .background2 .caption{
-    background-color:rgba(74,25,37,0.85);
+    background-color:rgba(74,25,37,0.85); /*Creates a burgundy background with 0.85 opacity allowing the image to slightly remain visible*/
     border:6px double #A67C32;
     border-radius:14px;
     text-align:center;
-    border-top:5px double #A67C32;
-    border-bottom:6px double #A67C32;
     padding:22px 30px;
     margin:0px auto;
-    box-shadow:0 4px 10px rgba(245,230,204,0.5);
+    box-shadow:0 4px 10px rgba(245,230,204,0.5); /*Adds cream shadow with 0 horizontal movement,4px downwards,10px blur and 0.5 opacity*/
     width:80%;
-    box-sizing:border-box;
+    box-sizing:border-box;/*Ensures that padding and borders are included within the 80% width instead of being added outside it*/
 
 }
-.background2 .caption h2{
+.background2 .caption h2{  /*Styles the heading inside the second banner*/
     color:#A67C32;
     font-family:"Palatino Linotype",serif;
     font-size:26px;
     letter-spacing:2px;
 
 }
-.background2 .caption p{
+.background2 .caption p{  /*Styles the paragraph inside the second banner*/
     color:#A67C32;
     font-style:italic;
     font-size:15px;
-    text-shadow:none;
+    text-shadow:none; /*Removes any text shadow*/
     font-weight:normal;
     letter-spacing:1px;
 }
-/* Join the cell-borders to avoid gap*/
+/*Styles the opening hours table*/
 .opening-hours table{
-    border-collapse:collapse;
-    width:100%;
-    border:none;
+    border-collapse:collapse; /*Join the adjacent cell borders into a single border to reduce the gap*/
+    width:100%; /*Occupies the whole width*/
+    border:none; /*Removes the borders inside the table*/
   
 }
 /*Style the whole section merch event*/
@@ -480,36 +474,36 @@ padding-top:40px
 }
 /*Style the outer table*/
 .merch-events-table{
-    table-layout:fixed; /*Maintains the columns width equally*/
-    border-collapse:collapse;
+    table-layout:fixed; /*keeps the columns width consistent regardless of the content length*/
+    border-collapse:collapse; /*Join the adjacent cells into a single border*/
 }
-/*Adding a vertical divider line*/
+/*Styles the merchandise section and adds a vertical divider*/
 .merchandise{
-    padding:26px; /*Create spacing around the merchandise*/
-    border-right:3px solid #A67C32;
-    vertical-align:top; /*It aligns to the top of the cell*/
+    padding:26px; /*Create spacing on all four sides*/
+    border-right:3px solid #A67C32; /*Creates a 3px solid golden divider between the two sections*/
+    vertical-align:top; /*Aligns the content to the top of the cell*/
 }
-/*Aligning both section to the same level*/
+/*Aligning upcoming section to the same section as merchandise*/
 .upcoming-events{
     padding:26px;
-    vertical-align:top
+    vertical-align:top;
 }
-/*Styling both side headers the same way*/
+/*Applies same styling to both section headings*/
 .merchandise h2, .upcoming-events h2{
     color:#A67C32;
     font-size:26px;
     font-family:"Palatino Linotype",serif;
-    margin-top:0px; /*Removing extra spacing above the headings*/
-    margin-bottom:20px; /*Create spacing below the headings*/
+    margin-top:0px; /*Removes outer space above the headings*/
+    margin-bottom:20px; /*Adds space below the headings*/
     letter-spacing:2px; /*Add spacing between the letters*/
 
 }
-/*Style the image*/
+/*Styles the image*/
 .merchandise img{
-    margin:4px; /*Create space between the images*/
-    width:110px; /*It controls the width of the image*/
-    height:110px; /*It controls the height of the image*/
-    border-radius:5px; /*It rounds the corner of the images*/
+    margin:4px; /*Create outer space on all sides of each image*/
+    width:110px; /*Sets the image width to 110px*/
+    height:110px; /*Sets the image height to 110px/
+    border-radius:5px; /*Rounds the corner of the images*/
 
 }
 /*Style the merchandise paragraph*/
@@ -520,28 +514,28 @@ padding-top:40px
     line-height:1.5;
 
 }
-/*Style the button*/
+/*Style the merchandise link to look like a button*/
 .merchandise a {
-    text-decoration:none; /* Removing the default line beneath the link*/
+    text-decoration:none; /* Removes the default line beneath the link*/
     color:#4A1925;
     font-weight:bold;
     border:3px double #A67C32;
     border-radius:5px;
     font-size:15px;
-    cursor:pointer;
+    cursor:pointer; /*Changes the cursor to a hand when hovering*/
     background-color:#A67C32;
     padding:15px 30px;
     letter-spacing:2px;
-    display:inline-block;
+    display:inline-block; /*Prevents the button from stretching across the section*/
 
 }
-/*Adding arrow to the button*/
+/*Adds arrow to the button*/
 .merchandise a::after{
-    content:"→";
-    margin-left:6px;
+    content:"→"; /*Inserts an arrow after the text*/
+    margin-left:6px; /*Creates space between the text and arrow*/
 
 }
-/*Style the table and paragraph*/
+/*Styles the table and paragraph*/
 .upcoming-events p{
     font-size:17px;
     font-style:italic;
@@ -550,11 +544,11 @@ padding-top:40px
 }
 /*Style the inner side of the table*/
 .upcoming-events-table{
-    width:95%; /*It controls the width iside the table*/
-    border-collapse:collapse;
+    width:95%; /*Makes the table occupies 95% of its container's width*/
+    border-collapse:collapse; /*Joins adjacent cells into a single border*/
     margin:20px auto; /*It centers the table and add spacing vertically*/
 }
-/*Adding the rows and columns*/
+/*Styles the table cells inside the table*/
 .upcoming-events-table td{
     color:#A67C32;
     font-size:13px;
@@ -562,59 +556,60 @@ padding-top:40px
     border:2px solid #A67C32;
     line-height:1.5;
 }
-.upcoming-events-table th{
+.upcoming-events-table th{ /*Styles the table header cells*/
     color:#A67C32;
-    text-align:center;
+    text-align:center; /*Centres the text horizontally inside the cells*/
     font-size:17px;
     font-family:"Palatino Linotype",serif;
     letter-spacing:2px;
 
 }
-/*Style the button*/
+/*Styles the upcoming event link to make it look like a button*/
 .upcoming-events a{
-    text-decoration:none; /* Removing the default line beneath the link*/
+    text-decoration:none; /* Removes the default line beneath the link*/
     color:#4A1925;
     font-weight:bold;
     border:3px double #A67C32;
     border-radius:5px;
     font-size:15px;
-    cursor:pointer;
+    cursor:pointer; /*Changes the cursor to a hand when hovering*/
     background-color:#A67C32;
     padding:15px 30px;
     letter-spacing:2px;
-    display:inline-block;
-    margin-top:15px; /*Adds space above the button to align it with the merchandise button*/
-    font-style:normal;
+    display:inline-block; /*Prevents the button stretching across the section*/
+    margin-top:15px;
+    font-style:normal; /*Prevents the text from appearing italic*/
 
 }
-/*Adding arrow to the button*/
+/*Adds arrow to the button*/
 .upcoming-events a::after{
-    content:"→";
-    margin-left:6px;
+    content:"→"; /*Adds the arrow symbol after the text*/
+    margin-left:6px; /*Creates space between the text and arrow*/
 
 }
+/*Styles the overall newsletter section*/
 .newsletter-section{
-    text-align:center;
-    padding:30px 20px;
-    margin-top:12px;
+    text-align:center; /*Centres the text horizontally*/
+    padding:30px 20px; /*Creates 30px of space above and bottom, 20px of space to both sides*/
+    margin-top:12px; /*Creates outer space above the section*/
 }
-.newsletter-form{
-    margin:0 auto;
+.newsletter-form{  /*Styles the newsletter form to ressemble a vintage invitation*/
+    margin:0 auto; /*Removes space above and below and centres the form horizontally*/
     padding:25px; /*Adding space between the border and the heading*/
     border: 3px double #A67C32;
-    max-width:830px; /*It restricts the width of the container*/
+    max-width:830px; /*It restricts the width of the container to 830px*/
     background-color:#FFF8E7;
     border-radius:6px; /*It rounds the corner slightly*/
-    box-shadow:0 4px 10px rgba(0,0,0,0.15)
+    box-shadow:0 4px 10px rgba(0,0,0,0.15) /*Adds a soft black shadow with no horizontal movement,4px downward offset, 10px blur and 0.15 opacity*/
 }
-/*Style the heading*/
+/*Styles the heading*/
 .newsletter-form h1{
     color:#4A1925;
     letter-spacing:2px;
     font-size:28px;
     margin-top:8px;
 }
-.newsletter-form p{
+.newsletter-form p{ /*Styles the paragraph*/
     font-style:italic;
     color:#4A1925;
     font-size:17px;
@@ -627,33 +622,30 @@ padding-top:40px
     font-family:"Palatino Linotype",serif;
 
 }
-.subscribe-button {
+.subscribe-button { /*Styles the subscribe button*/
     color:#FFE4A8;
     border-radius:5px;
     background-color:#4A1925;
     padding:6px 18px;
     font-family:"Palatino Linotype",serif;
     border:2px solid #A67C32;
-    cursor:pointer;
+    cursor:pointer; /*Changes the cursor to a hand when hovering*/
     letter-spacing:2px;
 }
-.visit-us h2{
+.visit-us h2{  /*Styles the heading inside the visit us section*/
     color:#FFE4A8;
     letter-spacing:2px;
-    text-shadow: 2px 2px 4px black;
+    text-shadow: 2px 2px 4px black; /*Adds black shadow 2px to the right,2px downwards with a 4px blur*/
     font-size:30px;
     font-family:"Palatino Linotype",serif;
-
 }
-.visit-us p{
+.visit-us p{  
     font-style:italic;
     font-size:17px;
     color:#FFF8E7;
-    text-shadow:2px 2px 4px black;
+    text-shadow:2px 2px 4px black; /*Adds black shadow 2px to the right,2px downwards with a 4px blur*/
 }
-
-
-/* Centre the subtitle with a brown serif font*/
+/* Centres the heading with a brown serif font*/
 .opening-hours h2{
     text-align: center; 
     color: brown; 
@@ -661,8 +653,7 @@ padding-top:40px
     font-size:32px;
     letter-spacing:2px;
 }    
-
-/*Add ornaments to the subtitle*/
+/*Add decorative symbols to the subtitle*/
 .opening-hours h2::before{
     content:'⚜';
     color:#A67C32;
@@ -675,27 +666,26 @@ padding-top:40px
     margin-left:12px;
 }
 
-/*Add space inside the table cell*/
+/*Add space inside the table header and data cells*/
 .opening-hours th,.opening-hours td{
-    padding:12px;
-    border:none;
-    border-bottom: 1px solid #a67c32;
-    text-align:left;
+    padding:12px; /*Adds 12px of space inside on all sides of the cell*/
+    border:none; /*Removes the existing borders from the cells*/
+    border-bottom: 1px solid #a67c32;  /*Adds a golden line below each cells to separate the rows*/
+    text-align:left; /*Aligns the text to the left in the cell*/
     color:brown;
 }
-
+/*Styles the container displaying the opening hours*/
 .opening-hours{
-    background-color:rgba(253,246,227,1);
+    background-color:rgba(253,246,227,1); /*Creates a cream background with 100% opacity*/
     padding:24px;
-    border-width:6px;
-    border-style:double;
+    border-width:6px; /*Sets the border thickness to 6px*/
+    border-style:double; /*Creates a two parallel lines*/
     border-color:#A67C32;
-    width:50%;
+    width:50%; /*Sets the width to half*/
     margin:30px auto;
-    box-shadow:0 5px 13px rgba(0,0,0,0.17);
-
+    box-shadow:0 5px 13px rgba(0,0,0,0.17);/*Adds black shadow with 0 horizontal offset,5px downwards,13px blur with 17% opacity*/
 }
-/*Set a warm beige background color to match the theme*/
+/*Set a warm beige background color for the webpage*/
 body{
     background-color:#E8DCC8;
 }
@@ -708,11 +698,11 @@ body{
     text-align:center;
     font-size:16px;
     border-top:4px;
-    border-style:double;
+    border-style:double; /*Applies a double line border to all four sides*/
     border-color:#E6C78B; /*champagne gold color*/
 }
 
-/*Style the footer part*/
+/*Style the heading for footer*/
 .footer h3{
     font-family:"Palatino Linotype",serif;
     font-size:23px;
@@ -733,7 +723,7 @@ body{
     content:"꧁";
     color:#E6C78B;
     margin-right:26px;
-    vertical-align:middle;
+    vertical-align:middle; /*Vertically aligns the decorative symbol with the surrounding text*/
 }
 
 .Thank-you::after{
@@ -743,9 +733,9 @@ body{
     vertical-align:middle;
 
 }
-/* Align the columns to the same level using a new selector*/
+/* Aligns the content of the footer table cells to the same starting level*/
 .footer td{
-    vertical-align:top;
+    vertical-align:top; /*Aligns the content to the top*/
 }
 
 /*Style the footer links*/
@@ -755,7 +745,7 @@ body{
     color:beige;
 }
 
-/* Making it more interactive by using hover pseudo-class to chnage th color of the links when 
+/* Making it more interactive by using hover pseudo-class to change the color of the links when 
 when the pointer is over them */
 .footer a:hover{
     color:#a67c32;
@@ -763,13 +753,13 @@ when the pointer is over them */
 
 /*Adding a divider to the bottom footer*/
 .footer-divider{
-    font-size:13px;
-    padding-top:12px;
-    margin-top:22px;
+    font-size:13px; /*Sets the copyright text size to 13px*/
+    padding-top:12px; /*Creates space below the divider line*/
+    margin-top:22px;/*Creates space above the divider line*/
     border-top:1px solid #B08A91;
 
 }
-/* Style Staff pick*/
+/* Styles the introduction of the Staff pick page*/
 .staff-intro{
     text-align:center;
     background-color:#F5E6CC;
@@ -778,14 +768,14 @@ when the pointer is over them */
     border-bottom:4px double #A67C32; /*Adds a double line below the content*/
    
 }
-/*Styling the header of staff pick*/
+/*Styling the heading of staff pick*/
 .staff-intro h1{
     color:#4A1925;
     font-family:"Palatino Linotype",serif;
     font-size:26px;
     letter-spacing:2px;
-    margin-top:0;  /*It removes extra space above the heading*/
-    margin-bottom:16px;   /*It adds 16pixels of spacing below the title*/
+    margin-top:0;  /*Removes extra space above the heading*/
+    margin-bottom:16px;   /*Adds 16pixels of spacing below the title*/
 
 }
 /*Adds a symbol after the title*/
@@ -794,62 +784,61 @@ when the pointer is over them */
     color:#4A1925;
     margin-left:12px;
 }
-/*Styling the staff pick paragraph below the title*/
+/*Styles the staff pick paragraph below the title*/
 .staff-intro p{
     font-style:italic;
     font-size:18px;
-    line-height:1.5;
+    line-height:1.5; /*Sets the line height to 1.5 times the font size for better readability*/
     color:#4A1925;
 }
 .spaced-table{                 /* class is called spaced-table */            
     border-collapse: separate;  /* keeps table cell borders separate instead of merging them (required for spacing to work) */
     border-spacing: 24px;      /*Creates space between each card*/
     margin: 18px auto;        /*It centers the table horizontally*/
-    width:80%;                /*It avoids the table from touching the edges*/
+    width:80%;                /*Makes the table occupies 80% of the available width*/
 
 }
-/*Styling each table cell which contains each member's books recommendation*/
+/*Styles each table cell which contains each member's books recommendation*/
 .spaced-table td{
-    border:3px double #A67C32; /*Adding a gold frame*/
-    border-radius: 6px;          /*Slighly rounding the corner of the border*/
+    border:3px double #A67C32; /*Adds a gold frame*/
+    border-radius: 6px;          /*Slighly rounds the corner of the border*/
     background-color:#FFF8E7;
     color:#4A1925;
-    padding:15px;               /*Adding space inside each card*/
-    box-shadow:0 4px 9px rgba(0,0,0,0.15); /*Adding subtle shadow to show depth*/
-    vertical-align:top; /*Moving the content to the top of each card*/ /*0- no horizontal shadow movement,
-                        the 4px-moves the shadow 4 pixels downwards,9px-makes the shadow a bit 
-                        blurry and soft, rgba(0,0,0,0.15)-it creates a black shadow with a faint black*/
+    padding:15px;               /*Adds space on all sides*/
+    box-shadow:0 4px 9px rgba(0,0,0,0.15); /*Adds black shadow to show depth,0- no horizontal shadow movement,
+                              the 4px-moves the shadow 4 pixels downwards,9px-makes the shadow a bit 
+                              blurry and soft*/
+    vertical-align:top; /*Moving the content to the top of each card*/
 
 }
-/*Styling the paragraph inside the card*/
+/*Styles the paragraph inside the card*/
 .spaced-table p{
     color:#4A1925;
     font-size:15px;
     line-height:1.3; /*Improvement of vertical spacing between the lines of text*/
-    margin:9px 0;  /*Adds 9px of space at the top and below the paragraph*/
+    margin:9px 0;  /*Adds 9px of space at the top and below the paragraph with no horizontal margins*/
 }
-/*Styling the images inside the card*/
+/*Styles the images inside the card*/
 .spaced-table img{
-    border:3px double #A67C32; /*Adds a golden border around the book cover*/
-    border-radius:5px; /*It rounds the corner of the image slightly*/
-    margin:6px 0;  /*adds space above and below each image so that it is separated from the text*/
-    width:110px; /*Reducing the width of the book cover*/
+    border:3px double #A67C32;  /*Adds a golden border around the book cover*/
+    border-radius:5px;    /*It rounds the corner of the image slightly*/
+    width:110px; /*Sets the book cover to 110px*/
     height:auto; /*It automatically adjusts the height so that it has its normal proportion*/
     box-shadow:0 3px 6px rgba(0,0,0,0.15); /*Adds a shadow to the book cover to give depth*/
     padding:2px; /*It creates space between the border and the cover image*/
     display:block; /*It makes the image on its own line so that the title appears below it*/
-    margin:5px; /*Adds 5pixels pf space above and below and centres it horizontally*/
+    margin:5px; /*Adds 5pixels of margin on sll four sides*/
 }
-/*Styling the name of the members*/
+/*Styles the name of the members inside the cards*/
 .spaced-table h2{
     font-size:20px;
     letter-spacing:2px;
-    margin-top:0;  /*Removing extra spacing above the names*/
-    margin-bottom:14px; /*Separating the names and the paragraph*/
-    border-bottom:2px solid #A67C32; /*Adding a golden line below the names*/
+    margin-top:0;  /*Removes extra spacing above the names*/
+    margin-bottom:14px; /*Separates the names and the paragraph*/
+    border-bottom:2px solid #A67C32; /*Adds a golden line below each name*/
     color:#4A1925;
 }
-/*Styling the title of the books*/
+/*Styles the title of the books*/
 .spaced-table .book-title{
     border:2px solid #A67C32; /*Adds a decorative golden border around the title*/
     background-color:#4A1925;
@@ -860,29 +849,29 @@ when the pointer is over them */
                            title instead*/
     border-radius:2px; /*It rounds the edges of the box slightly*/
     font-weight:bold;
-    padding:5px 10px; /*Adds spacing 5 pixels vertically and 10 pixels horizontally inside the box*/
-    margin:7px 0; /*It adds space between the title box and the contents*/                        
+    padding:5px 10px; /*Adds 5px of space vertically and 10px of space horizontally*/
+    margin:7px 0;   /*Adds 7px space above and below with no horizontal margins*/                        
 }
-/*Style the events page*/
+/*Styles the events page*/
 .events-table{
     color:#4A1925;
-    border-collapse:separate; 
-    margin:26px auto;  /*Adds 26 pixels of space above and below and auto centres the table horizontally*/
-    border-spacing: 0 26px;  /*No horizontal space and 25 pixels space of vertical spacing*/
-    width:90%;  /*It takes 90% of the width available*/
+    border-collapse:separate; /*Keeps table cell borders separate*/
+    margin:26px auto;  /*Adds 26 pixels space above and below and centres it horizontally*/
+    border-spacing: 0 26px;  /*No horizontal space and 26 pixels space of vertical spacing between cells*/
+    width:90%;  /*It takes 90% of the available width*/
 }
 
-/*Style inside the table event*/
+/*Styles each table cell containing informations about the event*/
 .events-table td{
     background-color:#FFF8E7;
-    padding:20px; /*Adds 24 pixels of space inside the cell*/
+    padding:20px; /*Adds 20 pixels of space on all four sides inside the cell*/
     vertical-align:middle; /*Makes the position of the content in the middle*/
 
 }
-/*Style the row*/
+/*Style the row to look like an individual card*/
 .events-table tr{
     outline:4px double #997a44; /*Adds a double border around each row since tr targets the whole row*/
-    box-shadow:0 4px 10px #C8B89A;
+    box-shadow:0 4px 10px #C8B89A; /*Adds a soft beige shadow below each row to give depth*/
 }
 
 /*Style the images inside the each row*/
@@ -906,36 +895,36 @@ when the pointer is over them */
 /*Style the events title*/
 .events-title{
     color:#4A1925;
-    font-family:"Palatino Linotype",serif;
+    font-family:"Palatino Linotype",serif; /*Uses palatino linotype or serif font if unavailable*/
     font-size:20px;
     font-weight:bold;
     letter-spacing:1px;
     text-align:center;
     font-style:italic;
-    text-transform:capitalize;
-    line-height:1.3;
+    text-transform:capitalize; /*Sets the first letter of each word to uppercase*/
+    line-height:1.3; /*Sets the line height to 1.3 times the font size*/
 
 }
 /*Style the title*/
 .event-header{
-    border:3px double #997a44;
+    border:3px double #997a44; /*Adds a double golden border around the header*/
     background-color:#4A1925;
     color:#FFE4A8;
     border-radius:7px;
-    padding:20px 14px;
+    padding:20px 14px; /*Adds 20px of space on top and bottom, 14px space on both sides*/
     font-size:16px;
     letter-spacing:1px;
     line-height:1.3;
-    box-shadow:0 3px 6px #997A44;
+    box-shadow:0 3px 6px #997A44; /*Adds a gold shadow with no horizontal offset, 3px downward movement,6px blur*/
 
 }
 /*Adds symbol to the title*/
 .events-title::before{
     content:"~ᨳଓ~";
     color:#4A1925;
-    margin-bottom:12px;
-    font-size:20px;
-    display:block;
+    margin-bottom:12px; /*Adds space between the symbol and title*/
+    font-size:20px; /*Sets the symbol to 20px*/
+    display:block; /*Displays the symbol on its own line above the title*/
 }
 /*Style the description*/
 .events-description{
@@ -944,29 +933,29 @@ when the pointer is over them */
     font-size:14px;
     text-align:left;
     line-height:1.5;
-    padding-left:22px; /*adds space in between the text and the line*/
+    padding-left:22px; /*adds 22px of inner space on the lfet to separate the text from the edge*/
 }
 /*Style the return button*/
 .event-button{
-    border:3px double #997A44;
+    border:3px double #997A44; /*Adds a 3px double gold border around the button*/
     border-radius:5px;
     background-color:#4A1925;
     color:#FFE4A8;
-    padding:10px 20px;
-    text-decoration:none;
-    font-weight:bold;
-    display:inline-block;
+    padding:10px 20px; /*Adds 10px space above and below,20px space to the left and right*/
+    text-decoration:none; /*Removes the default line beneath the link*/
+    font-weight:bold; /*Increase the thickness of the text making it stand out*/
+    display:inline-block; /*Prevents the button from stretching across the section*/
     letter-spacing:1px;
 
 }
 /*Adds an arrow to the return button*/
 .event-button::before{
-    content:"↩";
-    font-size:16px;
-    margin-right:12px;
+    content:"↩"; /*Inserts a return arrow before the button text*/
+    font-size:16px; /*Set the size to 16px*/
+    margin-right:12px; /*Creates 12px space between the arrow and the text*/
 
 }
-/*Adds a hover effect when clicking the button*/
+/*Changes the button colour when the mouse pointer is over it*/
 .event-button:hover{
     color:#4A1925;
     background-color:#FFE4A8;
@@ -974,36 +963,36 @@ when the pointer is over them */
 /*Styling the merchandise page*/
 
 
-.merch-table td {             /* targets table, table headers and table data cells together */
-    padding: 25px;               /* adds 25 pixels of inner space around content inside cells (doesn't apply to <table> itself) */
-    text-align: left;           /* aligns all text inside headers and cells to the left */
+.merch-table td {             /*Targets the table cells containing information about merchandise*/
+    padding: 25px;               /* adds 25 pixels of inner space around content inside cells*/
+    text-align: left;           /* aligns the text inside each cell to the left*/
     color:#4A1925;
     background-color:#FFF8E7;
-    vertical-align:middle;
+    vertical-align:middle;      /*Centres the content inside each cell vertically*/
 }
 
 .merch-table tr {                   /* targets every table row */
-    outline: 3px double #997A44;
-    box-shadow: 0 3px 6px #997A44;
+    outline: 3px double #997A44;  /*Adds a double gold frame around each row*/
+    box-shadow: 0 3px 6px #997A44; /*Adds gold shadow below each row to give depth*/
 
 }
 
 .merch-table{
-    border-collapse:separate;
-    border-spacing:0 22px; /*Adds vertical spacing between the product image*/
-    margin:26px auto;  /*Centres the merchandise table*/
-    background-color:transparent;
-    width:85%;
+    border-collapse:separate; /*Keeps the cell borders separate allowing space between rows*/
+    border-spacing:0 22px; /*Adds vertical spacing between the table cells*/
+    margin:26px auto;  /* Adds 26px of space above and belowand centres it horizontally*/
+    background-color:transparent; /*Allows the background to remain visible*/
+    width:85%;    /*Takes up 85% of the available width*/
 }
 
 /*Style the image inside the table*/
 .merch-table img{
     border:3px double #997A44;
     border-radius:6px; /*It slightly rounds the edges*/
-    width:130px;
+    width:130px; 
     height:130px;
     box-shadow:0 3px 8px #997A44;
-    object-fit:cover;
+    object-fit:cover; /*Maintains its original proportions while filling the square*/
 }
 .merch-table img:hover{
     transform:scale(1.05); /*When the mouse hovers over the image, it enlarges it 
@@ -1016,22 +1005,22 @@ when the pointer is over them */
     font-size:17px;
     line-height:1.5;
     letter-spacing:0.5px;
-    max-width:500px; /*Creates a compact width for the row*/
+    max-width:500px; /*Prevents the paragrapg from becoming wider*/
     margin-bottom:9px;
-    font-weight:500; /*Controls the thickness of the text*/
+    font-weight:500; /*Controls the thickness of the text (medium)*/
 }
-.merch-table .merchandise-price{
-    border:3px double #997A44;
-    border-radius:5px;
-    background-color:#4A1925;
+.merch-table .merchandise-price{  /*Styles the product prices*/
+    border:3px double #997A44; /*Adds a double gold border around the price*/
+    border-radius:5px;  /*Rounds the corner of the price label*/
+    background-color:#4A1925; 
     color:#FFE4A8;
     font-size:15px;
     font-weight:bold;
-    display:inline-block;
+    display:inline-block; /*Prevents the box from stretching across the section*/
     letter-spacing:1px;
-    padding:9px 18px;
+    padding:9px 18px; /*Adds 9px of space above and below, 18px of space on both sides*/
 }
-.merch-table .merchandise-price:hover{
+.merch-table .merchandise-price:hover{ /*Adds an enlargement effect when hovering over the price*/
     transform:scale(1.05);
 
 }
@@ -1042,20 +1031,20 @@ when the pointer is over them */
     border-radius:5px;
     background-color:#4A1925;
     color:#FFE4A8;
-     padding:10px 20px;
-    text-decoration:none;
+    padding:10px 20px; /*Adds 10px of space vertically and 20px space horizontally*/
+    text-decoration:none; /*Removes the default line below the link*/
     font-weight:bold;
-    display:inline-block;
-    letter-spacing:1px;
+    display:inline-block; /*Prevents it from stretching across the section*/
+    letter-spacing:1px; /*Adds 1px space between the letters*/
 }
-/*Adds an arrow to the return button*/
+/*Adds an arrow to the return button using pseudo-element to allow it*/
 .merchandise-button::before{
     content:"↩";
-    font-size:16px;
-    margin-right:12px;
+    font-size:16px; /*Sets the size of the symbol to 16*/
+    margin-right:12px; /*Creates 12px of space between the text and symbol*/
 
 }
-/*Adds a hover effect when clicking the button*/
+/*Changes the button colours when the mouse pointer is over it*/
 .merchandise-button:hover{
     color:#4A1925;
     background-color:#FFE4A8;
