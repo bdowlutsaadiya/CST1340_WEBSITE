@@ -1,8 +1,8 @@
 <!-- ROOT comingsoon containing one or more upcoming_book -->
-<!ELEMENT cs:comingsoon (cs:upcoming_book+)>
+<!ELEMENT comingsoon (cs:upcoming_book+)>
 
 <!-- FIXED namespace declaration for cs:comingsoon -->
-<!ATTLIST cs:comingsoon xmlns:cs CDATA #FIXED "http://www.dasibookstore.com/comingsoon">
+<!ATTLIST comingsoon xmlns:cs CDATA #FIXED "http://www.dasibookstore.com/comingsoon">
 
 <!--VOCABULARY FOR UPCOMING BOOKS: elements belonging to the comingsoon namespace-->
 <!-- Each upcoming_book must list its details in this exact order -->
