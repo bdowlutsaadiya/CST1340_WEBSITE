@@ -118,7 +118,7 @@
                         <!-- starts the grid to display the books -->
                         <table class="books_display">
                             <!-- looping through all the books where the attribute new is yes and keeping only the 1st, 5th, 9th and so on, on each row -->
-                            <xsl:for-each select="cs:comingsoon/cs:upcoming_book[cs:genre='Fantasy'][position() mod 4 = 1]">
+                            <xsl:for-each select="comingsoon/cs:upcoming_book[cs:genre='Fantasy'][position() mod 4 = 1]">
                                 <tr>
                                     <!-- INNER LOOP -->
                                         <!-- displaying the current book and the next 3 book on the same level are are new -->
@@ -144,7 +144,7 @@
 
                         <h2 class="new_arrivals" id="thriller">Thriller</h2>
                         <table class="books_display">
-                            <xsl:for-each select="cs:comingsoon/cs:upcoming_book[cs:genre='Thriller'][position() mod 4 = 1]">
+                            <xsl:for-each select="comingsoon/cs:upcoming_book[cs:genre='Thriller'][position() mod 4 = 1]">
                                 <tr>
                                     <xsl:for-each select=". | following-sibling::cs:upcoming_book[cs:genre='Thriller'][position() &lt; 4]">
                                         <td>
@@ -168,7 +168,7 @@
 
                         <h2 class="new_arrivals" id="romance">Romance</h2>
                         <table class="books_display">
-                            <xsl:for-each select="cs:comingsoon/cs:upcoming_book[cs:genre='Romance'][position() mod 4 = 1]">
+                            <xsl:for-each select="comingsoon/cs:upcoming_book[cs:genre='Romance'][position() mod 4 = 1]">
                                 <tr>
                                     <xsl:for-each select=". | following-sibling::cs:upcoming_book[cs:genre='Romance'][position() &lt; 4]">
                                         <td>
@@ -198,7 +198,7 @@
                         <!-- starts the grid to display the books -->
                         <table class="books_display">
                             <!-- looping through all the books where the attribute new is yes and keeping only the 1st, 5th, 9th and so on, on each row -->
-                            <xsl:for-each select="cs:comingsoon/cs:upcoming_book[cs:genre='Action'][position() mod 4 = 1]">
+                            <xsl:for-each select="comingsoon/cs:upcoming_book[cs:genre='Action'][position() mod 4 = 1]">
                                 <tr>
                                     <!-- INNER LOOP -->
                                         <!-- displaying the current book and the next 3 book on the same level are are new -->
@@ -270,7 +270,7 @@
                 </div>
                 
                 <!-- loops over every book once and creates one popup for each -->
-                <xsl:for-each select="cs:comingsoon/cs:upcoming_book">
+                <xsl:for-each select="comingsoon/cs:upcoming_book">
                     <!-- id is the same as the value generate-id() given to the links when selecting the books -->
                     <!-- So clicking 'View Details' makes this popup the target and the css from books.css will display it -->
                     <div class="popup" id="{generate-id()}">
