@@ -42,7 +42,7 @@ padding-top:40px
 .hero { /*Controls the layout of the banner section*/
     min-height: 320px;
     display: flex;
-    /* Align the box center vertically and horizontally */
+    /* Align the box center vertically*/
     align-items: center;
 }
 
@@ -181,7 +181,7 @@ padding-top:40px
     display: block; /*Displays the image as a block of element,removes the usual gap below the inline image*/
 
 }
-/*Styles the paragraphs*/
+/*Styles the paragraph*/
 .about-section{
     text-align:center;
     background-color:#F5E6CC;
@@ -283,7 +283,7 @@ padding-top:40px
     letter-spacing:2px;
     display:inline-block; /*Prevents the button from stretching across the section*/
 }
-/*Targets the only the caption inside the third background section*/
+/*Targets only the caption inside the third background section*/
 .background3 .caption{
     border:6px double #A67C32;
     border-radius:14px;
