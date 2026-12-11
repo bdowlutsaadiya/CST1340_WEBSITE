@@ -25,11 +25,11 @@
         <!-- rel: instructs browser to download the external file and apply its CSS rules to style the page -->
         <link rel="stylesheet" type="text/css" href="styles.css">
 
-        <!-- loads an external javascript file and tells browser to wait until the HTML document finishes parsing before running it -->
         <!-- script: creates an HTML script element that holds or loads javascript -->
         <!-- src (source) tells the browser the file path/URL of an external resource to fetch and embed directly into the webpage -->
-        <!-- defer: specifies that the script is downloaded in parallel to parsing the page, and executed after the page has finished parsing -->
-        <script src="cart.js" defer></script>
+        <!-- defer: specifies that the script is downloaded in parallel to parsing the page and executed after the page has finished parsing -->
+        <script src="cart.js" defer></script> <!-- loads an external javascript file and tells browser to wait until the HTML document finishes parsing before running it -->
+
 
         <!-- rel: tells the browser that the linked file is the website's icon (favicon) -->
         <link rel="icon" type="image/png" sizes="512x512" href="images/icon-512x512.png">
@@ -97,11 +97,7 @@
         </nav>
 
 
-        <!-- div: division// section in an HTML document
-        used to group elements together so you can style them as a single unit, position them on the page, or attach a class/ID to them
-        lets you draw a boundary around a group of tags (like a heading + paragraph + button) so they act as one block 
-        so when changes are made, they don't affect the whole page -->
-        
+        <!-- div: division // section used to group elements together so you can style them as a single unit or attach a class/ID to them -->
         <div class="background1 hero"> <!-- container styled with 2 classes (background1 and hero) -->
 
             <div class="caption"> <!-- inner wrapper positioning text over the background -->
@@ -157,10 +153,7 @@
             <div class="caption"> <!-- caption container inside genre banner -->
                 <h2>Discover Something New</h2>
 
-                <p>
-                    From page-turning mysteries to unforgettable adventures,
-                    there is a story waiting for you.
-                </p>
+                <p>From page-turning mysteries to unforgettable adventures, there is a story waiting for you.</p>
             </div>
         </div>
 
@@ -317,19 +310,17 @@
                 </p>
 
 
-                <form>  <!-- creates the email subscription form, allows users to enter and submit information -->
-                    <p> <!-- label tells the user what information they are expected to enter (here: email ) -->
-                        <!-- for="email" attribute connects label to the input field with matching id="email" -->
+                <form>  <!-- creates the email subscription form -->
+                    <p> <!-- label tells user what information they are expected to enter -->
+                        <!-- for="email" attribute connects label to the input field with matching id="email" // points to input field -->
                         <label for="email">Enter your email address:</label>  
                     </p>
 
-                    <p> <!-- input: creates an input field -->
+                    <p>
                         <!-- type="email": allows browser to perform basic email-format validation when user submits the form -->
-                        <!-- id: gives the input field a unique identifier, connects it to the label above -->
+                        <!-- id: identifies the input field, connects it to the label above -->
                         <!-- name="email": gives the input a name so its value can be identified by browser when the form data is submitted -->
-                        <!-- placeholder: displays example guidance inside the empty field -->
-                        <!-- required: prevents empty submissions -->
-                        <input type="email" id="email" name="email" placeholder="email" class="email-box" required>
+                        <input type="email" id="email" name="email" placeholder="abcd@efgh.com" class="email-box" required pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-z]{2,}$">
                     </p>
 
                     <p>
