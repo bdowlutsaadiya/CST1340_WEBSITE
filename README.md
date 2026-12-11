@@ -2,6 +2,8 @@
 
 A 2-page website developed for our group coursework case study. It features a main informational page built with HTML and CSS, linked to a structured catalog/program page built with XML, validated with a DTD schema, and transformed into an HTML table using XSL.
 
+**Repository:** https://github.com/bdowlutsaadiya/CST1340_WEBSITE
+
 ## Team Members & Responsibilities
 - **Dowlut Saadiya** (`@bdowlutsaadiya`) and **Dabeea Gounnishi** (`@AnshiDabeea20`) – Main HTML Page + CSS
 - **Foogooa Tahnee Ila** (`@ifoogooa-coder`) and **Bissonauth Divyanshi** (`@ledisha03-stack`) – XML, DTD and XSL
