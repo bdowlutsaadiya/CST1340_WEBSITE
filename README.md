@@ -22,7 +22,7 @@ A 2-page website developed for our group coursework case study. It features a ma
 - `merchandise.html` – Marchandise page displays all non-book items available to purchase from the bookshop in a table format
 - `staffpicks.html` – Staff Picks page displays staff recommendations and what genres they are most qualified to recommend
 - `books.css` – Styles the display of books from `books.xml`and upcoming books from `coming_xml` as well as font and banners
-- `cart.js` – 
+- `cart.js` – JavaScript that handles the shopping cart: adds books to the cart, saves them in the browser's localStorage and updates totals when books are added, and lets users remove books on `cart.html`
 - `images/` – Local images and icons used on the site
 
 ## Coursework Requirements Checklist
