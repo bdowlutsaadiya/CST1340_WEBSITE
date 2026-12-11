@@ -5,15 +5,25 @@ A 2-page website developed for our group coursework case study. It features a ma
 ## Team Members & Responsibilities
 - **Dowlut Saadiya** (`@bdowlutsaadiya`) and **Dabeea Gounnishi** (`@AnshiDabeea20`) – Main HTML Page + CSS
 - **Foogooa Tahnee Ila** (`@ifoogooa-coder`) and **Bissonauth Divyanshi** (`@ledisha03-stack`) – XML, DTD and XSL
-- **[ Teammates ]** (`@github-username-4`) – [e.g., Testing, validation & Group Report]
+- **Dowlut Saadiya, Dabeea Gounnishi, Foogooa Tahnee Ila & Bissonauth Divyanshi** – Testing, validation & Group Report
 
 ## Project Structure
-- `index.html` – Main page (organisation overview, genres list, opening hours table, address/contact details, and link to `books.xml`)
-- `style.css` – External stylesheet for formatting and layout across the website
-- `books.xml` – Program/catalog page storing book records and linking back to `index.html`
+- `index.html` – Main page (organisation overview, genres list, opening hours table, address/contact details, and link to `books.xml` in the navigation bar as well as all other pages)
+- `styles.css` – External stylesheet for formatting and layout across the website
+- `books.xml` – Program/cataloge page storing book records 
 - `books.dtd` – Document Type Definition (DTD) defining and validating the XML structure
-- `books.xsl` – XSL stylesheet transforming the XML data into a formatted HTML table
-- `images/` – Local images and icons used on the site (if applicable)
+- `books.xsl` – XSL stylesheet transforming the XML data into a formatted HTML table and links `books.xml` back to `index.html` and across all pages
+- `coming_soon.xml` – Coming soon page storing upcoming book records 
+- `coming_soon.dtd` – Document Type Definition (DTD) defining and validating the XML structure for `coming_soon.xml`
+- `coming_soon.xsl` – XSL stylesheet transforming the XML data into a formatted HTML table and links `coming_soon.xml` back to `index.html` and across all pages
+- `about_us.html` – An about us page displaying details about the bookshop and its staff
+- `cart.html` – A cart page where items can be viewed or removed after adding them from the program page
+- `events.html` – Events page showcasing different events organised by the bookshop in a table format
+- `merchandise.html` – Marchandise page displays all non-book items available to purchase from the bookshop in a table format
+- `staffpicks.html` – Staff Picks page displays staff recommendations and what genres they are most qualified to recommend
+- `books.css` – Styles the display of books from `books.xml`and upcoming books from `coming_xml` as well as font and banners
+- `cart.js` – 
+- `images/` – Local images and icons used on the site
 
 ## Coursework Requirements Checklist
 - [x] **Main Page (`index.html`):** Includes at least one paragraph, one list (genres), one table (opening times), contact/address details, and a link to the XML page.
