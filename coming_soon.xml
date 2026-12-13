@@ -10,8 +10,8 @@
 <!-- ROOT ELEMENT is coming soon -->
 <comingsoon xmlns:cs="http://www.dasibookstore.com/comingsoon">
 
-    <!-- upcoming_books have type: fiction and section: new or not_new for genres that 
-    already in the bookshop and genre that is being introduced -->
+    <!-- upcoming_books have type: fiction and section: new or not_new for genres that are
+    already in the bookshop and genres that are being introduced -->
     <cs:upcoming_book type="fiction" section="not_new" >
         <cs:title>Once Upon a Broken Heart</cs:title>
         <cs:author>

@@ -43,7 +43,7 @@
 
                 <!-- NAVIGATION BAR -->
                 <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
-                <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
+                    <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
 
                     <table width="100%">
                         <tr> <!-- 1 row with all navigations -->
@@ -121,7 +121,7 @@
                             <xsl:for-each select="comingsoon/cs:upcoming_book[cs:genre='Fantasy'][position() mod 4 = 1]">
                                 <tr>
                                     <!-- INNER LOOP -->
-                                        <!-- displaying the current book and the next 3 book on the same level are are new -->
+                                    <!-- displaying the current book and the next 3 book on the same level are are new -->
                                     <xsl:for-each select=". | following-sibling::cs:upcoming_book[cs:genre='Fantasy'][position() &lt; 4]">
                                         <td>
                                             <div class="book_link">
@@ -201,7 +201,7 @@
                             <xsl:for-each select="comingsoon/cs:upcoming_book[cs:genre='Action'][position() mod 4 = 1]">
                                 <tr>
                                     <!-- INNER LOOP -->
-                                        <!-- displaying the current book and the next 3 book on the same level are are new -->
+                                    <!-- displaying the current book and the next 3 book on the same level are are new -->
                                     <xsl:for-each select=". | following-sibling::cs:upcoming_book[cs:genre='Action'][position() &lt; 4]">
                                         <td>
                                             <div class="book_link">

@@ -19,7 +19,7 @@ background-size: cover; /*The image covers the whole background area without str
 .background1 { 
 background-image: /*It adds an image as the background*/
 url("https://i.pinimg.com/736x/6a/2a/c5/6a2ac5bfac6d4c5d420fdac7c1d7d644.jpg"); /*Contains the address of the image*/
-min-height: 50%; /*The section is half the height of the its containing element*/
+min-height: 50%; /*The section is half the height of its containing element*/
 }
 
 .background2 {
@@ -69,7 +69,7 @@ padding-top:40px
     font-size:38px;
     font-style:italic;
     letter-spacing:3px; /*Adds 3px of space between the letters*/
-    font-weight:normal; /*Removes the bold appeareance*/
+    font-weight:normal; /*Removes the bold appearance*/
    
 }
 /*Adds design before the header title*/
@@ -115,7 +115,7 @@ padding-top:40px
 /*Styles the main navigation section*/
 .navigation{
     display: flex; /*Arrange the elements directly inside the navigation bar*/          
-    margin: 0; /*Removes outer space around the naviagtion bar*/
+    margin: 0; /*Removes outer space around the navigation bar*/
     padding: 0; /*Removes the inner space of the navigation bar*/
     border-bottom:2px solid #A67C32; /*Creates a continuous golden line*/
 }
@@ -138,8 +138,8 @@ padding-top:40px
 .caption h1{
     color:#FFE4A8;
     display:inline-block; /*The rectangle will fit around the heading*/
-    padding:12px 30px; /*Adds 12px of space on top and bottom,30px of psace to the left and right*/
-    border: 2px double #A67C32; /*Adds a double golden border aorund the heading*/
+    padding:12px 30px; /*Adds 12px of space on top and bottom,30px of space to the left and right*/
+    border: 2px double #A67C32; /*Adds a double golden border around the heading*/
     font-size:35px;
     font-family:"Palatino Linotype",serif;
     letter-spacing:2px;
@@ -220,7 +220,7 @@ padding-top:40px
 .about-list{
     color:#4A1925;
     font-style:italic;
-    padding:18px 30px 18px 30px; /*Creates 18 pixels of space on top, 30 pixels of space on the right,18px on botton and 30px on left*/ 
+    padding:18px 30px 18px 30px; /*Creates 18 pixels of space on top, 30 pixels of space on the right,18px on bottom and 30px on left*/ 
     width:fit-content; /*Makes the box fits around its content*/
     margin:20px auto; /*Adds 20px space above and below, automatically sets  both sides*/
     text-align:left; /*Aligns the items to the left*/
@@ -289,7 +289,7 @@ padding-top:40px
     border-radius:14px;
     text-align:center;
     margin:0px auto; /*Removes the top and bottom margin and centres the caption horizontally*/
-    background-color:rgba(245,230,204,0.5); /*Creates a tranparent background*/
+    background-color:rgba(245,230,204,0.5); /*Creates a transparent background*/
     padding:22px 30px; /*Adds 22px space above and below, 30px space on both sides*/
     box-shadow:0 4px 10px rgba(0,0,0,0.2);
     width:80%;
@@ -360,7 +360,7 @@ padding-top:40px
     width:30%;
     text-align: center; 
 }
-/*Styles the paragrapg inside the genre section*/
+/*Styles the paragraph inside the genre section*/
 .genre-section p{
     font-family:"Palatino Linotype",serif;
     color:#4A1925;
@@ -502,7 +502,7 @@ padding-top:40px
 .merchandise img{
     margin:4px; /*Create outer space on all sides of each image*/
     width:110px; /*Sets the image width to 110px*/
-    height:110px; /*Sets the image height to 110px/
+    height:110px; /*Sets the image height to 110px */
     border-radius:5px; /*Rounds the corner of the images*/
 
 }
@@ -593,7 +593,7 @@ padding-top:40px
     padding:30px 20px; /*Creates 30px of space above and bottom, 20px of space to both sides*/
     margin-top:12px; /*Creates outer space above the section*/
 }
-.newsletter-form{  /*Styles the newsletter form to ressemble a vintage invitation*/
+.newsletter-form{  /*Styles the newsletter form to resemble a vintage invitation*/
     margin:0 auto; /*Removes space above and below and centres the form horizontally*/
     padding:25px; /*Adding space between the border and the heading*/
     border: 3px double #A67C32;
@@ -801,7 +801,7 @@ when the pointer is over them */
 /*Styles each table cell which contains each member's books recommendation*/
 .spaced-table td{
     border:3px double #A67C32; /*Adds a gold frame*/
-    border-radius: 6px;          /*Slighly rounds the corner of the border*/
+    border-radius: 6px;          /*Slightly rounds the corner of the border*/
     background-color:#FFF8E7;
     color:#4A1925;
     padding:15px;               /*Adds space on all sides*/
@@ -827,7 +827,7 @@ when the pointer is over them */
     box-shadow:0 3px 6px rgba(0,0,0,0.15); /*Adds a shadow to the book cover to give depth*/
     padding:2px; /*It creates space between the border and the cover image*/
     display:block; /*It makes the image on its own line so that the title appears below it*/
-    margin:5px; /*Adds 5pixels of margin on sll four sides*/
+    margin:5px; /*Adds 5 pixels of margin on all four sides*/
 }
 /*Styles the name of the members inside the cards*/
 .spaced-table h2{
@@ -861,7 +861,7 @@ when the pointer is over them */
     width:90%;  /*It takes 90% of the available width*/
 }
 
-/*Styles each table cell containing informations about the event*/
+/*Styles each table cell containing information about the event*/
 .events-table td{
     background-color:#FFF8E7;
     padding:20px; /*Adds 20 pixels of space on all four sides inside the cell*/
@@ -933,7 +933,7 @@ when the pointer is over them */
     font-size:14px;
     text-align:left;
     line-height:1.5;
-    padding-left:22px; /*adds 22px of inner space on the lfet to separate the text from the edge*/
+    padding-left:22px; /*adds 22px of inner space on the left to separate the text from the edge*/
 }
 /*Style the return button*/
 .event-button{
@@ -980,7 +980,7 @@ when the pointer is over them */
 .merch-table{
     border-collapse:separate; /*Keeps the cell borders separate allowing space between rows*/
     border-spacing:0 22px; /*Adds vertical spacing between the table cells*/
-    margin:26px auto;  /* Adds 26px of space above and belowand centres it horizontally*/
+    margin:26px auto;  /* Adds 26px of space above and below and centres it horizontally*/
     background-color:transparent; /*Allows the background to remain visible*/
     width:85%;    /*Takes up 85% of the available width*/
 }
@@ -1005,7 +1005,7 @@ when the pointer is over them */
     font-size:17px;
     line-height:1.5;
     letter-spacing:0.5px;
-    max-width:500px; /*Prevents the paragrapg from becoming wider*/
+    max-width:500px; /*Prevents the paragraph from becoming wider*/
     margin-bottom:9px;
     font-weight:500; /*Controls the thickness of the text (medium)*/
 }

@@ -89,7 +89,7 @@
 
                 
                 <nav class="navigation"> <!-- styled with the "navigation" CSS class / holds menu bar -->
-                <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
+                    <!-- used <nav> because this block is specifically the main navigation menu to key pages// allows moving around the site -->
 
                     <table width="100%">
                         <tr> <!-- 1 row with all navigations -->

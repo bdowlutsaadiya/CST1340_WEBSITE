@@ -50,7 +50,6 @@ for (let btn of buttons) {
 // The "if" checks make sure it only touches parts that exist on that page.
 function updateCart(){
 
-    let count = 0;
     let total = 0;
 
     let list = document.getElementById("bill-list");
@@ -64,7 +63,6 @@ function updateCart(){
         let item = cart[i];
         let cost = item.price * item.qty;
 
-        count = count + item.qty;
         total = total + cost;
 
         if (list) {
@@ -85,14 +83,6 @@ function updateCart(){
 
     if (list && cart.length == 0) {
         list.innerHTML = "<tr><td colspan='4'>Your cart is empty</td></tr>";
-    }
-
-    if (document.getElementById("cart-count")) {
-        document.getElementById("cart-count").textContent = count;
-    }
-
-    if (document.getElementById("cart-total")) {
-        document.getElementById("cart-total").textContent = total;
     }
 
     if (document.getElementById("bill-total")) {
